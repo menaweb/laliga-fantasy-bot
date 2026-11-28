@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T20:01:04+0000",
+ "fetched_at": "2026-11-28T21:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -12,7 +12,7 @@
   "closingWeekDate": "2026-12-01T03:00:00+01:00"
  },
  "money": 4892591,
- "investment": 0,
+ "investment": 816845,
  "team": {
   "teamValue": 149785278,
   "teamPoints": 462,
@@ -398,9 +398,9 @@
    "discr": "marketPlayerLeague",
    "salePrice": 737700,
    "expirationDate": "2026-11-29T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
-   "myBid": null,
+   "myBid": 816845,
    "nickname": "Herrando",
    "positionId": 2,
    "marketValue": 737700,
@@ -464,8 +464,8 @@
    "nickname": "Courtois",
    "positionId": 1,
    "marketValue": 58091631,
-   "points": 88,
-   "averagePoints": 6.769230769230769,
+   "points": 89,
+   "averagePoints": 6.846153846153846,
    "playerStatus": "ok"
   },
   {
@@ -779,8 +779,8 @@
    "nickname": "Vini Jr.",
    "positionId": 4,
    "marketValue": 92951762,
-   "points": 55,
-   "averagePoints": 5.5,
+   "points": 56,
+   "averagePoints": 5.6,
    "playerStatus": "ok"
   },
   {
@@ -809,15 +809,15 @@
    "nickname": "Huijsen",
    "positionId": 2,
    "marketValue": 65760937,
-   "points": 65,
-   "averagePoints": 5.0,
+   "points": 66,
+   "averagePoints": 5.076923076923077,
    "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 770,
+   "points": 776,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 554423562
@@ -831,14 +831,14 @@
   },
   {
    "position": 3,
-   "points": 696,
+   "points": 697,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 402378277
   },
   {
    "position": 4,
-   "points": 604,
+   "points": 605,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 328093237
@@ -866,7 +866,7 @@
   },
   {
    "position": 8,
-   "points": 500,
+   "points": 501,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 225058478
