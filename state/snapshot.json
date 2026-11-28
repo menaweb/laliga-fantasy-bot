@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T16:01:02+0000",
+ "fetched_at": "2026-11-28T17:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -125,8 +125,8 @@
    "positionId": 3,
    "teamId": "12",
    "marketValue": 2608127,
-   "points": 45,
-   "averagePoints": 4.090909090909091,
+   "points": 46,
+   "averagePoints": 4.181818181818182,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -209,8 +209,8 @@
    "positionId": 4,
    "teamId": "12",
    "marketValue": 6719220,
-   "points": 53,
-   "averagePoints": 5.3,
+   "points": 61,
+   "averagePoints": 6.1,
    "playerStatus": "ok",
    "buyoutClause": 7344792,
    "lockedEnd": "2026-12-07T20:08:28+0100",
@@ -509,8 +509,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 37003972,
-   "points": 96,
-   "averagePoints": 6.857142857142857,
+   "points": 95,
+   "averagePoints": 6.785714285714286,
    "playerStatus": "ok"
   },
   {
@@ -614,8 +614,8 @@
    "nickname": "Peio Canales",
    "positionId": 3,
    "marketValue": 5565635,
-   "points": 41,
-   "averagePoints": 3.4166666666666665,
+   "points": 40,
+   "averagePoints": 3.3333333333333335,
    "playerStatus": "ok"
   },
   {
@@ -794,8 +794,8 @@
    "nickname": "Yuri",
    "positionId": 2,
    "marketValue": 33540021,
-   "points": 64,
-   "averagePoints": 4.923076923076923,
+   "points": 65,
+   "averagePoints": 5.0,
    "playerStatus": "ok"
   },
   {
@@ -914,8 +914,8 @@
    "nickname": "H. Rincón",
    "positionId": 2,
    "marketValue": 2008596,
-   "points": 33,
-   "averagePoints": 2.357142857142857,
+   "points": 36,
+   "averagePoints": 2.5714285714285716,
    "playerStatus": "ok"
   },
   {
@@ -967,7 +967,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 761,
+   "points": 762,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 554423562
@@ -981,28 +981,28 @@
   },
   {
    "position": 3,
-   "points": 690,
+   "points": 689,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 392283836
   },
   {
    "position": 4,
-   "points": 591,
+   "points": 590,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 284317170
   },
   {
    "position": 5,
-   "points": 551,
+   "points": 550,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 122709949
   },
   {
    "position": 6,
-   "points": 504,
+   "points": 500,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 301366527
@@ -1016,7 +1016,7 @@
   },
   {
    "position": 8,
-   "points": 483,
+   "points": 492,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149785278
