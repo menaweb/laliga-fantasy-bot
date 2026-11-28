@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T18:51:59+0000",
+ "fetched_at": "2026-11-28T19:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -153,8 +153,8 @@
    "positionId": 3,
    "teamId": "7",
    "marketValue": 7741677,
-   "points": 49,
-   "averagePoints": 3.769230769230769,
+   "points": 50,
+   "averagePoints": 3.8461538461538463,
    "playerStatus": "ok",
    "buyoutClause": 10291509,
    "lockedEnd": "2026-10-19T23:11:39+0200",
@@ -883,7 +883,7 @@
   },
   {
    "position": 4,
-   "points": 593,
+   "points": 592,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 284317170
@@ -911,7 +911,7 @@
   },
   {
    "position": 8,
-   "points": 496,
+   "points": 497,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149785278
