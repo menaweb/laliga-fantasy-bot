@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T14:01:01+0000",
+ "fetched_at": "2026-11-28T15:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -27,8 +27,8 @@
    "positionId": 1,
    "teamId": "14",
    "marketValue": 4265042,
-   "points": 43,
-   "averagePoints": 4.3,
+   "points": 45,
+   "averagePoints": 4.5,
    "playerStatus": "ok",
    "buyoutClause": 5500000,
    "lockedEnd": "2026-12-04T11:41:19+0100",
@@ -181,8 +181,8 @@
    "positionId": 4,
    "teamId": "14",
    "marketValue": 17290066,
-   "points": 51,
-   "averagePoints": 4.25,
+   "points": 54,
+   "averagePoints": 4.5,
    "playerStatus": "ok",
    "buyoutClause": 23486594,
    "lockedEnd": "2026-12-06T20:29:31+0100",
@@ -509,8 +509,8 @@
    "nickname": "Natan",
    "positionId": 2,
    "marketValue": 59932690,
-   "points": 79,
-   "averagePoints": 5.642857142857143,
+   "points": 80,
+   "averagePoints": 5.714285714285714,
    "playerStatus": "ok"
   },
   {
@@ -629,8 +629,8 @@
    "nickname": "Aitor Ruibal",
    "positionId": 2,
    "marketValue": 712217,
-   "points": 9,
-   "averagePoints": 1.8,
+   "points": 10,
+   "averagePoints": 2.0,
    "playerStatus": "ok"
   },
   {
@@ -644,8 +644,8 @@
    "nickname": "Pedro Díaz",
    "positionId": 3,
    "marketValue": 765324,
-   "points": 32,
-   "averagePoints": 2.2857142857142856,
+   "points": 33,
+   "averagePoints": 2.357142857142857,
    "playerStatus": "ok"
   },
   {
@@ -824,8 +824,8 @@
    "nickname": "Isco",
    "positionId": 3,
    "marketValue": 92336475,
-   "points": 88,
-   "averagePoints": 6.285714285714286,
+   "points": 89,
+   "averagePoints": 6.357142857142857,
    "playerStatus": "ok"
   },
   {
@@ -839,8 +839,8 @@
    "nickname": "Bartra",
    "positionId": 2,
    "marketValue": 44516099,
-   "points": 74,
-   "averagePoints": 5.285714285714286,
+   "points": 76,
+   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -1057,28 +1057,28 @@
  "standing": [
   {
    "position": 1,
-   "points": 754,
+   "points": 757,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 554423562
   },
   {
    "position": 2,
-   "points": 686,
+   "points": 698,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 242640335
   },
   {
    "position": 3,
-   "points": 680,
+   "points": 681,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 392283836
   },
   {
    "position": 4,
-   "points": 579,
+   "points": 586,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 284317170
@@ -1099,14 +1099,14 @@
   },
   {
    "position": 7,
-   "points": 495,
+   "points": 498,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 225058478
   },
   {
    "position": 8,
-   "points": 464,
+   "points": 478,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149785278
