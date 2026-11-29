@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T16:01:15+0000",
+ "fetched_at": "2026-11-29T17:01:03+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -223,8 +223,8 @@
    "positionId": 4,
    "teamId": "26",
    "marketValue": 14451913,
-   "points": 61,
-   "averagePoints": 4.357142857142857,
+   "points": 60,
+   "averagePoints": 4.285714285714286,
    "playerStatus": "ok",
    "buyoutClause": 27182613,
    "lockedEnd": "2026-11-23T20:48:56+0100",
@@ -389,8 +389,8 @@
    "nickname": "Olmo",
    "positionId": 3,
    "marketValue": 39010514,
-   "points": 58,
-   "averagePoints": 5.2727272727272725,
+   "points": 57,
+   "averagePoints": 5.181818181818182,
    "playerStatus": "ok"
   },
   {
@@ -869,8 +869,8 @@
    "nickname": "M. Loureiro",
    "positionId": 2,
    "marketValue": 1701957,
-   "points": 40,
-   "averagePoints": 2.857142857142857,
+   "points": 42,
+   "averagePoints": 3.0,
    "playerStatus": "ok"
   },
   {
@@ -1070,7 +1070,7 @@
   },
   {
    "position": 5,
-   "points": 561,
+   "points": 560,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 121506946
