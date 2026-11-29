@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T20:01:00+0000",
+ "fetched_at": "2026-11-29T21:01:05+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,13 +11,13 @@
   "openingWeekDate": "2026-11-27T21:00:00+01:00",
   "closingWeekDate": "2026-12-01T03:00:00+01:00"
  },
- "money": 4892591,
- "investment": 0,
+ "money": 16127302,
+ "investment": 10413564,
  "team": {
-  "teamValue": 149753257,
+  "teamValue": 139389116,
   "teamPoints": 462,
   "position": 8,
-  "playersNumber": 15
+  "playersNumber": 14
  },
  "squad": [
   {
@@ -42,7 +42,7 @@
    "teamId": "16",
    "marketValue": 708071,
    "points": 9,
-   "averagePoints": 0.6923076923076923,
+   "averagePoints": 0.6428571428571429,
    "playerStatus": "ok",
    "buyoutClause": 1000000,
    "lockedEnd": "2026-11-30T01:01:30+0100",
@@ -97,8 +97,8 @@
    "positionId": 2,
    "teamId": "17",
    "marketValue": 22489568,
-   "points": 55,
-   "averagePoints": 4.230769230769231,
+   "points": 59,
+   "averagePoints": 4.214285714285714,
    "playerStatus": "ok",
    "buyoutClause": 35899764,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -112,7 +112,7 @@
    "teamId": "17",
    "marketValue": 1695191,
    "points": 30,
-   "averagePoints": 2.5,
+   "averagePoints": 2.3076923076923075,
    "playerStatus": "ok",
    "buyoutClause": 12707271,
    "lockedEnd": "2026-09-24T20:33:22+0200",
@@ -131,20 +131,6 @@
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
    "onSale": false
-  },
-  {
-   "ptid": "119228365",
-   "id": "3128",
-   "nickname": "Guido Rodríguez",
-   "positionId": 3,
-   "teamId": "18",
-   "marketValue": 10364141,
-   "points": 52,
-   "averagePoints": 4.7272727272727275,
-   "playerStatus": "suspended",
-   "buyoutClause": 15500000,
-   "lockedEnd": "2026-12-08T22:01:29+0100",
-   "onSale": true
   },
   {
    "ptid": "95452113",
@@ -196,7 +182,7 @@
    "teamId": "16",
    "marketValue": 46258033,
    "points": 63,
-   "averagePoints": 5.25,
+   "averagePoints": 4.846153846153846,
    "playerStatus": "ok",
    "buyoutClause": 91332677,
    "lockedEnd": "2026-08-20T20:08:11+0200",
@@ -248,7 +234,6 @@
   "midfield": [
    "37055594",
    "95452113",
-   "119228365",
    "119544912"
   ],
   "striker": [
@@ -360,7 +345,7 @@
    "positionId": 2,
    "marketValue": 1656333,
    "points": 20,
-   "averagePoints": 2.0,
+   "averagePoints": 1.8181818181818181,
    "playerStatus": "ok"
   },
   {
@@ -599,8 +584,8 @@
    "nickname": "Félix Correia",
    "positionId": 4,
    "marketValue": 17651330,
-   "points": 63,
-   "averagePoints": 6.3,
+   "points": 67,
+   "averagePoints": 6.090909090909091,
    "playerStatus": "ok"
   },
   {
@@ -929,8 +914,8 @@
    "nickname": "Sucic",
    "positionId": 3,
    "marketValue": 46239232,
-   "points": 69,
-   "averagePoints": 5.3076923076923075,
+   "points": 68,
+   "averagePoints": 4.857142857142857,
    "playerStatus": "ok"
   },
   {
@@ -1004,8 +989,8 @@
    "nickname": "Oskarsson",
    "positionId": 4,
    "marketValue": 6654924,
-   "points": 45,
-   "averagePoints": 3.75,
+   "points": 44,
+   "averagePoints": 3.3846153846153846,
    "playerStatus": "ok"
   },
   {
@@ -1049,44 +1034,29 @@
    "nickname": "Kike Salas",
    "positionId": 2,
    "marketValue": 45000342,
-   "points": 73,
-   "averagePoints": 6.636363636363637,
+   "points": 71,
+   "averagePoints": 5.916666666666667,
    "playerStatus": "ok"
-  },
-  {
-   "id": "3128",
-   "discr": "marketPlayerTeam",
-   "salePrice": 11188387,
-   "expirationDate": "2026-12-02T20:02:04+01:00",
-   "numberOfBids": null,
-   "seller": "37682094",
-   "myBid": null,
-   "nickname": "Guido Rodríguez",
-   "positionId": 3,
-   "marketValue": 10364141,
-   "points": 52,
-   "averagePoints": 4.7272727272727275,
-   "playerStatus": "suspended"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 791,
+   "points": 795,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 594534804
   },
   {
    "position": 2,
-   "points": 711,
+   "points": 709,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 400775505
   },
   {
    "position": 3,
-   "points": 708,
+   "points": 709,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 244648439
@@ -1107,24 +1077,24 @@
   },
   {
    "position": 6,
-   "points": 528,
+   "points": 525,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 298421154
   },
   {
    "position": 7,
-   "points": 520,
+   "points": 521,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 227140574
   },
   {
    "position": 8,
-   "points": 505,
+   "points": 509,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 149753257
+   "teamValue": 139389116
   },
   {
    "position": 9,
