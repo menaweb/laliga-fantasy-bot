@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T14:01:02+0000",
+ "fetched_at": "2026-11-29T15:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -12,7 +12,7 @@
   "closingWeekDate": "2026-12-01T03:00:00+01:00"
  },
  "money": 4892591,
- "investment": 816845,
+ "investment": 0,
  "team": {
   "teamValue": 149753257,
   "teamPoints": 462,
@@ -139,9 +139,9 @@
    "positionId": 3,
    "teamId": "18",
    "marketValue": 10364141,
-   "points": 48,
-   "averagePoints": 4.363636363636363,
-   "playerStatus": "ok",
+   "points": 51,
+   "averagePoints": 4.636363636363637,
+   "playerStatus": "suspended",
    "buyoutClause": 15500000,
    "lockedEnd": "2026-12-08T22:01:29+0100",
    "onSale": false
@@ -398,14 +398,14 @@
    "discr": "marketPlayerLeague",
    "salePrice": 737700,
    "expirationDate": "2026-11-29T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 0,
    "seller": "",
-   "myBid": 816845,
+   "myBid": null,
    "nickname": "Herrando",
    "positionId": 2,
    "marketValue": 740055,
-   "points": 15,
-   "averagePoints": 3.0,
+   "points": 18,
+   "averagePoints": 3.6,
    "playerStatus": "ok"
   },
   {
@@ -464,8 +464,8 @@
    "nickname": "Dimitrievski",
    "positionId": 1,
    "marketValue": 16311363,
-   "points": 86,
-   "averagePoints": 6.142857142857143,
+   "points": 90,
+   "averagePoints": 6.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -824,8 +824,8 @@
    "nickname": "Boyomo",
    "positionId": 2,
    "marketValue": 6652162,
-   "points": 34,
-   "averagePoints": 2.4285714285714284,
+   "points": 36,
+   "averagePoints": 2.5714285714285716,
    "playerStatus": "ok"
   },
   {
@@ -839,8 +839,8 @@
    "nickname": "Tárrega",
    "positionId": 2,
    "marketValue": 8606252,
-   "points": 54,
-   "averagePoints": 4.5,
+   "points": 56,
+   "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -1034,14 +1034,14 @@
   },
   {
    "position": 2,
-   "points": 708,
+   "points": 710,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 400775505
   },
   {
    "position": 3,
-   "points": 703,
+   "points": 705,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 244648439
@@ -1055,28 +1055,28 @@
   },
   {
    "position": 5,
-   "points": 559,
+   "points": 563,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 121506946
   },
   {
    "position": 6,
+   "points": 517,
+   "team_id": "37667518",
+   "manager": "Rcoba",
+   "teamValue": 227140574
+  },
+  {
+   "position": 7,
    "points": 513,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 298421154
   },
   {
-   "position": 7,
-   "points": 511,
-   "team_id": "37667518",
-   "manager": "Rcoba",
-   "teamValue": 227140574
-  },
-  {
    "position": 8,
-   "points": 501,
+   "points": 504,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149753257

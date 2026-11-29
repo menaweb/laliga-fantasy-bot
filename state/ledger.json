@@ -1,5 +1,15 @@
 {
- "bids": [],
+ "bids": [
+  {
+   "market_id": "759179162",
+   "player_id": "2336",
+   "money": 818952,
+   "kind": "bid",
+   "bid_id": "63849086",
+   "placed_at": "2026-11-29T15:02:03+0000",
+   "reason": "+1.7 pts al once · 4.2 pts esp (ppg 3.6×1.0+prior 2.6 · ok · vs ELC 1.17 · prob starter 100% · tend7 +1%)"
+  }
+ ],
  "listings": [],
  "handled_offers": [
   "83167330",
@@ -28,13 +38,6 @@
   "240160322"
  ],
  "runs": [
-  {
-   "ts": "2026-11-11T03:01:10.601891+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-11T04:01:05.262242+00:00",
    "mode": "LIVE",
@@ -3523,6 +3526,13 @@
    "actions": 2,
    "spend": 0,
    "requests": 27
+  },
+  {
+   "ts": "2026-11-29T15:01:03.847580+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 818952,
+   "requests": 24
   }
  ],
  "live_writes_seen": [
