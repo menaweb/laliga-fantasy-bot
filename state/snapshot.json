@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:01:03+0000",
+ "fetched_at": "2026-11-29T14:01:02+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -139,8 +139,8 @@
    "positionId": 3,
    "teamId": "18",
    "marketValue": 10364141,
-   "points": 49,
-   "averagePoints": 4.9,
+   "points": 48,
+   "averagePoints": 4.363636363636363,
    "playerStatus": "ok",
    "buyoutClause": 15500000,
    "lockedEnd": "2026-12-08T22:01:29+0100",
@@ -383,7 +383,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 37754393,
    "expirationDate": "2026-11-29T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Olmo",
@@ -405,7 +405,7 @@
    "positionId": 2,
    "marketValue": 740055,
    "points": 15,
-   "averagePoints": 3.75,
+   "averagePoints": 3.0,
    "playerStatus": "ok"
   },
   {
@@ -464,8 +464,8 @@
    "nickname": "Dimitrievski",
    "positionId": 1,
    "marketValue": 16311363,
-   "points": 85,
-   "averagePoints": 6.538461538461538,
+   "points": 86,
+   "averagePoints": 6.142857142857143,
    "playerStatus": "ok"
   },
   {
@@ -825,7 +825,7 @@
    "positionId": 2,
    "marketValue": 6652162,
    "points": 34,
-   "averagePoints": 2.6153846153846154,
+   "averagePoints": 2.4285714285714284,
    "playerStatus": "ok"
   },
   {
@@ -839,8 +839,8 @@
    "nickname": "Tárrega",
    "positionId": 2,
    "marketValue": 8606252,
-   "points": 53,
-   "averagePoints": 4.818181818181818,
+   "points": 54,
+   "averagePoints": 4.5,
    "playerStatus": "ok"
   },
   {
@@ -1055,7 +1055,7 @@
   },
   {
    "position": 5,
-   "points": 561,
+   "points": 559,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 121506946
@@ -1069,14 +1069,14 @@
   },
   {
    "position": 7,
-   "points": 509,
+   "points": 511,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 227140574
   },
   {
    "position": 8,
-   "points": 502,
+   "points": 501,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149753257
