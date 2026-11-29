@@ -1,13 +1,16 @@
 {
- "bids": [],
- "listings": [
+ "bids": [
   {
-   "market_id": "74306316",
-   "player_id": "3128",
-   "price": 11188387,
-   "listed_at": "2026-11-29T19:02:03+0000"
+   "market_id": "73983971",
+   "player_id": "1991",
+   "money": 10413564,
+   "kind": "offer",
+   "bid_id": "247469021",
+   "placed_at": "2026-11-29T20:01:24+0000",
+   "reason": "HUECO DEF +3.3 pts al once · 4.7 pts esp (ppg 4.8×1.0+prior 4.5 · ok · @ GET 1.13 · prob starter 80% · tend7 +29%)"
   }
  ],
+ "listings": [],
  "handled_offers": [
   "83167330",
   "85986806",
@@ -32,16 +35,10 @@
   "232480231",
   "233932743",
   "238508453",
-  "240160322"
+  "240160322",
+  "247350685"
  ],
  "runs": [
-  {
-   "ts": "2026-11-11T08:01:03.362971+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-11T09:01:07.507970+00:00",
    "mode": "LIVE",
@@ -3529,6 +3526,13 @@
    "mode": "LIVE",
    "actions": 3,
    "spend": 0,
+   "requests": 28
+  },
+  {
+   "ts": "2026-11-29T20:01:00.347054+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 10413564,
    "requests": 28
   }
  ],
