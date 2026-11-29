@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T17:01:03+0000",
+ "fetched_at": "2026-11-29T17:42:50+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -223,8 +223,8 @@
    "positionId": 4,
    "teamId": "26",
    "marketValue": 14451913,
-   "points": 60,
-   "averagePoints": 4.285714285714286,
+   "points": 63,
+   "averagePoints": 4.5,
    "playerStatus": "ok",
    "buyoutClause": 27182613,
    "lockedEnd": "2026-11-23T20:48:56+0100",
@@ -299,8 +299,8 @@
    "nickname": "Yeremay",
    "positionId": 4,
    "marketValue": 31176687,
-   "points": 59,
-   "averagePoints": 4.538461538461538,
+   "points": 60,
+   "averagePoints": 4.615384615384615,
    "playerStatus": "ok"
   },
   {
@@ -330,7 +330,7 @@
    "positionId": 3,
    "marketValue": 4347194,
    "points": 46,
-   "averagePoints": 3.5384615384615383,
+   "averagePoints": 3.2857142857142856,
    "playerStatus": "ok"
   },
   {
@@ -368,7 +368,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 34819568,
    "expirationDate": "2026-11-29T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Ángel Pérez",
@@ -383,14 +383,14 @@
    "discr": "marketPlayerLeague",
    "salePrice": 37754393,
    "expirationDate": "2026-11-29T20:08:00+01:00",
-   "numberOfBids": 2,
+   "numberOfBids": 3,
    "seller": "",
    "myBid": null,
    "nickname": "Olmo",
    "positionId": 3,
    "marketValue": 39010514,
-   "points": 57,
-   "averagePoints": 5.181818181818182,
+   "points": 61,
+   "averagePoints": 5.545454545454546,
    "playerStatus": "ok"
   },
   {
@@ -450,7 +450,7 @@
    "positionId": 3,
    "marketValue": 695794,
    "points": 19,
-   "averagePoints": 1.4615384615384615,
+   "averagePoints": 1.3571428571428572,
    "playerStatus": "ok"
   },
   {
@@ -544,6 +544,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2958",
+   "discr": "marketPlayerTeam",
+   "salePrice": 15390110,
+   "expirationDate": "2026-12-02T18:31:04+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Morcillo",
+   "positionId": 3,
+   "marketValue": 1539011,
+   "points": 47,
+   "averagePoints": 3.357142857142857,
+   "playerStatus": "ok"
+  },
+  {
    "id": "1674",
    "discr": "marketPlayerTeam",
    "salePrice": 1507291030,
@@ -615,7 +630,7 @@
    "positionId": 2,
    "marketValue": 2012428,
    "points": 30,
-   "averagePoints": 2.3076923076923075,
+   "averagePoints": 2.142857142857143,
    "playerStatus": "ok"
   },
   {
@@ -795,7 +810,7 @@
    "positionId": 3,
    "marketValue": 8435097,
    "points": 43,
-   "averagePoints": 3.909090909090909,
+   "averagePoints": 3.5833333333333335,
    "playerStatus": "ok"
   },
   {
@@ -899,8 +914,8 @@
    "nickname": "F. De Jong",
    "positionId": 3,
    "marketValue": 20915284,
-   "points": 15,
-   "averagePoints": 2.5,
+   "points": 18,
+   "averagePoints": 3.0,
    "playerStatus": "ok"
   },
   {
@@ -1070,24 +1085,24 @@
   },
   {
    "position": 5,
-   "points": 560,
+   "points": 561,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 121506946
   },
   {
    "position": 6,
+   "points": 522,
+   "team_id": "37675747",
+   "manager": "Javi Trauma",
+   "teamValue": 298421154
+  },
+  {
+   "position": 7,
    "points": 520,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 227140574
-  },
-  {
-   "position": 7,
-   "points": 517,
-   "team_id": "37675747",
-   "manager": "Javi Trauma",
-   "teamValue": 298421154
   },
   {
    "position": 8,
