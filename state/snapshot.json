@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:01:00+0000",
+ "fetched_at": "2026-11-29T19:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -329,8 +329,8 @@
    "nickname": "Hugo Alvarez",
    "positionId": 3,
    "marketValue": 4347194,
-   "points": 46,
-   "averagePoints": 3.2857142857142856,
+   "points": 44,
+   "averagePoints": 3.142857142857143,
    "playerStatus": "ok"
   },
   {
@@ -574,21 +574,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2516",
-   "discr": "marketPlayerTeam",
-   "salePrice": 13659760,
-   "expirationDate": "2026-11-29T19:11:59+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Puado",
-   "positionId": 3,
-   "marketValue": 1301316,
-   "points": 4,
-   "averagePoints": 0.6666666666666666,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3262",
    "discr": "marketPlayerTeam",
    "salePrice": 173582310,
@@ -616,21 +601,6 @@
    "marketValue": 13502847,
    "points": 69,
    "averagePoints": 6.2727272727272725,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1614",
-   "discr": "marketPlayerTeam",
-   "salePrice": 21231750,
-   "expirationDate": "2026-11-29T19:11:46+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Cardona",
-   "positionId": 2,
-   "marketValue": 2012428,
-   "points": 30,
-   "averagePoints": 2.142857142857143,
    "playerStatus": "ok"
   },
   {
@@ -769,21 +739,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2400",
-   "discr": "marketPlayerTeam",
-   "salePrice": 9979490,
-   "expirationDate": "2026-11-29T19:12:16+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Pere Milla",
-   "positionId": 4,
-   "marketValue": 977091,
-   "points": 18,
-   "averagePoints": 1.3846153846153846,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3102",
    "discr": "marketPlayerTeam",
    "salePrice": 913846570,
@@ -809,8 +764,8 @@
    "nickname": "Buchanan",
    "positionId": 3,
    "marketValue": 8435097,
-   "points": 43,
-   "averagePoints": 3.5833333333333335,
+   "points": 44,
+   "averagePoints": 3.6666666666666665,
    "playerStatus": "ok"
   },
   {
@@ -916,7 +871,7 @@
    "marketValue": 20915284,
    "points": 18,
    "averagePoints": 3.0,
-   "playerStatus": "ok"
+   "playerStatus": "injured"
   },
   {
    "id": "2444",
@@ -1078,21 +1033,21 @@
   },
   {
    "position": 4,
-   "points": 605,
+   "points": 606,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 331117889
   },
   {
    "position": 5,
-   "points": 561,
+   "points": 563,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 121506946
   },
   {
    "position": 6,
-   "points": 522,
+   "points": 523,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 298421154
