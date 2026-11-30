@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T20:01:12+0000",
+ "fetched_at": "2026-11-30T21:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -12,7 +12,7 @@
   "closingWeekDate": "2026-12-01T03:00:00+01:00"
  },
  "money": 5713738,
- "investment": 0,
+ "investment": 1090309,
  "team": {
   "teamValue": 148544082,
   "teamPoints": 462,
@@ -442,9 +442,9 @@
    "discr": "marketPlayerLeague",
    "salePrice": 901082,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
-   "myBid": null,
+   "myBid": 1090309,
    "nickname": "Copete",
    "positionId": 2,
    "marketValue": 901082,
@@ -568,8 +568,8 @@
    "nickname": "Puado",
    "positionId": 3,
    "marketValue": 1280463,
-   "points": 4,
-   "averagePoints": 0.5714285714285714,
+   "points": 3,
+   "averagePoints": 0.42857142857142855,
    "playerStatus": "ok"
   },
   {
@@ -643,8 +643,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 6013942,
-   "points": 63,
-   "averagePoints": 4.5,
+   "points": 64,
+   "averagePoints": 4.571428571428571,
    "playerStatus": "ok"
   },
   {
@@ -1063,8 +1063,8 @@
    "nickname": "Cabrera",
    "positionId": 2,
    "marketValue": 24833960,
-   "points": 63,
-   "averagePoints": 5.7272727272727275,
+   "points": 64,
+   "averagePoints": 5.818181818181818,
    "playerStatus": "ok"
   }
  ],
