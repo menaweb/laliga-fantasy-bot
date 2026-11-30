@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T21:01:12+0000",
+ "fetched_at": "2026-11-30T21:17:36+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -1063,8 +1063,8 @@
    "nickname": "Cabrera",
    "positionId": 2,
    "marketValue": 24833960,
-   "points": 64,
-   "averagePoints": 5.818181818181818,
+   "points": 63,
+   "averagePoints": 5.7272727272727275,
    "playerStatus": "ok"
   }
  ],
@@ -1099,7 +1099,7 @@
   },
   {
    "position": 5,
-   "points": 573,
+   "points": 572,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 111814323
@@ -1114,16 +1114,16 @@
   {
    "position": 7,
    "points": 525,
-   "team_id": "37682094",
-   "manager": "menaweb",
-   "teamValue": 148544082
-  },
-  {
-   "position": 8,
-   "points": 524,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 222191343
+  },
+  {
+   "position": 8,
+   "points": 525,
+   "team_id": "37682094",
+   "manager": "menaweb",
+   "teamValue": 148544082
   },
   {
    "position": 9,
