@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T21:17:36+0000",
+ "fetched_at": "2026-11-30T22:01:05+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -568,8 +568,8 @@
    "nickname": "Puado",
    "positionId": 3,
    "marketValue": 1280463,
-   "points": 3,
-   "averagePoints": 0.42857142857142855,
+   "points": 8,
+   "averagePoints": 1.1428571428571428,
    "playerStatus": "ok"
   },
   {
@@ -643,8 +643,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 6013942,
-   "points": 64,
-   "averagePoints": 4.571428571428571,
+   "points": 76,
+   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -673,8 +673,8 @@
    "nickname": "Dolan",
    "positionId": 4,
    "marketValue": 6288546,
-   "points": 51,
-   "averagePoints": 3.642857142857143,
+   "points": 54,
+   "averagePoints": 3.857142857142857,
    "playerStatus": "ok"
   },
   {
@@ -688,8 +688,8 @@
    "nickname": "Roberto",
    "positionId": 4,
    "marketValue": 44351567,
-   "points": 71,
-   "averagePoints": 5.071428571428571,
+   "points": 76,
+   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -1063,22 +1063,22 @@
    "nickname": "Cabrera",
    "positionId": 2,
    "marketValue": 24833960,
-   "points": 63,
-   "averagePoints": 5.7272727272727275,
+   "points": 72,
+   "averagePoints": 6.545454545454546,
    "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 801,
+   "points": 818,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 637830754
   },
   {
    "position": 2,
-   "points": 725,
+   "points": 732,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 278639702
@@ -1092,28 +1092,28 @@
   },
   {
    "position": 4,
-   "points": 609,
+   "points": 614,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 325216082
   },
   {
    "position": 5,
-   "points": 572,
+   "points": 587,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 111814323
   },
   {
    "position": 6,
-   "points": 535,
+   "points": 537,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 229498486
   },
   {
    "position": 7,
-   "points": 525,
+   "points": 537,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 222191343
