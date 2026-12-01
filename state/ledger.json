@@ -10,7 +10,14 @@
    "reason": "+2.6 pts al once · 5.2 pts esp (ppg 7.7×0.6+prior 2.4 · ok · @ GET 1.13 · prob starter 70% · tend7 +27%)"
   }
  ],
- "listings": [],
+ "listings": [
+  {
+   "market_id": "74828578",
+   "player_id": "2609",
+   "price": 4614708,
+   "listed_at": "2026-12-01T04:02:11+0000"
+  }
+ ],
  "handled_offers": [
   "83167330",
   "85986806",
@@ -39,13 +46,6 @@
   "247350685"
  ],
  "runs": [
-  {
-   "ts": "2026-11-12T14:01:05.058910+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-12T15:01:09.110462+00:00",
    "mode": "LIVE",
@@ -3532,6 +3532,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 22
+  },
+  {
+   "ts": "2026-12-01T04:01:03.733487+00:00",
+   "mode": "LIVE",
+   "actions": 1,
+   "spend": 0,
+   "requests": 23
   }
  ],
  "live_writes_seen": [
