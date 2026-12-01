@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T06:01:03+0000",
+ "fetched_at": "2026-12-01T07:01:05+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -649,21 +649,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2623",
-   "discr": "marketPlayerTeam",
-   "salePrice": 78545889,
-   "expirationDate": "2026-12-02T08:20:35+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Dolan",
-   "positionId": 4,
-   "marketValue": 6301974,
-   "points": 54,
-   "averagePoints": 3.857142857142857,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2520",
    "discr": "marketPlayerTeam",
    "salePrice": 98544215,
@@ -1111,7 +1096,7 @@
    "points": 614,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 327834103
+   "teamValue": 321532129
   },
   {
    "position": 5,
