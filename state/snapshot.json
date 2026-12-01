@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T10:01:13+0000",
+ "fetched_at": "2026-12-01T10:45:41+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -604,36 +604,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "121",
-   "discr": "marketPlayerTeam",
-   "salePrice": 445160990,
-   "expirationDate": "2026-12-01T11:40:59+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Bartra",
-   "positionId": 2,
-   "marketValue": 46496862,
-   "points": 78,
-   "averagePoints": 5.571428571428571,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1565",
-   "discr": "marketPlayerTeam",
-   "salePrice": 452931260,
-   "expirationDate": "2026-12-01T11:40:52+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Barrios",
-   "positionId": 3,
-   "marketValue": 46765155,
-   "points": 58,
-   "averagePoints": 5.2727272727272725,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2703",
    "discr": "marketPlayerTeam",
    "salePrice": 98564521,
@@ -676,21 +646,6 @@
    "marketValue": 960364,
    "points": 18,
    "averagePoints": 1.2857142857142858,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2530",
-   "discr": "marketPlayerTeam",
-   "salePrice": 657609370,
-   "expirationDate": "2026-12-01T11:41:12+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Huijsen",
-   "positionId": 2,
-   "marketValue": 67649433,
-   "points": 71,
-   "averagePoints": 5.461538461538462,
    "playerStatus": "ok"
   },
   {
