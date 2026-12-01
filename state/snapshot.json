@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T07:01:05+0000",
+ "fetched_at": "2026-12-01T08:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -353,7 +353,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 806875,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Oluwaseyi",
@@ -368,7 +368,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 718820,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Eddahchouri",
@@ -383,7 +383,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 97604861,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 0,
    "seller": "",
    "myBid": null,
    "nickname": "Pedri",
@@ -443,7 +443,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 901082,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": 1090309,
    "nickname": "Copete",
@@ -889,21 +889,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3083",
-   "discr": "marketPlayerTeam",
-   "salePrice": 150000000,
-   "expirationDate": "2026-12-02T22:46:05+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Nico Williams",
-   "positionId": 4,
-   "marketValue": 93690520,
-   "points": 87,
-   "averagePoints": 7.25,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3143",
    "discr": "marketPlayerTeam",
    "salePrice": 170000000,
@@ -1067,6 +1052,21 @@
    "points": 45,
    "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
+  },
+  {
+   "id": "3083",
+   "discr": "marketPlayerTeam",
+   "salePrice": 121690520,
+   "expirationDate": "2026-12-04T08:56:15+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Nico Williams",
+   "positionId": 4,
+   "marketValue": 93690520,
+   "points": 87,
+   "averagePoints": 7.25,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -1082,14 +1082,14 @@
    "points": 732,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 280429233
+   "teamValue": 247320162
   },
   {
    "position": 3,
    "points": 719,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 398707222
+   "teamValue": 431816293
   },
   {
    "position": 4,
