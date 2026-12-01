@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T04:01:04+0000",
+ "fetched_at": "2026-12-01T05:01:06+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -74,7 +74,7 @@
    "playerStatus": "ok",
    "buyoutClause": 6887943,
    "lockedEnd": "2026-11-08T16:02:09+0100",
-   "onSale": false
+   "onSale": true
   },
   {
    "ptid": "77354588",
@@ -1066,6 +1066,21 @@
    "marketValue": 6151521,
    "points": 76,
    "averagePoints": 5.428571428571429,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2609",
+   "discr": "marketPlayerTeam",
+   "salePrice": 4614708,
+   "expirationDate": "2026-12-04T05:02:11+01:00",
+   "numberOfBids": null,
+   "seller": "37682094",
+   "myBid": null,
+   "nickname": "Valentín Gómez",
+   "positionId": 2,
+   "marketValue": 4614708,
+   "points": 45,
+   "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
   }
  ],
