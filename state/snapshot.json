@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T20:01:05+0000",
+ "fetched_at": "2026-12-01T21:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,13 +11,13 @@
   "openingWeekDate": "2026-12-04T21:00:00+01:00",
   "closingWeekDate": "2026-12-08T03:00:00+01:00"
  },
- "money": 12013738,
- "investment": 0,
+ "money": 16531049,
+ "investment": 15500000,
  "team": {
-  "teamValue": 149984887,
+  "teamValue": 145370179,
   "teamPoints": 525,
   "position": 8,
-  "playersNumber": 15
+  "playersNumber": 14
  },
  "squad": [
   {
@@ -61,20 +61,6 @@
    "buyoutClause": 9400000,
    "lockedEnd": "2026-12-01T17:26:33+0100",
    "onSale": false
-  },
-  {
-   "ptid": "106505338",
-   "id": "2609",
-   "nickname": "Valentín Gómez",
-   "positionId": 2,
-   "teamId": "5",
-   "marketValue": 4614708,
-   "points": 45,
-   "averagePoints": 3.2142857142857144,
-   "playerStatus": "ok",
-   "buyoutClause": 6887943,
-   "lockedEnd": "2026-11-08T16:02:09+0100",
-   "onSale": true
   },
   {
    "ptid": "77354588",
@@ -664,6 +650,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2556",
+   "discr": "marketPlayerTeam",
+   "salePrice": 75484567,
+   "expirationDate": "2026-12-04T21:21:03+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Buchanan",
+   "positionId": 3,
+   "marketValue": 8936050,
+   "points": 47,
+   "averagePoints": 3.9166666666666665,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2530",
    "discr": "marketPlayerTeam",
    "salePrice": 676494330,
@@ -1009,21 +1010,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2609",
-   "discr": "marketPlayerTeam",
-   "salePrice": 4614708,
-   "expirationDate": "2026-12-04T05:02:11+01:00",
-   "numberOfBids": null,
-   "seller": "37682094",
-   "myBid": null,
-   "nickname": "Valentín Gómez",
-   "positionId": 2,
-   "marketValue": 4614708,
-   "points": 45,
-   "averagePoints": 3.2142857142857144,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3083",
    "discr": "marketPlayerTeam",
    "salePrice": 121690520,
@@ -1067,6 +1053,36 @@
    "points": 29,
    "averagePoints": 2.0714285714285716,
    "playerStatus": "ok"
+  },
+  {
+   "id": "3100",
+   "discr": "marketPlayerTeam",
+   "salePrice": 546454888,
+   "expirationDate": "2026-12-04T21:20:51+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Pedri",
+   "positionId": 3,
+   "marketValue": 100555266,
+   "points": 91,
+   "averagePoints": 6.5,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "67",
+   "discr": "marketPlayerTeam",
+   "salePrice": 342512111,
+   "expirationDate": "2026-12-04T21:21:21+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Marcos Llorente",
+   "positionId": 2,
+   "marketValue": 58601435,
+   "points": 78,
+   "averagePoints": 5.571428571428571,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -1103,7 +1119,7 @@
    "points": 587,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 101160081
+   "teamValue": 102866534
   },
   {
    "position": 6,
@@ -1124,14 +1140,14 @@
    "points": 525,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 149984887
+   "teamValue": 145370179
   },
   {
    "position": 9,
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 37146165
+   "teamValue": 35439712
   }
  ]
 }
