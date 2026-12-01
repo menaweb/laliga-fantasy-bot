@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:01:10+0000",
+ "fetched_at": "2026-12-01T19:01:16+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -338,7 +338,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 58604216,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Marcos Llorente",
@@ -383,7 +383,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 97604861,
    "expirationDate": "2026-12-01T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Pedri",
@@ -512,21 +512,6 @@
    "points": 68,
    "averagePoints": 5.230769230769231,
    "playerStatus": "ok"
-  },
-  {
-   "id": "3107",
-   "discr": "marketPlayerTeam",
-   "salePrice": 98564441,
-   "expirationDate": "2026-12-02T08:19:36+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Konaté",
-   "positionId": 2,
-   "marketValue": 50742591,
-   "points": 56,
-   "averagePoints": 4.0,
-   "playerStatus": "injured"
   },
   {
    "id": "2958",
@@ -886,7 +871,7 @@
    "marketValue": 3422518,
    "points": 52,
    "averagePoints": 3.7142857142857144,
-   "playerStatus": "ok"
+   "playerStatus": "injured"
   },
   {
    "id": "3143",
@@ -1096,7 +1081,7 @@
    "points": 614,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 321532129
+   "teamValue": 270789538
   },
   {
    "position": 5,
