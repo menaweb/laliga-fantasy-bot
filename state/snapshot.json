@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T18:01:17+0000",
+ "fetched_at": "2026-12-02T19:01:21+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -440,6 +440,36 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2958",
+   "discr": "marketPlayerTeam",
+   "salePrice": 15149570,
+   "expirationDate": "2026-12-05T19:48:11+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Morcillo",
+   "positionId": 3,
+   "marketValue": 1514957,
+   "points": 47,
+   "averagePoints": 3.357142857142857,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "1674",
+   "discr": "marketPlayerTeam",
+   "salePrice": 1503054870,
+   "expirationDate": "2026-12-05T19:48:18+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Arda Güler",
+   "positionId": 3,
+   "marketValue": 150305487,
+   "points": 140,
+   "averagePoints": 9.333333333333334,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2516",
    "discr": "marketPlayerTeam",
    "salePrice": 13013160,
@@ -720,8 +750,8 @@
    "nickname": "Diomande",
    "positionId": 4,
    "marketValue": 109187849,
-   "points": 91,
-   "averagePoints": 6.066666666666666,
+   "points": 93,
+   "averagePoints": 6.2,
    "playerStatus": "ok"
   },
   {
@@ -825,8 +855,8 @@
    "nickname": "Vini Jr.",
    "positionId": 4,
    "marketValue": 98507318,
-   "points": 61,
-   "averagePoints": 5.545454545454546,
+   "points": 62,
+   "averagePoints": 5.636363636363637,
    "playerStatus": "ok"
   },
   {
@@ -932,6 +962,36 @@
    "marketValue": 58418071,
    "points": 78,
    "averagePoints": 5.571428571428571,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "1930",
+   "discr": "marketPlayerTeam",
+   "salePrice": 38400000,
+   "expirationDate": "2026-12-05T19:43:32+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "El Hilali",
+   "positionId": 2,
+   "marketValue": 33889272,
+   "points": 73,
+   "averagePoints": 5.615384615384615,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2403",
+   "discr": "marketPlayerTeam",
+   "salePrice": 1150000,
+   "expirationDate": "2026-12-05T19:43:41+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Copete",
+   "positionId": 2,
+   "marketValue": 998226,
+   "points": 23,
+   "averagePoints": 7.666666666666667,
    "playerStatus": "ok"
   }
  ],
