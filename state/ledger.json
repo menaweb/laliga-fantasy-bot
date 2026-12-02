@@ -38,13 +38,6 @@
  ],
  "runs": [
   {
-   "ts": "2026-11-14T03:06:15.706382+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
-  {
    "ts": "2026-11-14T04:01:04.132495+00:00",
    "mode": "LIVE",
    "actions": 0,
@@ -3530,6 +3523,13 @@
    "actions": 2,
    "spend": 0,
    "requests": 24
+  },
+  {
+   "ts": "2026-12-02T21:01:19.835775+00:00",
+   "mode": "LIVE",
+   "actions": 0,
+   "spend": 0,
+   "requests": 23
   }
  ],
  "live_writes_seen": [
