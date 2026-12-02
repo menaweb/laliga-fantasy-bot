@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T22:01:05+0000",
+ "fetched_at": "2026-12-02T23:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -389,8 +389,8 @@
    "nickname": "Johnny",
    "positionId": 3,
    "marketValue": 3514850,
-   "points": 34,
-   "averagePoints": 2.8333333333333335,
+   "points": 36,
+   "averagePoints": 3.0,
    "playerStatus": "ok"
   },
   {
@@ -404,8 +404,8 @@
    "nickname": "D. Martínez",
    "positionId": 2,
    "marketValue": 698880,
-   "points": 11,
-   "averagePoints": 0.7333333333333333,
+   "points": 13,
+   "averagePoints": 0.8666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -584,8 +584,8 @@
    "nickname": "Barrios",
    "positionId": 3,
    "marketValue": 47096825,
-   "points": 58,
-   "averagePoints": 4.833333333333333,
+   "points": 61,
+   "averagePoints": 5.083333333333333,
    "playerStatus": "ok"
   },
   {
@@ -676,21 +676,6 @@
    "marketValue": 47642707,
    "points": 71,
    "averagePoints": 5.916666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3265",
-   "discr": "marketPlayerTeam",
-   "salePrice": 37931930,
-   "expirationDate": "2026-12-02T23:58:15+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Fofana",
-   "positionId": 3,
-   "marketValue": 40258865,
-   "points": 73,
-   "averagePoints": 6.636363636363637,
    "playerStatus": "ok"
   },
   {
@@ -824,8 +809,8 @@
    "nickname": "Pedri",
    "positionId": 3,
    "marketValue": 103057171,
-   "points": 91,
-   "averagePoints": 6.066666666666666,
+   "points": 96,
+   "averagePoints": 6.4,
    "playerStatus": "ok"
   },
   {
@@ -839,8 +824,8 @@
    "nickname": "Marcos Llorente",
    "positionId": 2,
    "marketValue": 58418071,
-   "points": 76,
-   "averagePoints": 5.066666666666666,
+   "points": 81,
+   "averagePoints": 5.4,
    "playerStatus": "ok"
   },
   {
