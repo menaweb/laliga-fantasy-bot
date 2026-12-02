@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T17:01:11+0000",
+ "fetched_at": "2026-12-02T18:01:17+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -42,7 +42,7 @@
    "teamId": "16",
    "marketValue": 712703,
    "points": 9,
-   "averagePoints": 0.6428571428571429,
+   "averagePoints": 0.6,
    "playerStatus": "ok",
    "buyoutClause": 1000000,
    "lockedEnd": "2026-11-30T01:01:30+0100",
@@ -182,7 +182,7 @@
    "teamId": "16",
    "marketValue": 48018417,
    "points": 75,
-   "averagePoints": 5.769230769230769,
+   "averagePoints": 5.357142857142857,
    "playerStatus": "ok",
    "buyoutClause": 91332677,
    "lockedEnd": "2026-08-20T20:08:11+0200",
@@ -301,7 +301,7 @@
    "positionId": 3,
    "marketValue": 2263397,
    "points": 36,
-   "averagePoints": 2.5714285714285716,
+   "averagePoints": 2.4,
    "playerStatus": "ok"
   },
   {
@@ -346,7 +346,7 @@
    "positionId": 1,
    "marketValue": 55009696,
    "points": 90,
-   "averagePoints": 6.923076923076923,
+   "averagePoints": 6.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -437,21 +437,6 @@
    "marketValue": 944097,
    "points": 0,
    "averagePoints": 0.0,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2958",
-   "discr": "marketPlayerTeam",
-   "salePrice": 15390110,
-   "expirationDate": "2026-12-02T18:31:04+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Morcillo",
-   "positionId": 3,
-   "marketValue": 1514957,
-   "points": 47,
-   "averagePoints": 3.357142857142857,
    "playerStatus": "ok"
   },
   {
@@ -556,7 +541,7 @@
    "positionId": 2,
    "marketValue": 67959039,
    "points": 71,
-   "averagePoints": 5.461538461538462,
+   "averagePoints": 5.071428571428571,
    "playerStatus": "ok"
   },
   {
@@ -646,7 +631,7 @@
    "positionId": 3,
    "marketValue": 46408042,
    "points": 77,
-   "averagePoints": 5.5,
+   "averagePoints": 5.133333333333334,
    "playerStatus": "ok"
   },
   {
@@ -691,7 +676,7 @@
    "positionId": 3,
    "marketValue": 28785091,
    "points": 42,
-   "averagePoints": 3.0,
+   "averagePoints": 2.8,
    "playerStatus": "ok"
   },
   {
@@ -736,7 +721,7 @@
    "positionId": 4,
    "marketValue": 109187849,
    "points": 91,
-   "averagePoints": 6.5,
+   "averagePoints": 6.066666666666666,
    "playerStatus": "ok"
   },
   {
@@ -841,7 +826,7 @@
    "positionId": 4,
    "marketValue": 98507318,
    "points": 61,
-   "averagePoints": 6.1,
+   "averagePoints": 5.545454545454546,
    "playerStatus": "ok"
   },
   {
