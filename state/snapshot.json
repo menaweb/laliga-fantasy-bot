@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T14:01:14+0000",
+ "fetched_at": "2026-12-03T15:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -514,21 +514,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2516",
-   "discr": "marketPlayerTeam",
-   "salePrice": 12547460,
-   "expirationDate": "2026-12-05T22:02:21+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Puado",
-   "positionId": 3,
-   "marketValue": 1256375,
-   "points": 8,
-   "averagePoints": 1.1428571428571428,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3263",
    "discr": "marketPlayerTeam",
    "salePrice": 123541258,
@@ -556,36 +541,6 @@
    "marketValue": 1853528,
    "points": 32,
    "averagePoints": 2.2857142857142856,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "121",
-   "discr": "marketPlayerTeam",
-   "salePrice": 464968620,
-   "expirationDate": "2026-12-04T17:53:38+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Bartra",
-   "positionId": 2,
-   "marketValue": 47377865,
-   "points": 78,
-   "averagePoints": 5.571428571428571,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1565",
-   "discr": "marketPlayerTeam",
-   "salePrice": 467651550,
-   "expirationDate": "2026-12-04T17:53:53+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Barrios",
-   "positionId": 3,
-   "marketValue": 47278841,
-   "points": 61,
-   "averagePoints": 5.083333333333333,
    "playerStatus": "ok"
   },
   {
@@ -649,21 +604,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2530",
-   "discr": "marketPlayerTeam",
-   "salePrice": 676494330,
-   "expirationDate": "2026-12-04T17:53:30+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Huijsen",
-   "positionId": 2,
-   "marketValue": 68376959,
-   "points": 80,
-   "averagePoints": 5.714285714285714,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2479",
    "discr": "marketPlayerTeam",
    "salePrice": 98542511,
@@ -676,21 +616,6 @@
    "marketValue": 48295497,
    "points": 71,
    "averagePoints": 5.916666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "74",
-   "discr": "marketPlayerTeam",
-   "salePrice": 336700290,
-   "expirationDate": "2026-12-03T17:36:34+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Yuri",
-   "positionId": 2,
-   "marketValue": 33141555,
-   "points": 69,
-   "averagePoints": 5.3076923076923075,
    "playerStatus": "ok"
   },
   {
@@ -887,6 +812,66 @@
    "points": 161,
    "averagePoints": 10.733333333333333,
    "playerStatus": "ok"
+  },
+  {
+   "id": "2530",
+   "discr": "marketPlayerTeam",
+   "salePrice": 683769590,
+   "expirationDate": "2026-12-06T15:21:44+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Huijsen",
+   "positionId": 2,
+   "marketValue": 68376959,
+   "points": 80,
+   "averagePoints": 5.714285714285714,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "121",
+   "discr": "marketPlayerTeam",
+   "salePrice": 473778650,
+   "expirationDate": "2026-12-06T15:22:34+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Bartra",
+   "positionId": 2,
+   "marketValue": 47377865,
+   "points": 78,
+   "averagePoints": 5.571428571428571,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "74",
+   "discr": "marketPlayerTeam",
+   "salePrice": 331415550,
+   "expirationDate": "2026-12-06T15:22:40+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Yuri",
+   "positionId": 2,
+   "marketValue": 33141555,
+   "points": 69,
+   "averagePoints": 5.3076923076923075,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2516",
+   "discr": "marketPlayerTeam",
+   "salePrice": 12563750,
+   "expirationDate": "2026-12-06T15:23:30+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Puado",
+   "positionId": 3,
+   "marketValue": 1256375,
+   "points": 8,
+   "averagePoints": 1.1428571428571428,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -895,7 +880,7 @@
    "points": 818,
    "team_id": "37664721",
    "manager": "enriqsuar",
-   "teamValue": 653040363
+   "teamValue": 605761522
   },
   {
    "position": 2,
