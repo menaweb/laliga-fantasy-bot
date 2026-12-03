@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T22:01:08+0000",
+ "fetched_at": "2026-12-03T23:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -647,21 +647,6 @@
    "marketValue": 99223610,
    "points": 73,
    "averagePoints": 6.636363636363637,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2565",
-   "discr": "marketPlayerTeam",
-   "salePrice": 60139420,
-   "expirationDate": "2026-12-03T23:27:36+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "A. Fortuño",
-   "positionId": 1,
-   "marketValue": 6548721,
-   "points": 76,
-   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
