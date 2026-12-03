@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T17:01:10+0000",
+ "fetched_at": "2026-12-03T18:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -616,6 +616,51 @@
    "marketValue": 48295497,
    "points": 71,
    "averagePoints": 5.916666666666667,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3265",
+   "discr": "marketPlayerTeam",
+   "salePrice": 412523140,
+   "expirationDate": "2026-12-06T18:23:40+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Fofana",
+   "positionId": 3,
+   "marketValue": 41252314,
+   "points": 73,
+   "averagePoints": 6.636363636363637,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3262",
+   "discr": "marketPlayerTeam",
+   "salePrice": 196954900,
+   "expirationDate": "2026-12-06T18:23:47+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Félix Correia",
+   "positionId": 4,
+   "marketValue": 19695490,
+   "points": 73,
+   "averagePoints": 6.636363636363637,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3102",
+   "discr": "marketPlayerTeam",
+   "salePrice": 992236100,
+   "expirationDate": "2026-12-06T18:23:53+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Vini Jr.",
+   "positionId": 4,
+   "marketValue": 99223610,
+   "points": 73,
+   "averagePoints": 6.636363636363637,
    "playerStatus": "ok"
   },
   {
