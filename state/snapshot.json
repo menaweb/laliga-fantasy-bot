@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T09:01:10+0000",
+ "fetched_at": "2026-12-04T10:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -429,7 +429,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 4671285,
    "expirationDate": "2026-12-04T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "E. Militão",
