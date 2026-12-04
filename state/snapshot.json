@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T06:01:12+0000",
+ "fetched_at": "2026-12-04T07:01:21+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -755,6 +755,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3092",
+   "discr": "marketPlayerTeam",
+   "salePrice": 125478458,
+   "expirationDate": "2026-12-07T07:03:10+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Olmo",
+   "positionId": 3,
+   "marketValue": 46229017,
+   "points": 73,
+   "averagePoints": 6.083333333333333,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3265",
    "discr": "marketPlayerTeam",
    "salePrice": 412523140,
@@ -797,6 +812,21 @@
    "marketValue": 100336521,
    "points": 73,
    "averagePoints": 6.636363636363637,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3068",
+   "discr": "marketPlayerTeam",
+   "salePrice": 95480007,
+   "expirationDate": "2026-12-07T07:03:27+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Cabrera",
+   "positionId": 2,
+   "marketValue": 27288856,
+   "points": 72,
+   "averagePoints": 6.545454545454546,
    "playerStatus": "ok"
   },
   {
