@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T00:01:13+0000",
+ "fetched_at": "2026-12-04T01:01:50+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -993,42 +993,42 @@
    "points": 732,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 259911332
+   "teamValue": 260849514
   },
   {
    "position": 3,
    "points": 719,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 423267458
+   "teamValue": 425307452
   },
   {
    "position": 4,
    "points": 614,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 439894437
+   "teamValue": 443737038
   },
   {
    "position": 5,
    "points": 587,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 101426112
+   "teamValue": 100888046
   },
   {
    "position": 6,
    "points": 537,
    "team_id": "37675747",
    "manager": "Javi Trauma",
-   "teamValue": 239961279
+   "teamValue": 237553932
   },
   {
    "position": 7,
    "points": 537,
    "team_id": "37667518",
    "manager": "Rcoba",
-   "teamValue": 226933944
+   "teamValue": 228205900
   },
   {
    "position": 8,
@@ -1042,7 +1042,7 @@
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 34952185
+   "teamValue": 34705701
   }
  ]
 }
