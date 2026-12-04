@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T21:01:05+0000",
+ "fetched_at": "2026-12-04T22:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -111,8 +111,8 @@
    "positionId": 3,
    "teamId": "21",
    "marketValue": 11973629,
-   "points": 62,
-   "averagePoints": 4.133333333333334,
+   "points": 61,
+   "averagePoints": 4.066666666666666,
    "playerStatus": "ok",
    "buyoutClause": 15500000,
    "lockedEnd": "2026-12-16T20:15:04+0100",
@@ -361,8 +361,8 @@
    "nickname": "Q. Hartman",
    "positionId": 2,
    "marketValue": 1280057,
-   "points": 30,
-   "averagePoints": 2.0,
+   "points": 29,
+   "averagePoints": 1.9333333333333333,
    "playerStatus": "ok"
   },
   {
@@ -541,8 +541,8 @@
    "nickname": "Roberto",
    "positionId": 4,
    "marketValue": 46497292,
-   "points": 76,
-   "averagePoints": 5.066666666666666,
+   "points": 80,
+   "averagePoints": 5.333333333333333,
    "playerStatus": "ok"
   },
   {
@@ -946,9 +946,9 @@
    "nickname": "El Hilali",
    "positionId": 2,
    "marketValue": 35559636,
-   "points": 73,
-   "averagePoints": 5.214285714285714,
-   "playerStatus": "ok"
+   "points": 70,
+   "averagePoints": 5.0,
+   "playerStatus": "suspended"
   },
   {
    "id": "2403",
@@ -999,7 +999,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 820,
+   "points": 819,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 645156781
@@ -1013,28 +1013,28 @@
   },
   {
    "position": 3,
-   "points": 719,
+   "points": 716,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 426047362
   },
   {
    "position": 4,
-   "points": 614,
+   "points": 618,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 447273899
   },
   {
    "position": 5,
-   "points": 587,
+   "points": 586,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 100889282
   },
   {
    "position": 6,
-   "points": 538,
+   "points": 540,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 237557157
@@ -1048,7 +1048,7 @@
   },
   {
    "position": 8,
-   "points": 525,
+   "points": 524,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 147993349
