@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T18:01:09+0000",
+ "fetched_at": "2026-12-04T19:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -384,7 +384,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 33969478,
    "expirationDate": "2026-12-04T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Koski",
@@ -785,6 +785,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2932",
+   "discr": "marketPlayerTeam",
+   "salePrice": 432981370,
+   "expirationDate": "2026-12-07T19:57:18+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Ángel Pérez",
+   "positionId": 3,
+   "marketValue": 43298137,
+   "points": 87,
+   "averagePoints": 6.6923076923076925,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3262",
    "discr": "marketPlayerTeam",
    "salePrice": 196954900,
@@ -797,6 +812,21 @@
    "marketValue": 20292777,
    "points": 73,
    "averagePoints": 6.636363636363637,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3090",
+   "discr": "marketPlayerTeam",
+   "salePrice": 914785140,
+   "expirationDate": "2026-12-07T19:57:24+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Isco",
+   "positionId": 3,
+   "marketValue": 91478514,
+   "points": 91,
+   "averagePoints": 6.5,
    "playerStatus": "ok"
   },
   {
@@ -827,6 +857,21 @@
    "marketValue": 27289578,
    "points": 72,
    "averagePoints": 6.545454545454546,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2565",
+   "discr": "marketPlayerTeam",
+   "salePrice": 67560760,
+   "expirationDate": "2026-12-07T19:57:09+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "A. Fortuño",
+   "positionId": 1,
+   "marketValue": 6756176,
+   "points": 76,
+   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
