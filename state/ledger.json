@@ -1,6 +1,13 @@
 {
  "bids": [],
- "listings": [],
+ "listings": [
+  {
+   "market_id": "75785880",
+   "player_id": "2973",
+   "price": 13886259,
+   "listed_at": "2026-12-04T02:01:37+0000"
+  }
+ ],
  "handled_offers": [
   "83167330",
   "85986806",
@@ -31,13 +38,6 @@
   "253474891"
  ],
  "runs": [
-  {
-   "ts": "2026-11-15T05:01:03.380954+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-15T06:01:03.466552+00:00",
    "mode": "LIVE",
@@ -3524,6 +3524,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 22
+  },
+  {
+   "ts": "2026-12-04T02:01:14.744093+00:00",
+   "mode": "LIVE",
+   "actions": 1,
+   "spend": 0,
+   "requests": 23
   }
  ],
  "live_writes_seen": [
