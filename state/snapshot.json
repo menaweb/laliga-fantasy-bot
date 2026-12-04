@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T22:01:07+0000",
+ "fetched_at": "2026-12-04T23:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -111,8 +111,8 @@
    "positionId": 3,
    "teamId": "21",
    "marketValue": 11973629,
-   "points": 61,
-   "averagePoints": 4.066666666666666,
+   "points": 63,
+   "averagePoints": 4.2,
    "playerStatus": "ok",
    "buyoutClause": 15500000,
    "lockedEnd": "2026-12-16T20:15:04+0100",
@@ -325,7 +325,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 25757976,
    "expirationDate": "2026-12-05T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Agoumé",
@@ -361,8 +361,8 @@
    "nickname": "Q. Hartman",
    "positionId": 2,
    "marketValue": 1280057,
-   "points": 29,
-   "averagePoints": 1.9333333333333333,
+   "points": 30,
+   "averagePoints": 2.0,
    "playerStatus": "ok"
   },
   {
@@ -385,7 +385,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 14237630,
    "expirationDate": "2026-12-05T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Canales",
@@ -451,8 +451,8 @@
    "nickname": "Vanja Drkusic",
    "positionId": 2,
    "marketValue": 877537,
-   "points": 30,
-   "averagePoints": 2.142857142857143,
+   "points": 34,
+   "averagePoints": 2.4285714285714284,
    "playerStatus": "ok"
   },
   {
@@ -541,8 +541,8 @@
    "nickname": "Roberto",
    "positionId": 4,
    "marketValue": 46497292,
-   "points": 80,
-   "averagePoints": 5.333333333333333,
+   "points": 85,
+   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -556,8 +556,8 @@
    "nickname": "Pere Milla",
    "positionId": 4,
    "marketValue": 931885,
-   "points": 22,
-   "averagePoints": 1.4666666666666666,
+   "points": 27,
+   "averagePoints": 1.8,
    "playerStatus": "ok"
   },
   {
@@ -766,8 +766,8 @@
    "nickname": "Ángel Pérez",
    "positionId": 3,
    "marketValue": 43298137,
-   "points": 87,
-   "averagePoints": 6.214285714285714,
+   "points": 93,
+   "averagePoints": 6.642857142857143,
    "playerStatus": "ok"
   },
   {
@@ -841,8 +841,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 6756176,
-   "points": 77,
-   "averagePoints": 5.133333333333334,
+   "points": 82,
+   "averagePoints": 5.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -946,8 +946,8 @@
    "nickname": "El Hilali",
    "positionId": 2,
    "marketValue": 35559636,
-   "points": 70,
-   "averagePoints": 5.0,
+   "points": 74,
+   "averagePoints": 5.285714285714286,
    "playerStatus": "suspended"
   },
   {
@@ -999,7 +999,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 819,
+   "points": 833,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 645156781
@@ -1013,42 +1013,42 @@
   },
   {
    "position": 3,
-   "points": 716,
+   "points": 720,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 426047362
   },
   {
    "position": 4,
-   "points": 618,
+   "points": 623,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 447273899
   },
   {
    "position": 5,
-   "points": 586,
+   "points": 588,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 100889282
   },
   {
    "position": 6,
-   "points": 540,
+   "points": 546,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 237557157
   },
   {
    "position": 7,
-   "points": 538,
+   "points": 542,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 232828104
   },
   {
    "position": 8,
-   "points": 524,
+   "points": 526,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 147993349
