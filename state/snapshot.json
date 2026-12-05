@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T23:50:50+0000",
+ "fetched_at": "2026-12-05T00:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -979,6 +979,21 @@
    "points": 30,
    "averagePoints": 2.5,
    "playerStatus": "ok"
+  },
+  {
+   "id": "2938",
+   "discr": "marketPlayerTeam",
+   "salePrice": 347668990,
+   "expirationDate": "2026-12-08T00:59:09+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Koski",
+   "positionId": 2,
+   "marketValue": 34766899,
+   "points": 77,
+   "averagePoints": 5.133333333333334,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -994,7 +1009,7 @@
    "points": 732,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 260853925
+   "teamValue": 261733559
   },
   {
    "position": 3,
@@ -1008,21 +1023,21 @@
    "points": 623,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 447273899
+   "teamValue": 450571763
   },
   {
    "position": 5,
    "points": 588,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 100889282
+   "teamValue": 100400823
   },
   {
    "position": 6,
    "points": 546,
    "team_id": "37675747",
    "manager": "Javi Trauma",
-   "teamValue": 237557157
+   "teamValue": 235435593
   },
   {
    "position": 7,
@@ -1043,7 +1058,7 @@
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 34706338
+   "teamValue": 34480255
   }
  ]
 }
