@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:01:04+0000",
+ "fetched_at": "2026-12-05T21:01:00+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -426,51 +426,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2543",
-   "discr": "marketPlayerTeam",
-   "salePrice": 215425879,
-   "expirationDate": "2026-12-05T21:43:20+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Natan",
-   "positionId": 2,
-   "marketValue": 56404104,
-   "points": 82,
-   "averagePoints": 5.857142857142857,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3177",
-   "discr": "marketPlayerTeam",
-   "salePrice": 54574589,
-   "expirationDate": "2026-12-05T21:40:02+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Vanja Drkusic",
-   "positionId": 2,
-   "marketValue": 871429,
-   "points": 34,
-   "averagePoints": 2.4285714285714284,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3263",
-   "discr": "marketPlayerTeam",
-   "salePrice": 123541258,
-   "expirationDate": "2026-12-05T21:44:04+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Revivo",
-   "positionId": 2,
-   "marketValue": 14312427,
-   "points": 69,
-   "averagePoints": 6.2727272727272725,
-   "playerStatus": "ok"
-  },
-  {
    "id": "1614",
    "discr": "marketPlayerTeam",
    "salePrice": 18908220,
@@ -483,36 +438,6 @@
    "marketValue": 1785869,
    "points": 33,
    "averagePoints": 2.2,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2703",
-   "discr": "marketPlayerTeam",
-   "salePrice": 85421111,
-   "expirationDate": "2026-12-05T21:42:01+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Redondo",
-   "positionId": 3,
-   "marketValue": 3804612,
-   "points": 55,
-   "averagePoints": 4.230769230769231,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2520",
-   "discr": "marketPlayerTeam",
-   "salePrice": 125412589,
-   "expirationDate": "2026-12-05T21:41:48+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Roberto",
-   "positionId": 4,
-   "marketValue": 46945705,
-   "points": 85,
-   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -543,21 +468,6 @@
    "marketValue": 9970183,
    "points": 51,
    "averagePoints": 3.923076923076923,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2479",
-   "discr": "marketPlayerTeam",
-   "salePrice": 98542511,
-   "expirationDate": "2026-12-05T21:37:24+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Kike Salas",
-   "positionId": 2,
-   "marketValue": 49907976,
-   "points": 71,
-   "averagePoints": 5.916666666666667,
    "playerStatus": "ok"
   },
   {
@@ -993,6 +903,21 @@
    "marketValue": 3491537,
    "points": 56,
    "averagePoints": 3.7333333333333334,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2453",
+   "discr": "marketPlayerTeam",
+   "salePrice": 154278750,
+   "expirationDate": "2026-12-08T21:27:24+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Agoumé",
+   "positionId": 3,
+   "marketValue": 26410443,
+   "points": 66,
+   "averagePoints": 4.714285714285714,
    "playerStatus": "ok"
   }
  ],
