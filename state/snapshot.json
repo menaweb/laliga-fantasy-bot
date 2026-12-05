@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:01:00+0000",
+ "fetched_at": "2026-12-05T22:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -426,36 +426,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "1614",
-   "discr": "marketPlayerTeam",
-   "salePrice": 18908220,
-   "expirationDate": "2026-12-05T22:02:35+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Cardona",
-   "positionId": 2,
-   "marketValue": 1785869,
-   "points": 33,
-   "averagePoints": 2.2,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2400",
-   "discr": "marketPlayerTeam",
-   "salePrice": 9507150,
-   "expirationDate": "2026-12-05T22:02:27+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Pere Milla",
-   "positionId": 4,
-   "marketValue": 923604,
-   "points": 27,
-   "averagePoints": 1.8,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2556",
    "discr": "marketPlayerTeam",
    "salePrice": 75411452,
@@ -721,23 +691,8 @@
    "nickname": "Pedri",
    "positionId": 3,
    "marketValue": 108777811,
-   "points": 96,
-   "averagePoints": 6.0,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1674",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1503054870,
-   "expirationDate": "2026-12-05T22:02:15+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Arda Güler",
-   "positionId": 3,
-   "marketValue": 152737187,
-   "points": 161,
-   "averagePoints": 10.733333333333333,
+   "points": 97,
+   "averagePoints": 6.0625,
    "playerStatus": "ok"
   },
   {
@@ -945,21 +900,21 @@
   },
   {
    "position": 4,
-   "points": 627,
+   "points": 628,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 469108121
   },
   {
    "position": 5,
-   "points": 613,
+   "points": 619,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 96909286
   },
   {
    "position": 6,
-   "points": 559,
+   "points": 560,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 235435593
