@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T13:01:08+0000",
+ "fetched_at": "2026-12-05T14:01:05+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -391,8 +391,8 @@
    "nickname": "Canales",
    "positionId": 3,
    "marketValue": 14268227,
-   "points": 55,
-   "averagePoints": 3.6666666666666665,
+   "points": 61,
+   "averagePoints": 4.066666666666666,
    "playerStatus": "ok"
   },
   {
@@ -618,7 +618,7 @@
    "marketValue": 9347823,
    "points": 67,
    "averagePoints": 6.090909090909091,
-   "playerStatus": "ok"
+   "playerStatus": "injured"
   },
   {
    "id": "2384",
@@ -1036,7 +1036,7 @@
   },
   {
    "position": 2,
-   "points": 732,
+   "points": 734,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 261733559
@@ -1057,7 +1057,7 @@
   },
   {
    "position": 5,
-   "points": 588,
+   "points": 598,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 100400823
