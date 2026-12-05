@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T14:01:05+0000",
+ "fetched_at": "2026-12-05T15:01:17+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -271,8 +271,8 @@
    "nickname": "D. Villares",
    "positionId": 3,
    "marketValue": 745141,
-   "points": 25,
-   "averagePoints": 1.6666666666666667,
+   "points": 27,
+   "averagePoints": 1.8,
    "playerStatus": "ok"
   },
   {
@@ -376,8 +376,8 @@
    "nickname": "Aaron",
    "positionId": 2,
    "marketValue": 786059,
-   "points": 6,
-   "averagePoints": 0.5,
+   "points": 10,
+   "averagePoints": 0.8333333333333334,
    "playerStatus": "ok"
   },
   {
@@ -391,8 +391,8 @@
    "nickname": "Canales",
    "positionId": 3,
    "marketValue": 14268227,
-   "points": 61,
-   "averagePoints": 4.066666666666666,
+   "points": 67,
+   "averagePoints": 4.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -991,8 +991,8 @@
    "nickname": "Almeida",
    "positionId": 3,
    "marketValue": 730983,
-   "points": 30,
-   "averagePoints": 2.3076923076923075,
+   "points": 33,
+   "averagePoints": 2.5384615384615383,
    "playerStatus": "ok"
   },
   {
@@ -1036,7 +1036,7 @@
   },
   {
    "position": 2,
-   "points": 734,
+   "points": 748,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 261733559
@@ -1057,7 +1057,7 @@
   },
   {
    "position": 5,
-   "points": 598,
+   "points": 606,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 100400823
@@ -1071,7 +1071,7 @@
   },
   {
    "position": 7,
-   "points": 542,
+   "points": 544,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 234029663
