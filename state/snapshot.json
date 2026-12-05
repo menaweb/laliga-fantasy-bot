@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T16:01:08+0000",
+ "fetched_at": "2026-12-05T17:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -27,8 +27,8 @@
    "positionId": 1,
    "teamId": "14",
    "marketValue": 4332226,
-   "points": 54,
-   "averagePoints": 4.909090909090909,
+   "points": 55,
+   "averagePoints": 5.0,
    "playerStatus": "ok",
    "buyoutClause": 5500000,
    "lockedEnd": "2026-12-04T11:41:19+0100",
@@ -195,8 +195,8 @@
    "positionId": 4,
    "teamId": "14",
    "marketValue": 19914583,
-   "points": 65,
-   "averagePoints": 5.0,
+   "points": 68,
+   "averagePoints": 5.230769230769231,
    "playerStatus": "ok",
    "buyoutClause": 35846249,
    "lockedEnd": "2026-12-06T20:29:31+0100",
@@ -355,7 +355,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 1280057,
    "expirationDate": "2026-12-05T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Q. Hartman",
@@ -385,7 +385,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 14237630,
    "expirationDate": "2026-12-05T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Canales",
@@ -631,8 +631,8 @@
    "nickname": "Unai Lopez",
    "positionId": 3,
    "marketValue": 40301031,
-   "points": 77,
-   "averagePoints": 5.133333333333334,
+   "points": 79,
+   "averagePoints": 5.266666666666667,
    "playerStatus": "ok"
   },
   {
@@ -1024,6 +1024,21 @@
    "points": 88,
    "averagePoints": 5.866666666666666,
    "playerStatus": "ok"
+  },
+  {
+   "id": "2963",
+   "discr": "marketPlayerTeam",
+   "salePrice": 7500000,
+   "expirationDate": "2026-12-08T17:07:47+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Quagliata",
+   "positionId": 2,
+   "marketValue": 3491537,
+   "points": 56,
+   "averagePoints": 3.7333333333333334,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -1036,17 +1051,17 @@
   },
   {
    "position": 2,
-   "points": 752,
+   "points": 751,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 261733559
   },
   {
    "position": 3,
-   "points": 721,
+   "points": 723,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 388308034
+   "teamValue": 391799571
   },
   {
    "position": 4,
@@ -1057,10 +1072,10 @@
   },
   {
    "position": 5,
-   "points": 606,
+   "points": 604,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 100400823
+   "teamValue": 96909286
   },
   {
    "position": 6,
@@ -1078,7 +1093,7 @@
   },
   {
    "position": 8,
-   "points": 532,
+   "points": 535,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 149637940
