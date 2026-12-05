@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T17:05:46+0000",
+ "fetched_at": "2026-12-05T18:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -27,8 +27,8 @@
    "positionId": 1,
    "teamId": "14",
    "marketValue": 4332226,
-   "points": 55,
-   "averagePoints": 5.0,
+   "points": 61,
+   "averagePoints": 5.545454545454546,
    "playerStatus": "ok",
    "buyoutClause": 5500000,
    "lockedEnd": "2026-12-04T11:41:19+0100",
@@ -42,7 +42,7 @@
    "teamId": "16",
    "marketValue": 713026,
    "points": 9,
-   "averagePoints": 0.6,
+   "averagePoints": 0.5625,
    "playerStatus": "ok",
    "buyoutClause": 1000000,
    "lockedEnd": "2026-11-30T01:01:30+0100",
@@ -182,7 +182,7 @@
    "teamId": "16",
    "marketValue": 49768881,
    "points": 75,
-   "averagePoints": 5.357142857142857,
+   "averagePoints": 5.0,
    "playerStatus": "ok",
    "buyoutClause": 91332677,
    "lockedEnd": "2026-08-20T20:08:11+0200",
@@ -195,8 +195,8 @@
    "positionId": 4,
    "teamId": "14",
    "marketValue": 19914583,
-   "points": 68,
-   "averagePoints": 5.230769230769231,
+   "points": 75,
+   "averagePoints": 5.769230769230769,
    "playerStatus": "ok",
    "buyoutClause": 35846249,
    "lockedEnd": "2026-12-06T20:29:31+0100",
@@ -422,7 +422,7 @@
    "positionId": 2,
    "marketValue": 884185,
    "points": 31,
-   "averagePoints": 2.2142857142857144,
+   "averagePoints": 2.066666666666667,
    "playerStatus": "ok"
   },
   {
@@ -497,7 +497,7 @@
    "positionId": 2,
    "marketValue": 1785869,
    "points": 32,
-   "averagePoints": 2.2857142857142856,
+   "averagePoints": 2.1333333333333333,
    "playerStatus": "ok"
   },
   {
@@ -557,7 +557,7 @@
    "positionId": 3,
    "marketValue": 9970183,
    "points": 47,
-   "averagePoints": 3.9166666666666665,
+   "averagePoints": 3.6153846153846154,
    "playerStatus": "ok"
   },
   {
@@ -631,8 +631,8 @@
    "nickname": "Unai Lopez",
    "positionId": 3,
    "marketValue": 40301031,
-   "points": 79,
-   "averagePoints": 5.266666666666667,
+   "points": 84,
+   "averagePoints": 5.6,
    "playerStatus": "ok"
   },
   {
@@ -647,7 +647,7 @@
    "positionId": 3,
    "marketValue": 48382252,
    "points": 79,
-   "averagePoints": 5.266666666666667,
+   "averagePoints": 4.9375,
    "playerStatus": "ok"
   },
   {
@@ -692,7 +692,7 @@
    "positionId": 4,
    "marketValue": 6195337,
    "points": 45,
-   "averagePoints": 3.4615384615384617,
+   "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
   },
   {
@@ -1051,14 +1051,14 @@
   },
   {
    "position": 2,
-   "points": 750,
+   "points": 762,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 261733559
   },
   {
    "position": 3,
-   "points": 723,
+   "points": 728,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 391799571
@@ -1072,31 +1072,31 @@
   },
   {
    "position": 5,
-   "points": 604,
+   "points": 608,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 96909286
   },
   {
    "position": 6,
-   "points": 546,
+   "points": 549,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 235435593
   },
   {
    "position": 7,
+   "points": 548,
+   "team_id": "37682094",
+   "manager": "menaweb",
+   "teamValue": 149637940
+  },
+  {
+   "position": 8,
    "points": 544,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 234029663
-  },
-  {
-   "position": 8,
-   "points": 535,
-   "team_id": "37682094",
-   "manager": "menaweb",
-   "teamValue": 149637940
   },
   {
    "position": 9,
