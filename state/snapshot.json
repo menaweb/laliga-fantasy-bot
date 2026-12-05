@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T17:01:07+0000",
+ "fetched_at": "2026-12-05T17:05:46+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -1051,7 +1051,7 @@
   },
   {
    "position": 2,
-   "points": 751,
+   "points": 750,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 261733559
