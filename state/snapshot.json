@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T15:01:03+0000",
+ "fetched_at": "2026-12-06T16:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -272,7 +272,7 @@
    "positionId": 2,
    "marketValue": 1988168,
    "points": 31,
-   "averagePoints": 2.2142857142857144,
+   "averagePoints": 2.066666666666667,
    "playerStatus": "ok"
   },
   {
@@ -526,8 +526,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 33631795,
-   "points": 100,
-   "averagePoints": 7.142857142857143,
+   "points": 102,
+   "averagePoints": 6.8,
    "playerStatus": "ok"
   },
   {
@@ -602,7 +602,7 @@
    "positionId": 3,
    "marketValue": 5129546,
    "points": 42,
-   "averagePoints": 3.5,
+   "averagePoints": 3.230769230769231,
    "playerStatus": "ok"
   },
   {
@@ -617,7 +617,7 @@
    "positionId": 3,
    "marketValue": 27565577,
    "points": 44,
-   "averagePoints": 2.933333333333333,
+   "averagePoints": 2.75,
    "playerStatus": "ok"
   },
   {
@@ -707,7 +707,7 @@
    "positionId": 4,
    "marketValue": 102270221,
    "points": 73,
-   "averagePoints": 6.636363636363637,
+   "averagePoints": 6.083333333333333,
    "playerStatus": "ok"
   },
   {
@@ -796,8 +796,8 @@
    "nickname": "H. Rincón",
    "positionId": 2,
    "marketValue": 2418274,
-   "points": 40,
-   "averagePoints": 2.857142857142857,
+   "points": 41,
+   "averagePoints": 2.7333333333333334,
    "playerStatus": "ok"
   },
   {
@@ -811,8 +811,8 @@
    "nickname": "Nico Williams",
    "positionId": 4,
    "marketValue": 98598255,
-   "points": 87,
-   "averagePoints": 7.25,
+   "points": 86,
+   "averagePoints": 6.615384615384615,
    "playerStatus": "ok"
   },
   {
@@ -909,7 +909,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 833,
+   "points": 834,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 759537194
@@ -923,7 +923,7 @@
   },
   {
    "position": 3,
-   "points": 744,
+   "points": 747,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 300862734
@@ -944,7 +944,7 @@
   },
   {
    "position": 6,
-   "points": 571,
+   "points": 568,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 234492375
