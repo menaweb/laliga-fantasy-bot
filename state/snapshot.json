@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T16:01:08+0000",
+ "fetched_at": "2026-12-06T17:00:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -526,8 +526,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 33631795,
-   "points": 102,
-   "averagePoints": 6.8,
+   "points": 103,
+   "averagePoints": 6.866666666666666,
    "playerStatus": "ok"
   },
   {
@@ -601,8 +601,8 @@
    "nickname": "Peio Canales",
    "positionId": 3,
    "marketValue": 5129546,
-   "points": 42,
-   "averagePoints": 3.230769230769231,
+   "points": 41,
+   "averagePoints": 3.1538461538461537,
    "playerStatus": "ok"
   },
   {
@@ -706,8 +706,8 @@
    "nickname": "Vini Jr.",
    "positionId": 4,
    "marketValue": 102270221,
-   "points": 73,
-   "averagePoints": 6.083333333333333,
+   "points": 74,
+   "averagePoints": 6.166666666666667,
    "playerStatus": "ok"
   },
   {
@@ -796,8 +796,8 @@
    "nickname": "H. Rincón",
    "positionId": 2,
    "marketValue": 2418274,
-   "points": 41,
-   "averagePoints": 2.7333333333333334,
+   "points": 40,
+   "averagePoints": 2.6666666666666665,
    "playerStatus": "ok"
   },
   {
@@ -909,7 +909,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 834,
+   "points": 841,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 759537194
@@ -951,7 +951,7 @@
   },
   {
    "position": 7,
-   "points": 564,
+   "points": 565,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 232917179
