@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T22:01:03+0000",
+ "fetched_at": "2026-12-06T23:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -436,8 +436,8 @@
    "nickname": "Natan",
    "positionId": 2,
    "marketValue": 55786856,
-   "points": 80,
-   "averagePoints": 5.333333333333333,
+   "points": 82,
+   "averagePoints": 5.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -676,8 +676,8 @@
    "nickname": "Isco",
    "positionId": 3,
    "marketValue": 90189607,
-   "points": 98,
-   "averagePoints": 6.533333333333333,
+   "points": 103,
+   "averagePoints": 6.866666666666666,
    "playerStatus": "ok"
   },
   {
@@ -879,14 +879,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 855,
+   "points": 862,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 759537194
   },
   {
    "position": 2,
-   "points": 799,
+   "points": 803,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 191652662
@@ -900,7 +900,7 @@
   },
   {
    "position": 4,
-   "points": 641,
+   "points": 643,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 424752347
@@ -914,24 +914,24 @@
   },
   {
    "position": 6,
-   "points": 573,
+   "points": 577,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 234492375
   },
   {
    "position": 7,
+   "points": 572,
+   "team_id": "37675747",
+   "manager": "Javi Trauma",
+   "teamValue": 232917179
+  },
+  {
+   "position": 8,
    "points": 571,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 150943309
-  },
-  {
-   "position": 8,
-   "points": 570,
-   "team_id": "37675747",
-   "manager": "Javi Trauma",
-   "teamValue": 232917179
   },
   {
    "position": 9,
