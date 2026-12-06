@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T13:01:05+0000",
+ "fetched_at": "2026-12-06T14:01:05+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -56,7 +56,7 @@
    "teamId": "7",
    "marketValue": 7588702,
    "points": 55,
-   "averagePoints": 3.9285714285714284,
+   "averagePoints": 3.6666666666666665,
    "playerStatus": "ok",
    "buyoutClause": 9400000,
    "lockedEnd": "2026-12-01T17:26:33+0100",
@@ -154,7 +154,7 @@
    "teamId": "7",
    "marketValue": 7338430,
    "points": 53,
-   "averagePoints": 4.076923076923077,
+   "averagePoints": 3.7857142857142856,
    "playerStatus": "ok",
    "buyoutClause": 10291509,
    "lockedEnd": "2026-10-19T23:11:39+0200",
@@ -422,7 +422,7 @@
    "positionId": 4,
    "marketValue": 1227148,
    "points": 4,
-   "averagePoints": 0.6666666666666666,
+   "averagePoints": 0.5714285714285714,
    "playerStatus": "ok"
   },
   {
@@ -467,7 +467,7 @@
    "positionId": 3,
    "marketValue": 3794156,
    "points": 55,
-   "averagePoints": 4.230769230769231,
+   "averagePoints": 3.9285714285714284,
    "playerStatus": "ok"
   },
   {
@@ -542,7 +542,7 @@
    "positionId": 2,
    "marketValue": 6826653,
    "points": 37,
-   "averagePoints": 2.642857142857143,
+   "averagePoints": 2.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -753,7 +753,7 @@
    "marketValue": 110743233,
    "points": 99,
    "averagePoints": 6.1875,
-   "playerStatus": "doubtful"
+   "playerStatus": "injured"
   },
   {
    "id": "121",
@@ -961,7 +961,7 @@
   },
   {
    "position": 2,
-   "points": 762,
+   "points": 761,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 262649014
@@ -996,17 +996,17 @@
   },
   {
    "position": 7,
+   "points": 558,
+   "team_id": "37667518",
+   "manager": "Rcoba",
+   "teamValue": 234492375
+  },
+  {
+   "position": 8,
    "points": 554,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 150943309
-  },
-  {
-   "position": 8,
-   "points": 549,
-   "team_id": "37667518",
-   "manager": "Rcoba",
-   "teamValue": 234492375
   },
   {
    "position": 9,
