@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T20:01:02+0000",
+ "fetched_at": "2026-12-07T21:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -12,7 +12,7 @@
   "closingWeekDate": "2026-12-08T03:00:00+01:00"
  },
  "money": 18891641,
- "investment": 0,
+ "investment": 18500000,
  "team": {
   "teamValue": 144257612,
   "teamPoints": 525,
@@ -70,7 +70,7 @@
    "teamId": "12",
    "marketValue": 1347453,
    "points": 32,
-   "averagePoints": 2.2857142857142856,
+   "averagePoints": 2.1333333333333333,
    "playerStatus": "ok",
    "buyoutClause": 10209502,
    "lockedEnd": "2026-09-29T21:01:19+0200",
@@ -97,8 +97,8 @@
    "positionId": 2,
    "teamId": "17",
    "marketValue": 25042596,
-   "points": 63,
-   "averagePoints": 4.5,
+   "points": 65,
+   "averagePoints": 4.333333333333333,
    "playerStatus": "ok",
    "buyoutClause": 35899764,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -125,8 +125,8 @@
    "positionId": 3,
    "teamId": "12",
    "marketValue": 2277763,
-   "points": 48,
-   "averagePoints": 4.363636363636363,
+   "points": 47,
+   "averagePoints": 3.9166666666666665,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -227,7 +227,7 @@
    "positionId": 5,
    "marketValue": 709856,
    "points": 10,
-   "averagePoints": 0.7142857142857143,
+   "averagePoints": 0.6666666666666666,
    "playerStatus": "ok"
   },
   {
@@ -541,8 +541,8 @@
    "nickname": "Kike Salas",
    "positionId": 2,
    "marketValue": 51453240,
-   "points": 71,
-   "averagePoints": 5.916666666666667,
+   "points": 70,
+   "averagePoints": 5.384615384615385,
    "playerStatus": "ok"
   },
   {
@@ -677,7 +677,7 @@
    "positionId": 3,
    "marketValue": 44554285,
    "points": 73,
-   "averagePoints": 6.636363636363637,
+   "averagePoints": 6.083333333333333,
    "playerStatus": "ok"
   },
   {
@@ -692,7 +692,7 @@
    "positionId": 4,
    "marketValue": 21843644,
    "points": 73,
-   "averagePoints": 6.636363636363637,
+   "averagePoints": 6.083333333333333,
    "playerStatus": "ok"
   },
   {
@@ -886,8 +886,8 @@
    "nickname": "Agoumé",
    "positionId": 3,
    "marketValue": 27595222,
-   "points": 66,
-   "averagePoints": 4.714285714285714,
+   "points": 68,
+   "averagePoints": 4.533333333333333,
    "playerStatus": "ok"
   },
   {
@@ -1005,28 +1005,28 @@
   },
   {
    "position": 4,
-   "points": 643,
+   "points": 642,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 474922663
   },
   {
    "position": 5,
-   "points": 624,
+   "points": 619,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 96130537
   },
   {
    "position": 6,
-   "points": 577,
+   "points": 583,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 239945542
   },
   {
    "position": 7,
-   "points": 572,
+   "points": 571,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 230540886
