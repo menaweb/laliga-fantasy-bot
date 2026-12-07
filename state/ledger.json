@@ -33,13 +33,6 @@
  ],
  "runs": [
   {
-   "ts": "2026-11-18T06:01:06.069531+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
-  {
    "ts": "2026-11-18T07:01:07.978752+00:00",
    "mode": "LIVE",
    "error": "bug: HTTPSConnectionPool(host='fantasy-api.llt-services.com', port=443): Read timed out. (read timeout=20)"
@@ -3521,6 +3514,13 @@
   },
   {
    "ts": "2026-12-07T03:01:08.253979+00:00",
+   "mode": "LIVE",
+   "actions": 0,
+   "spend": 0,
+   "requests": 22
+  },
+  {
+   "ts": "2026-12-07T04:01:03.566171+00:00",
    "mode": "LIVE",
    "actions": 0,
    "spend": 0,
