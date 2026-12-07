@@ -1,5 +1,15 @@
 {
- "bids": [],
+ "bids": [
+  {
+   "market_id": "76971905",
+   "player_id": "3125",
+   "money": 18500000,
+   "kind": "offer",
+   "bid_id": "259339530",
+   "placed_at": "2026-12-07T20:01:25+0000",
+   "reason": "HUECO MED +3.2 pts al once · 4.3 pts esp (ppg 4.5×1.0+prior 8.0 · ok · @ BET 1.02 · prob starter 90% · tend7 +2%)"
+  }
+ ],
  "listings": [],
  "handled_offers": [
   "83167330",
@@ -32,13 +42,6 @@
   "254882997"
  ],
  "runs": [
-  {
-   "ts": "2026-11-18T21:51:14.152096+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-18T22:01:03.294523+00:00",
    "mode": "LIVE",
@@ -3527,6 +3530,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 22
+  },
+  {
+   "ts": "2026-12-07T20:01:01.333892+00:00",
+   "mode": "LIVE",
+   "actions": 1,
+   "spend": 18500000,
+   "requests": 23
   }
  ],
  "live_writes_seen": [
