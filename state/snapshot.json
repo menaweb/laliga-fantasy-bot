@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T21:46:24+0000",
+ "fetched_at": "2026-12-07T22:01:06+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -97,8 +97,8 @@
    "positionId": 2,
    "teamId": "17",
    "marketValue": 25042596,
-   "points": 65,
-   "averagePoints": 4.333333333333333,
+   "points": 70,
+   "averagePoints": 4.666666666666667,
    "playerStatus": "ok",
    "buyoutClause": 35899764,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -125,8 +125,8 @@
    "positionId": 3,
    "teamId": "12",
    "marketValue": 2277763,
-   "points": 47,
-   "averagePoints": 3.9166666666666665,
+   "points": 48,
+   "averagePoints": 4.0,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -541,8 +541,8 @@
    "nickname": "Kike Salas",
    "positionId": 2,
    "marketValue": 51453240,
-   "points": 72,
-   "averagePoints": 5.538461538461538,
+   "points": 82,
+   "averagePoints": 6.3076923076923075,
    "playerStatus": "ok"
   },
   {
@@ -676,8 +676,8 @@
    "nickname": "Fofana",
    "positionId": 3,
    "marketValue": 44554285,
-   "points": 77,
-   "averagePoints": 6.416666666666667,
+   "points": 82,
+   "averagePoints": 6.833333333333333,
    "playerStatus": "ok"
   },
   {
@@ -691,8 +691,8 @@
    "nickname": "Félix Correia",
    "positionId": 4,
    "marketValue": 21843644,
-   "points": 78,
-   "averagePoints": 6.5,
+   "points": 84,
+   "averagePoints": 7.0,
    "playerStatus": "ok"
   },
   {
@@ -886,8 +886,8 @@
    "nickname": "Agoumé",
    "positionId": 3,
    "marketValue": 27595222,
-   "points": 67,
-   "averagePoints": 4.466666666666667,
+   "points": 71,
+   "averagePoints": 4.733333333333333,
    "playerStatus": "ok"
   },
   {
@@ -1014,14 +1014,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 871,
+   "points": 882,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 765713123
   },
   {
    "position": 2,
-   "points": 803,
+   "points": 810,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 193639097
@@ -1035,35 +1035,35 @@
   },
   {
    "position": 4,
-   "points": 644,
+   "points": 654,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 474922663
   },
   {
    "position": 5,
-   "points": 619,
+   "points": 620,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 96130537
   },
   {
    "position": 6,
-   "points": 582,
+   "points": 588,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 239945542
   },
   {
    "position": 7,
-   "points": 578,
+   "points": 584,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 230540886
   },
   {
    "position": 8,
-   "points": 571,
+   "points": 579,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 144257612
