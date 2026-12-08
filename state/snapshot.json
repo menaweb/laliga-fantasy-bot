@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T20:18:23+0000",
+ "fetched_at": "2026-12-08T21:01:04+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -501,6 +501,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3263",
+   "discr": "marketPlayerTeam",
+   "salePrice": 87548454,
+   "expirationDate": "2026-12-11T21:55:16+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Revivo",
+   "positionId": 2,
+   "marketValue": 14271018,
+   "points": 70,
+   "averagePoints": 5.833333333333333,
+   "playerStatus": "ok"
+  },
+  {
    "id": "1614",
    "discr": "marketPlayerTeam",
    "salePrice": 17086400,
@@ -559,6 +574,21 @@
    "points": 27,
    "averagePoints": 1.8,
    "playerStatus": "ok"
+  },
+  {
+   "id": "2556",
+   "discr": "marketPlayerTeam",
+   "salePrice": 88888888,
+   "expirationDate": "2026-12-11T21:54:31+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Buchanan",
+   "positionId": 3,
+   "marketValue": 10405141,
+   "points": 51,
+   "averagePoints": 3.923076923076923,
+   "playerStatus": "doubtful"
   },
   {
    "id": "2479",
@@ -756,6 +786,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3100",
+   "discr": "marketPlayerTeam",
+   "salePrice": 324521546,
+   "expirationDate": "2026-12-11T21:55:05+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Pedri",
+   "positionId": 3,
+   "marketValue": 107839725,
+   "points": 99,
+   "averagePoints": 6.1875,
+   "playerStatus": "injured"
+  },
+  {
    "id": "1674",
    "discr": "marketPlayerTeam",
    "salePrice": 1557512970,
@@ -876,10 +921,25 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2561",
+   "discr": "marketPlayerTeam",
+   "salePrice": 121848754,
+   "expirationDate": "2026-12-11T21:55:26+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Hancko",
+   "positionId": 2,
+   "marketValue": 57569856,
+   "points": 85,
+   "averagePoints": 5.3125,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2453",
    "discr": "marketPlayerTeam",
-   "salePrice": 154278750,
-   "expirationDate": "2026-12-08T21:27:24+01:00",
+   "salePrice": 98858986,
+   "expirationDate": "2026-12-11T21:54:55+01:00",
    "numberOfBids": null,
    "seller": "37668923",
    "myBid": null,
