@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:01:16+0000",
+ "fetched_at": "2026-12-08T19:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -682,6 +682,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2932",
+   "discr": "marketPlayerTeam",
+   "salePrice": 488259120,
+   "expirationDate": "2026-12-11T19:41:36+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Ángel Pérez",
+   "positionId": 3,
+   "marketValue": 48825912,
+   "points": 93,
+   "averagePoints": 6.642857142857143,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3262",
    "discr": "marketPlayerTeam",
    "salePrice": 213284630,
@@ -697,6 +712,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3090",
+   "discr": "marketPlayerTeam",
+   "salePrice": 907230140,
+   "expirationDate": "2026-12-11T19:41:43+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Isco",
+   "positionId": 3,
+   "marketValue": 90723014,
+   "points": 103,
+   "averagePoints": 6.866666666666666,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3068",
    "discr": "marketPlayerTeam",
    "salePrice": 85685478,
@@ -709,6 +739,21 @@
    "marketValue": 28534858,
    "points": 72,
    "averagePoints": 6.0,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2565",
+   "discr": "marketPlayerTeam",
+   "salePrice": 74151180,
+   "expirationDate": "2026-12-11T19:41:23+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "A. Fortuño",
+   "positionId": 1,
+   "marketValue": 7415118,
+   "points": 82,
+   "averagePoints": 5.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -814,6 +859,21 @@
    "marketValue": 99291583,
    "points": 89,
    "averagePoints": 6.846153846153846,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2938",
+   "discr": "marketPlayerTeam",
+   "salePrice": 351272470,
+   "expirationDate": "2026-12-11T19:41:29+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Koski",
+   "positionId": 2,
+   "marketValue": 35127247,
+   "points": 77,
+   "averagePoints": 5.133333333333334,
    "playerStatus": "ok"
   },
   {
