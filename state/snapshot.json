@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T21:01:06+0000",
+ "fetched_at": "2026-12-09T22:01:06+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -603,21 +603,6 @@
    "marketValue": 50277468,
    "points": 93,
    "averagePoints": 6.642857142857143,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3262",
-   "discr": "marketPlayerTeam",
-   "salePrice": 213284630,
-   "expirationDate": "2026-12-09T22:03:18+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Félix Correia",
-   "positionId": 4,
-   "marketValue": 22866792,
-   "points": 84,
-   "averagePoints": 7.0,
    "playerStatus": "ok"
   },
   {
