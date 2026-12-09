@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T20:01:07+0000",
+ "fetched_at": "2026-12-09T20:40:16+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -181,8 +181,8 @@
    "positionId": 4,
    "teamId": "14",
    "marketValue": 22287146,
-   "points": 74,
-   "averagePoints": 5.6923076923076925,
+   "points": 75,
+   "averagePoints": 5.769230769230769,
    "playerStatus": "ok",
    "buyoutClause": 35846249,
    "lockedEnd": "2026-12-06T20:29:31+0100",
@@ -721,8 +721,8 @@
    "nickname": "Yuri",
    "positionId": 2,
    "marketValue": 31743024,
-   "points": 73,
-   "averagePoints": 5.214285714285714,
+   "points": 74,
+   "averagePoints": 5.285714285714286,
    "playerStatus": "injured"
   },
   {
@@ -826,8 +826,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 32825198,
-   "points": 111,
-   "averagePoints": 7.4,
+   "points": 119,
+   "averagePoints": 7.933333333333334,
    "playerStatus": "ok"
   },
   {
@@ -901,8 +901,8 @@
    "nickname": "Ratiu",
    "positionId": 2,
    "marketValue": 18020228,
-   "points": 54,
-   "averagePoints": 4.153846153846154,
+   "points": 53,
+   "averagePoints": 4.076923076923077,
    "playerStatus": "ok"
   },
   {
@@ -976,8 +976,8 @@
    "nickname": "Peio Canales",
    "positionId": 3,
    "marketValue": 4964914,
-   "points": 44,
-   "averagePoints": 3.3846153846153846,
+   "points": 45,
+   "averagePoints": 3.4615384615384617,
    "playerStatus": "ok"
   },
   {
@@ -1006,8 +1006,8 @@
    "nickname": "Nico Williams",
    "positionId": 4,
    "marketValue": 98578562,
-   "points": 89,
-   "averagePoints": 6.357142857142857,
+   "points": 90,
+   "averagePoints": 6.428571428571429,
    "playerStatus": "ok"
   },
   {
