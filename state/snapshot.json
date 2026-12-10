@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T20:01:07+0000",
+ "fetched_at": "2026-12-10T21:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -355,7 +355,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 8357882,
    "expirationDate": "2026-12-11T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Jonny Otto",
@@ -876,21 +876,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3023",
-   "discr": "marketPlayerTeam",
-   "salePrice": 6000000,
-   "expirationDate": "2026-12-11T23:13:14+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Peio Canales",
-   "positionId": 3,
-   "marketValue": 4925277,
-   "points": 45,
-   "averagePoints": 3.4615384615384617,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3116",
    "discr": "marketPlayerTeam",
    "salePrice": 40000000,
@@ -1016,7 +1001,7 @@
    "points": 764,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 416203254
+   "teamValue": 411277977
   },
   {
    "position": 4,
