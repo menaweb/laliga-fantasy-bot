@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T16:01:14+0000",
+ "fetched_at": "2026-12-10T17:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -978,6 +978,21 @@
    "marketValue": 72531456,
    "points": 92,
    "averagePoints": 6.133333333333334,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3208",
+   "discr": "marketPlayerTeam",
+   "salePrice": 75000000,
+   "expirationDate": "2026-12-13T17:27:36+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Rodri",
+   "positionId": 3,
+   "marketValue": 74046005,
+   "points": 81,
+   "averagePoints": 6.230769230769231,
    "playerStatus": "ok"
   }
  ],
