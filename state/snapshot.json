@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T15:01:14+0000",
+ "fetched_at": "2026-12-10T16:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -603,21 +603,6 @@
    "marketValue": 23362051,
    "points": 84,
    "averagePoints": 7.0,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3068",
-   "discr": "marketPlayerTeam",
-   "salePrice": 85685478,
-   "expirationDate": "2026-12-10T16:56:56+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Cabrera",
-   "positionId": 2,
-   "marketValue": 29234910,
-   "points": 72,
-   "averagePoints": 6.0,
    "playerStatus": "ok"
   },
   {
