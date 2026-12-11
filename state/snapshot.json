@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T20:44:35+0000",
+ "fetched_at": "2026-12-11T21:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -301,8 +301,8 @@
    "nickname": "Vlachodimos",
    "positionId": 1,
    "marketValue": 16810544,
-   "points": 88,
-   "averagePoints": 5.5,
+   "points": 87,
+   "averagePoints": 5.4375,
    "playerStatus": "ok"
   },
   {
@@ -340,7 +340,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 18715696,
    "expirationDate": "2026-12-12T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Tenaglia",
@@ -468,21 +468,6 @@
    "marketValue": 1368134,
    "points": 48,
    "averagePoints": 3.0,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3263",
-   "discr": "marketPlayerTeam",
-   "salePrice": 87548454,
-   "expirationDate": "2026-12-11T21:55:16+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Revivo",
-   "positionId": 2,
-   "marketValue": 14085365,
-   "points": 70,
-   "averagePoints": 5.384615384615385,
    "playerStatus": "ok"
   },
   {
@@ -651,36 +636,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2561",
-   "discr": "marketPlayerTeam",
-   "salePrice": 121848754,
-   "expirationDate": "2026-12-11T21:55:26+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Hancko",
-   "positionId": 2,
-   "marketValue": 55147279,
-   "points": 85,
-   "averagePoints": 5.3125,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2453",
-   "discr": "marketPlayerTeam",
-   "salePrice": 98858986,
-   "expirationDate": "2026-12-11T21:54:55+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Agoumé",
-   "positionId": 3,
-   "marketValue": 29938258,
-   "points": 72,
-   "averagePoints": 4.5,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2522",
    "discr": "marketPlayerTeam",
    "salePrice": 1803386770,
@@ -736,8 +691,8 @@
    "nickname": "Suazo",
    "positionId": 2,
    "marketValue": 12863827,
-   "points": 67,
-   "averagePoints": 4.1875,
+   "points": 66,
+   "averagePoints": 4.125,
    "playerStatus": "ok"
   },
   {
@@ -1028,7 +983,7 @@
   },
   {
    "position": 3,
-   "points": 763,
+   "points": 762,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 411314761
