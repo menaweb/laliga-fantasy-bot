@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T13:01:24+0000",
+ "fetched_at": "2026-12-11T14:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -756,21 +756,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2403",
-   "discr": "marketPlayerTeam",
-   "salePrice": 3500000,
-   "expirationDate": "2026-12-11T23:11:53+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Copete",
-   "positionId": 2,
-   "marketValue": 1485103,
-   "points": 35,
-   "averagePoints": 8.75,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2753",
    "discr": "marketPlayerTeam",
    "salePrice": 17800000,
@@ -1001,14 +986,14 @@
    "points": 764,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 412799864
+   "teamValue": 411314761
   },
   {
    "position": 4,
    "points": 654,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 486675682
+   "teamValue": 488160785
   },
   {
    "position": 5,
