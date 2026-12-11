@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T14:01:13+0000",
+ "fetched_at": "2026-12-11T15:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -606,6 +606,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3068",
+   "discr": "marketPlayerTeam",
+   "salePrice": 85845236,
+   "expirationDate": "2026-12-14T15:39:02+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Cabrera",
+   "positionId": 2,
+   "marketValue": 29699166,
+   "points": 72,
+   "averagePoints": 6.0,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2565",
    "discr": "marketPlayerTeam",
    "salePrice": 74151180,
@@ -963,6 +978,36 @@
    "marketValue": 83209920,
    "points": 91,
    "averagePoints": 6.066666666666666,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3090",
+   "discr": "marketPlayerTeam",
+   "salePrice": 222215586,
+   "expirationDate": "2026-12-14T15:38:20+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Isco",
+   "positionId": 3,
+   "marketValue": 94849215,
+   "points": 103,
+   "averagePoints": 6.866666666666666,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2403",
+   "discr": "marketPlayerTeam",
+   "salePrice": 52541458,
+   "expirationDate": "2026-12-14T15:38:43+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Copete",
+   "positionId": 2,
+   "marketValue": 1485103,
+   "points": 35,
+   "averagePoints": 8.75,
    "playerStatus": "ok"
   }
  ],
