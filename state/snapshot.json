@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T20:01:22+0000",
+ "fetched_at": "2026-12-11T20:44:35+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -97,8 +97,8 @@
    "positionId": 2,
    "teamId": "17",
    "marketValue": 26908235,
-   "points": 70,
-   "averagePoints": 4.375,
+   "points": 71,
+   "averagePoints": 4.4375,
    "playerStatus": "ok",
    "buyoutClause": 35899764,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -167,8 +167,8 @@
    "positionId": 3,
    "teamId": "7",
    "marketValue": 6871219,
-   "points": 55,
-   "averagePoints": 3.6666666666666665,
+   "points": 56,
+   "averagePoints": 3.7333333333333334,
    "playerStatus": "ok",
    "buyoutClause": 10291509,
    "lockedEnd": "2026-10-19T23:11:39+0200",
@@ -301,8 +301,8 @@
    "nickname": "Vlachodimos",
    "positionId": 1,
    "marketValue": 16810544,
-   "points": 87,
-   "averagePoints": 5.4375,
+   "points": 88,
+   "averagePoints": 5.5,
    "playerStatus": "ok"
   },
   {
@@ -556,8 +556,8 @@
    "nickname": "Kike Salas",
    "positionId": 2,
    "marketValue": 55196806,
-   "points": 82,
-   "averagePoints": 5.857142857142857,
+   "points": 83,
+   "averagePoints": 5.928571428571429,
    "playerStatus": "ok"
   },
   {
@@ -676,8 +676,8 @@
    "nickname": "Agoumé",
    "positionId": 3,
    "marketValue": 29938258,
-   "points": 71,
-   "averagePoints": 4.4375,
+   "points": 72,
+   "averagePoints": 4.5,
    "playerStatus": "ok"
   },
   {
@@ -736,8 +736,8 @@
    "nickname": "Suazo",
    "positionId": 2,
    "marketValue": 12863827,
-   "points": 68,
-   "averagePoints": 4.25,
+   "points": 67,
+   "averagePoints": 4.1875,
    "playerStatus": "ok"
   },
   {
@@ -1028,14 +1028,14 @@
   },
   {
    "position": 3,
-   "points": 764,
+   "points": 763,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 411314761
   },
   {
    "position": 4,
-   "points": 654,
+   "points": 656,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 488160785
@@ -1063,7 +1063,7 @@
   },
   {
    "position": 8,
-   "points": 579,
+   "points": 581,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 165736508
