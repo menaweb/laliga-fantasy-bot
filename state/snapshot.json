@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:01:10+0000",
+ "fetched_at": "2026-12-12T22:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -111,8 +111,8 @@
    "positionId": 3,
    "teamId": "49",
    "marketValue": 16056844,
-   "points": 67,
-   "averagePoints": 4.1875,
+   "points": 70,
+   "averagePoints": 4.375,
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
@@ -227,8 +227,8 @@
    "nickname": "José Alberto",
    "positionId": 5,
    "marketValue": 701375,
-   "points": 39,
-   "averagePoints": 2.4375,
+   "points": 36,
+   "averagePoints": 2.25,
    "playerStatus": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "nickname": "Bartra",
    "positionId": 2,
    "marketValue": 45646757,
-   "points": 75,
-   "averagePoints": 4.6875,
+   "points": 82,
+   "averagePoints": 5.125,
    "playerStatus": "ok"
   },
   {
@@ -812,8 +812,8 @@
    "nickname": "Isco",
    "positionId": 3,
    "marketValue": 95877669,
-   "points": 104,
-   "averagePoints": 6.5,
+   "points": 118,
+   "averagePoints": 7.375,
    "playerStatus": "ok"
   },
   {
@@ -985,14 +985,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 913,
+   "points": 927,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 712576127
   },
   {
    "position": 2,
-   "points": 832,
+   "points": 841,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 227219366
@@ -1006,28 +1006,28 @@
   },
   {
    "position": 4,
-   "points": 681,
+   "points": 695,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 493699636
   },
   {
    "position": 5,
-   "points": 631,
+   "points": 635,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 91455620
   },
   {
    "position": 6,
-   "points": 609,
+   "points": 619,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 231732271
   },
   {
    "position": 7,
-   "points": 609,
+   "points": 612,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 163130760
