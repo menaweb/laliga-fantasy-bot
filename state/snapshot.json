@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T20:01:13+0000",
+ "fetched_at": "2026-12-12T21:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -12,7 +12,7 @@
   "closingWeekDate": "2026-12-15T03:00:00+01:00"
  },
  "money": 11291641,
- "investment": 0,
+ "investment": 10775059,
  "team": {
   "teamValue": 163130760,
   "teamPoints": 579,
@@ -112,7 +112,7 @@
    "teamId": "49",
    "marketValue": 16056844,
    "points": 67,
-   "averagePoints": 4.466666666666667,
+   "averagePoints": 4.1875,
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
@@ -195,7 +195,9 @@
    4,
    2
   ],
-  "goalkeeper": [],
+  "goalkeeper": [
+   "116303752"
+  ],
   "defender": [
    "77354588",
    "93815264",
@@ -225,8 +227,8 @@
    "nickname": "José Alberto",
    "positionId": 5,
    "marketValue": 701375,
-   "points": 34,
-   "averagePoints": 2.2666666666666666,
+   "points": 39,
+   "averagePoints": 2.4375,
    "playerStatus": "ok"
   },
   {
@@ -249,9 +251,9 @@
    "discr": "marketPlayerLeague",
    "salePrice": 9580358,
    "expirationDate": "2026-12-13T20:08:00+01:00",
-   "numberOfBids": 3,
+   "numberOfBids": 4,
    "seller": "",
-   "myBid": null,
+   "myBid": 10775059,
    "nickname": "Dela",
    "positionId": 2,
    "marketValue": 9580358,
@@ -600,8 +602,8 @@
    "nickname": "Bartra",
    "positionId": 2,
    "marketValue": 45646757,
-   "points": 74,
-   "averagePoints": 4.933333333333334,
+   "points": 75,
+   "averagePoints": 4.6875,
    "playerStatus": "ok"
   },
   {
@@ -810,8 +812,8 @@
    "nickname": "Isco",
    "positionId": 3,
    "marketValue": 95877669,
-   "points": 103,
-   "averagePoints": 6.866666666666666,
+   "points": 104,
+   "averagePoints": 6.5,
    "playerStatus": "ok"
   },
   {
@@ -990,7 +992,7 @@
   },
   {
    "position": 2,
-   "points": 831,
+   "points": 832,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 227219366
@@ -1004,7 +1006,7 @@
   },
   {
    "position": 4,
-   "points": 680,
+   "points": 681,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 493699636
@@ -1019,16 +1021,16 @@
   {
    "position": 6,
    "points": 609,
-   "team_id": "37682094",
-   "manager": "menaweb",
-   "teamValue": 163130760
-  },
-  {
-   "position": 7,
-   "points": 603,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 231732271
+  },
+  {
+   "position": 7,
+   "points": 609,
+   "team_id": "37682094",
+   "manager": "menaweb",
+   "teamValue": 163130760
   },
   {
    "position": 8,
