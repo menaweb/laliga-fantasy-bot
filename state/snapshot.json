@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T18:01:07+0000",
+ "fetched_at": "2026-12-12T19:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -139,8 +139,8 @@
    "positionId": 3,
    "teamId": "12",
    "marketValue": 2075059,
-   "points": 48,
-   "averagePoints": 3.6923076923076925,
+   "points": 47,
+   "averagePoints": 3.6153846153846154,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -310,14 +310,14 @@
    "discr": "marketPlayerLeague",
    "salePrice": 42160129,
    "expirationDate": "2026-12-12T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Gerard Martín",
    "positionId": 2,
    "marketValue": 42257255,
-   "points": 77,
-   "averagePoints": 4.529411764705882,
+   "points": 81,
+   "averagePoints": 4.764705882352941,
    "playerStatus": "ok"
   },
   {
@@ -385,7 +385,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 79775864,
    "expirationDate": "2026-12-12T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Berenguer",
@@ -423,36 +423,6 @@
    "marketValue": 41285143,
    "points": 83,
    "averagePoints": 5.533333333333333,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2543",
-   "discr": "marketPlayerTeam",
-   "salePrice": 212455528,
-   "expirationDate": "2026-12-12T19:30:37+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Natan",
-   "positionId": 2,
-   "marketValue": 50349246,
-   "points": 82,
-   "averagePoints": 5.466666666666667,
-   "playerStatus": "injured"
-  },
-  {
-   "id": "3177",
-   "discr": "marketPlayerTeam",
-   "salePrice": 63652656,
-   "expirationDate": "2026-12-12T19:30:52+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Vanja Drkusic",
-   "positionId": 2,
-   "marketValue": 829072,
-   "points": 34,
-   "averagePoints": 2.4285714285714284,
    "playerStatus": "ok"
   },
   {
@@ -501,21 +471,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2703",
-   "discr": "marketPlayerTeam",
-   "salePrice": 52451125,
-   "expirationDate": "2026-12-12T19:06:45+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Redondo",
-   "positionId": 3,
-   "marketValue": 3634148,
-   "points": 61,
-   "averagePoints": 4.066666666666666,
-   "playerStatus": "suspended"
-  },
-  {
    "id": "2400",
    "discr": "marketPlayerTeam",
    "salePrice": 8909130,
@@ -528,21 +483,6 @@
    "marketValue": 887090,
    "points": 27,
    "averagePoints": 1.8,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2479",
-   "discr": "marketPlayerTeam",
-   "salePrice": 147874146,
-   "expirationDate": "2026-12-12T19:31:07+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Kike Salas",
-   "positionId": 2,
-   "marketValue": 56162792,
-   "points": 92,
-   "averagePoints": 6.571428571428571,
    "playerStatus": "ok"
   },
   {
@@ -648,21 +588,6 @@
    "marketValue": 30669952,
    "points": 78,
    "averagePoints": 4.875,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2522",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1803386770,
-   "expirationDate": "2026-12-12T19:45:37+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Raphinha",
-   "positionId": 4,
-   "marketValue": 183883716,
-   "points": 204,
-   "averagePoints": 12.75,
    "playerStatus": "ok"
   },
   {
@@ -961,15 +886,15 @@
    "nickname": "Rodri",
    "positionId": 3,
    "marketValue": 76718291,
-   "points": 81,
-   "averagePoints": 5.785714285714286,
+   "points": 82,
+   "averagePoints": 5.857142857142857,
    "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 903,
+   "points": 907,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 670318872
@@ -983,7 +908,7 @@
   },
   {
    "position": 3,
-   "points": 777,
+   "points": 778,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 412501569
@@ -997,14 +922,14 @@
   },
   {
    "position": 5,
-   "points": 636,
+   "points": 633,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 91455620
   },
   {
    "position": 6,
-   "points": 607,
+   "points": 606,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 167387365
