@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T14:01:18+0000",
+ "fetched_at": "2026-12-12T15:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -286,8 +286,8 @@
    "nickname": "Etta Eyong",
    "positionId": 4,
    "marketValue": 2060963,
-   "points": 28,
-   "averagePoints": 2.5454545454545454,
+   "points": 27,
+   "averagePoints": 2.4545454545454546,
    "playerStatus": "ok"
   },
   {
@@ -946,8 +946,8 @@
    "nickname": "Ángel Pérez",
    "positionId": 3,
    "marketValue": 53534651,
-   "points": 92,
-   "averagePoints": 6.133333333333334,
+   "points": 95,
+   "averagePoints": 6.333333333333333,
    "playerStatus": "ok"
   },
   {
@@ -969,14 +969,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 889,
+   "points": 892,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 694619790
   },
   {
    "position": 2,
-   "points": 817,
+   "points": 821,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 202918448
@@ -1011,17 +1011,17 @@
   },
   {
    "position": 7,
-   "points": 587,
-   "team_id": "37667518",
-   "manager": "Rcoba",
-   "teamValue": 231732271
-  },
-  {
-   "position": 8,
    "points": 586,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 287958323
+  },
+  {
+   "position": 8,
+   "points": 585,
+   "team_id": "37667518",
+   "manager": "Rcoba",
+   "teamValue": 231732271
   },
   {
    "position": 9,
