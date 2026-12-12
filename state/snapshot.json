@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T13:01:13+0000",
+ "fetched_at": "2026-12-12T14:01:18+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -111,8 +111,8 @@
    "positionId": 3,
    "teamId": "21",
    "marketValue": 11733182,
-   "points": 63,
-   "averagePoints": 3.9375,
+   "points": 62,
+   "averagePoints": 3.875,
    "playerStatus": "ok",
    "buyoutClause": 15500000,
    "lockedEnd": "2026-12-16T20:15:04+0100",
@@ -346,8 +346,8 @@
    "nickname": "Tenaglia",
    "positionId": 2,
    "marketValue": 18971713,
-   "points": 67,
-   "averagePoints": 4.1875,
+   "points": 65,
+   "averagePoints": 4.0625,
    "playerStatus": "ok"
   },
   {
@@ -498,7 +498,7 @@
    "marketValue": 3634148,
    "points": 61,
    "averagePoints": 4.066666666666666,
-   "playerStatus": "ok"
+   "playerStatus": "suspended"
   },
   {
    "id": "2520",
@@ -931,8 +931,8 @@
    "nickname": "Koski",
    "positionId": 2,
    "marketValue": 34719211,
-   "points": 77,
-   "averagePoints": 4.8125,
+   "points": 76,
+   "averagePoints": 4.75,
    "playerStatus": "ok"
   },
   {
@@ -946,8 +946,8 @@
    "nickname": "Ángel Pérez",
    "positionId": 3,
    "marketValue": 53534651,
-   "points": 93,
-   "averagePoints": 6.2,
+   "points": 92,
+   "averagePoints": 6.133333333333334,
    "playerStatus": "ok"
   },
   {
@@ -969,14 +969,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 891,
+   "points": 889,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 694619790
   },
   {
    "position": 2,
-   "points": 818,
+   "points": 817,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 202918448
@@ -997,21 +997,21 @@
   },
   {
    "position": 5,
-   "points": 620,
+   "points": 619,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 91455620
   },
   {
    "position": 6,
-   "points": 600,
+   "points": 599,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 167387365
   },
   {
    "position": 7,
-   "points": 588,
+   "points": 587,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 231732271
