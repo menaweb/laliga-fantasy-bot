@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T14:01:07+0000",
+ "fetched_at": "2026-12-13T15:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -69,8 +69,8 @@
    "positionId": 2,
    "teamId": "18",
    "marketValue": 11625172,
-   "points": 66,
-   "averagePoints": 4.714285714285714,
+   "points": 70,
+   "averagePoints": 5.0,
    "playerStatus": "ok",
    "buyoutClause": 11625172,
    "lockedEnd": "2026-12-13T22:19:58+0100",
@@ -422,9 +422,9 @@
    "nickname": "Hugo Duro",
    "positionId": 4,
    "marketValue": 1255575,
-   "points": 32,
-   "averagePoints": 2.0,
-   "playerStatus": "ok"
+   "points": 30,
+   "averagePoints": 1.875,
+   "playerStatus": "suspended"
   },
   {
    "id": "3037",
@@ -602,8 +602,8 @@
    "nickname": "Hancko",
    "positionId": 2,
    "marketValue": 54198432,
-   "points": 84,
-   "averagePoints": 4.9411764705882355,
+   "points": 87,
+   "averagePoints": 5.117647058823529,
    "playerStatus": "ok"
   },
   {
@@ -842,8 +842,8 @@
    "nickname": "Copete",
    "positionId": 2,
    "marketValue": 1607006,
-   "points": 31,
-   "averagePoints": 6.2,
+   "points": 34,
+   "averagePoints": 6.8,
    "playerStatus": "ok"
   },
   {
@@ -1037,7 +1037,7 @@
   },
   {
    "position": 2,
-   "points": 840,
+   "points": 843,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 231934121
@@ -1051,14 +1051,14 @@
   },
   {
    "position": 4,
-   "points": 687,
+   "points": 699,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 497735888
   },
   {
    "position": 5,
-   "points": 634,
+   "points": 638,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 90336565
@@ -1072,14 +1072,14 @@
   },
   {
    "position": 7,
-   "points": 610,
+   "points": 614,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 164538632
   },
   {
    "position": 8,
-   "points": 591,
+   "points": 600,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 287485092
