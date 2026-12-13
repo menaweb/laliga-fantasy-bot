@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T20:01:10+0000",
+ "fetched_at": "2026-12-13T21:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -363,7 +363,7 @@
    "positionId": 3,
    "marketValue": 701008,
    "points": 29,
-   "averagePoints": 1.9333333333333333,
+   "averagePoints": 1.8125,
    "playerStatus": "ok"
   },
   {
@@ -662,8 +662,8 @@
    "nickname": "Arda Güler",
    "positionId": 3,
    "marketValue": 157660879,
-   "points": 166,
-   "averagePoints": 10.375,
+   "points": 168,
+   "averagePoints": 9.882352941176471,
    "playerStatus": "ok"
   },
   {
@@ -752,8 +752,8 @@
    "nickname": "Boyomo",
    "positionId": 2,
    "marketValue": 6760789,
-   "points": 43,
-   "averagePoints": 2.8666666666666667,
+   "points": 44,
+   "averagePoints": 2.75,
    "playerStatus": "ok"
   },
   {
@@ -858,7 +858,7 @@
    "positionId": 3,
    "marketValue": 25264790,
    "points": 44,
-   "averagePoints": 2.75,
+   "averagePoints": 2.588235294117647,
    "playerStatus": "ok"
   },
   {
@@ -887,8 +887,8 @@
    "nickname": "Budimir",
    "positionId": 4,
    "marketValue": 67980989,
-   "points": 110,
-   "averagePoints": 7.333333333333333,
+   "points": 111,
+   "averagePoints": 6.9375,
    "playerStatus": "ok"
   },
   {
@@ -917,8 +917,8 @@
    "nickname": "Huijsen",
    "positionId": 2,
    "marketValue": 74118763,
-   "points": 92,
-   "averagePoints": 6.133333333333334,
+   "points": 93,
+   "averagePoints": 5.8125,
    "playerStatus": "ok"
   },
   {
@@ -1027,21 +1027,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "927",
-   "discr": "marketPlayerTeam",
-   "salePrice": 324578754,
-   "expirationDate": "2026-12-15T20:34:11+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Berenguer",
-   "positionId": 4,
-   "marketValue": 83770847,
-   "points": 115,
-   "averagePoints": 7.1875,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2552",
    "discr": "marketPlayerTeam",
    "salePrice": 8364529,
@@ -1083,7 +1068,7 @@
    "positionId": 2,
    "marketValue": 3982222,
    "points": 4,
-   "averagePoints": 0.5,
+   "averagePoints": 0.4444444444444444,
    "playerStatus": "ok"
   },
   {
@@ -1195,7 +1180,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 927,
+   "points": 930,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 682952444
@@ -1209,7 +1194,7 @@
   },
   {
    "position": 3,
-   "points": 800,
+   "points": 802,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 474639348
@@ -1219,7 +1204,7 @@
    "points": 699,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 497735888
+   "teamValue": 413965041
   },
   {
    "position": 5,
@@ -1237,7 +1222,7 @@
   },
   {
    "position": 7,
-   "points": 619,
+   "points": 620,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 251631748
