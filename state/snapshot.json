@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T15:01:07+0000",
+ "fetched_at": "2026-12-13T16:01:07+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -453,7 +453,7 @@
    "positionId": 2,
    "marketValue": 2247962,
    "points": 22,
-   "averagePoints": 1.4666666666666666,
+   "averagePoints": 1.375,
    "playerStatus": "ok"
   },
   {
@@ -678,7 +678,7 @@
    "positionId": 2,
    "marketValue": 3874813,
    "points": 56,
-   "averagePoints": 3.7333333333333334,
+   "averagePoints": 3.5,
    "playerStatus": "ok"
   },
   {
@@ -693,7 +693,7 @@
    "positionId": 2,
    "marketValue": 2629625,
    "points": 43,
-   "averagePoints": 2.8666666666666667,
+   "averagePoints": 2.6875,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "M. Casadó",
    "positionId": 3,
    "marketValue": 2679476,
-   "points": 22,
-   "averagePoints": 2.75,
+   "points": 23,
+   "averagePoints": 2.5555555555555554,
    "playerStatus": "ok"
   },
   {
@@ -768,7 +768,7 @@
    "positionId": 4,
    "marketValue": 95096720,
    "points": 91,
-   "averagePoints": 6.5,
+   "averagePoints": 6.066666666666666,
    "playerStatus": "ok"
   },
   {
@@ -933,7 +933,7 @@
    "positionId": 4,
    "marketValue": 83770847,
    "points": 111,
-   "averagePoints": 7.4,
+   "averagePoints": 6.9375,
    "playerStatus": "ok"
   },
   {
@@ -1044,7 +1044,7 @@
   },
   {
    "position": 3,
-   "points": 781,
+   "points": 782,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 307393909
