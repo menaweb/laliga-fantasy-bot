@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T17:01:08+0000",
+ "fetched_at": "2026-12-13T17:27:34+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -677,8 +677,8 @@
    "nickname": "Quagliata",
    "positionId": 2,
    "marketValue": 3874813,
-   "points": 56,
-   "averagePoints": 3.5,
+   "points": 59,
+   "averagePoints": 3.6875,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "M. Casadó",
    "positionId": 3,
    "marketValue": 2679476,
-   "points": 23,
-   "averagePoints": 2.5555555555555554,
+   "points": 28,
+   "averagePoints": 3.111111111111111,
    "playerStatus": "ok"
   },
   {
@@ -767,8 +767,8 @@
    "nickname": "Nico Williams",
    "positionId": 4,
    "marketValue": 95096720,
-   "points": 91,
-   "averagePoints": 6.066666666666666,
+   "points": 96,
+   "averagePoints": 6.4,
    "playerStatus": "ok"
   },
   {
@@ -932,8 +932,8 @@
    "nickname": "Berenguer",
    "positionId": 4,
    "marketValue": 83770847,
-   "points": 112,
-   "averagePoints": 7.0,
+   "points": 115,
+   "averagePoints": 7.1875,
    "playerStatus": "ok"
   },
   {
@@ -1037,14 +1037,14 @@
   },
   {
    "position": 2,
-   "points": 843,
+   "points": 845,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 231934121
   },
   {
    "position": 3,
-   "points": 783,
+   "points": 800,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 307393909
