@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:01:07+0000",
+ "fetched_at": "2026-12-13T22:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -662,8 +662,8 @@
    "nickname": "Arda Güler",
    "positionId": 3,
    "marketValue": 157660879,
-   "points": 168,
-   "averagePoints": 9.882352941176471,
+   "points": 188,
+   "averagePoints": 11.058823529411764,
    "playerStatus": "ok"
   },
   {
@@ -857,8 +857,8 @@
    "nickname": "Bernardo Silva",
    "positionId": 3,
    "marketValue": 25264790,
-   "points": 44,
-   "averagePoints": 2.588235294117647,
+   "points": 57,
+   "averagePoints": 3.3529411764705883,
    "playerStatus": "ok"
   },
   {
@@ -887,8 +887,8 @@
    "nickname": "Budimir",
    "positionId": 4,
    "marketValue": 67980989,
-   "points": 111,
-   "averagePoints": 6.9375,
+   "points": 112,
+   "averagePoints": 7.0,
    "playerStatus": "ok"
   },
   {
@@ -917,8 +917,8 @@
    "nickname": "Huijsen",
    "positionId": 2,
    "marketValue": 74118763,
-   "points": 93,
-   "averagePoints": 5.8125,
+   "points": 102,
+   "averagePoints": 6.375,
    "playerStatus": "ok"
   },
   {
@@ -1180,7 +1180,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 930,
+   "points": 959,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 682952444
@@ -1194,7 +1194,7 @@
   },
   {
    "position": 3,
-   "points": 802,
+   "points": 816,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 474639348
@@ -1222,14 +1222,14 @@
   },
   {
    "position": 7,
-   "points": 620,
+   "points": 623,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 251631748
   },
   {
    "position": 8,
-   "points": 613,
+   "points": 615,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 287485092
