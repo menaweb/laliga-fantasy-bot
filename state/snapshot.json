@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T16:01:07+0000",
+ "fetched_at": "2026-12-13T17:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -932,8 +932,8 @@
    "nickname": "Berenguer",
    "positionId": 4,
    "marketValue": 83770847,
-   "points": 111,
-   "averagePoints": 6.9375,
+   "points": 112,
+   "averagePoints": 7.0,
    "playerStatus": "ok"
   },
   {
@@ -1044,7 +1044,7 @@
   },
   {
    "position": 3,
-   "points": 782,
+   "points": 783,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 307393909
