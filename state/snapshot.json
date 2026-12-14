@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T18:01:10+0000",
+ "fetched_at": "2026-12-14T19:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -818,8 +818,8 @@
   {
    "id": "2565",
    "discr": "marketPlayerTeam",
-   "salePrice": 77057430,
-   "expirationDate": "2026-12-14T19:37:17+01:00",
+   "salePrice": 79364290,
+   "expirationDate": "2026-12-17T19:49:45+01:00",
    "numberOfBids": null,
    "seller": "37664721",
    "myBid": null,
@@ -1098,6 +1098,21 @@
    "marketValue": 49699545,
    "points": 86,
    "averagePoints": 6.615384615384615,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2932",
+   "discr": "marketPlayerTeam",
+   "salePrice": 561622970,
+   "expirationDate": "2026-12-17T19:49:53+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Ángel Pérez",
+   "positionId": 3,
+   "marketValue": 56162297,
+   "points": 100,
+   "averagePoints": 6.666666666666667,
    "playerStatus": "ok"
   }
  ],
