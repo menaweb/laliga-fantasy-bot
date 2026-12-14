@@ -1,5 +1,15 @@
 {
- "bids": [],
+ "bids": [
+  {
+   "market_id": "77495241",
+   "player_id": "2753",
+   "money": 20000000,
+   "kind": "offer",
+   "bid_id": "268424118",
+   "placed_at": "2026-12-14T00:02:19+0000",
+   "reason": "+3.0 pts al once · 5.3 pts esp (ppg 4.7×1.0+prior 4.6 · ok · vs RAC 1.16 · prob starter 95% · tend7 +14%)"
+  }
+ ],
  "listings": [],
  "handled_offers": [
   "83167330",
@@ -32,13 +42,6 @@
   "254882997"
  ],
  "runs": [
-  {
-   "ts": "2026-11-24T19:01:02.820954+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 23
-  },
   {
    "ts": "2026-11-24T20:01:01.407967+00:00",
    "mode": "LIVE",
@@ -3523,6 +3526,13 @@
    "ts": "2026-12-13T23:01:07.435565+00:00",
    "mode": "LIVE",
    "error": "bug: HTTPSConnectionPool(host='fantasy-api.llt-services.com', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+   "ts": "2026-12-14T00:01:19.812208+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 22400231,
+   "requests": 24
   }
  ],
  "live_writes_seen": [
@@ -3537,7 +3547,7 @@
  },
  "raises": {
   "1930": "2026-09-30T23:02:10.085024+00:00",
-  "1147": "2026-12-13T00:01:32.409735+00:00",
+  "1147": "2026-12-14T00:02:20.126873+00:00",
   "2973": "2026-11-20T01:02:13.207376+00:00",
   "886": "2026-12-05T15:02:26.011951+00:00"
  }
