@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T09:01:12+0000",
+ "fetched_at": "2026-12-14T10:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,13 +11,13 @@
   "openingWeekDate": "2026-12-11T21:00:00+01:00",
   "closingWeekDate": "2026-12-15T03:00:00+01:00"
  },
- "money": 20000000,
- "investment": 20000000,
+ "money": 0,
+ "investment": 0,
  "team": {
-  "teamValue": 153988329,
+  "teamValue": 167587461,
   "teamPoints": 579,
   "position": 8,
-  "playersNumber": 11
+  "playersNumber": 12
  },
  "squad": [
   {
@@ -49,6 +49,20 @@
    "onSale": false
   },
   {
+   "ptid": "125748870",
+   "id": "2753",
+   "nickname": "Suazo",
+   "positionId": 2,
+   "teamId": "17",
+   "marketValue": 13599132,
+   "points": 75,
+   "averagePoints": 4.6875,
+   "playerStatus": "ok",
+   "buyoutClause": 20000000,
+   "lockedEnd": "2026-12-28T10:15:35+0100",
+   "onSale": false
+  },
+  {
    "ptid": "77354588",
    "id": "3042",
    "nickname": "Einar",
@@ -77,6 +91,20 @@
    "onSale": false
   },
   {
+   "ptid": "119544912",
+   "id": "3207",
+   "nickname": "P. Martínez",
+   "positionId": 3,
+   "teamId": "12",
+   "marketValue": 1994366,
+   "points": 50,
+   "averagePoints": 3.8461538461538463,
+   "playerStatus": "ok",
+   "buyoutClause": 2805634,
+   "lockedEnd": "2026-12-09T20:08:27+0100",
+   "onSale": false
+  },
+  {
    "ptid": "121907254",
    "id": "3069",
    "nickname": "Blanco",
@@ -102,20 +130,6 @@
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
-   "onSale": false
-  },
-  {
-   "ptid": "119544912",
-   "id": "3207",
-   "nickname": "P. Martínez",
-   "positionId": 3,
-   "teamId": "12",
-   "marketValue": 1994366,
-   "points": 50,
-   "averagePoints": 3.8461538461538463,
-   "playerStatus": "ok",
-   "buyoutClause": 2805634,
-   "lockedEnd": "2026-12-09T20:08:27+0100",
    "onSale": false
   },
   {
@@ -697,21 +711,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2753",
-   "discr": "marketPlayerTeam",
-   "salePrice": 20000000,
-   "expirationDate": "2026-12-15T10:21:20+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Suazo",
-   "positionId": 2,
-   "marketValue": 13599132,
-   "points": 75,
-   "averagePoints": 4.6875,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2963",
    "discr": "marketPlayerTeam",
    "salePrice": 5500000,
@@ -1167,7 +1166,7 @@
    "points": 816,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 446778705
+   "teamValue": 433179573
   },
   {
    "position": 4,
@@ -1188,7 +1187,7 @@
    "points": 626,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 153988329
+   "teamValue": 167587461
   },
   {
    "position": 7,
