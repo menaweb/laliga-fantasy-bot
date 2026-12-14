@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T21:01:16+0000",
+ "fetched_at": "2026-12-14T22:01:09+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -541,8 +541,8 @@
    "nickname": "Vanja Drkusic",
    "positionId": 2,
    "marketValue": 821303,
-   "points": 37,
-   "averagePoints": 2.466666666666667,
+   "points": 40,
+   "averagePoints": 2.6666666666666665,
    "playerStatus": "ok"
   },
   {
@@ -661,8 +661,8 @@
    "nickname": "Puado",
    "positionId": 3,
    "marketValue": 1124425,
-   "points": 8,
-   "averagePoints": 0.8888888888888888,
+   "points": 6,
+   "averagePoints": 0.6666666666666666,
    "playerStatus": "ok"
   },
   {
@@ -871,8 +871,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 7936429,
-   "points": 82,
-   "averagePoints": 5.125,
+   "points": 86,
+   "averagePoints": 5.375,
    "playerStatus": "ok"
   },
   {
@@ -1219,12 +1219,27 @@
    "points": 22,
    "averagePoints": 1.5714285714285714,
    "playerStatus": "ok"
+  },
+  {
+   "id": "3152",
+   "discr": "marketPlayerTeam",
+   "salePrice": 91341617,
+   "expirationDate": "2026-12-17T22:17:59+01:00",
+   "numberOfBids": null,
+   "seller": "37667518",
+   "myBid": null,
+   "nickname": "Y. Zabiri",
+   "positionId": 4,
+   "marketValue": 91341617,
+   "points": 119,
+   "averagePoints": 7.4375,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 959,
+   "points": 963,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 698479189
@@ -1245,38 +1260,38 @@
   },
   {
    "position": 4,
-   "points": 702,
+   "points": 709,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 339362057
   },
   {
    "position": 5,
-   "points": 638,
+   "points": 649,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 105552463
   },
   {
    "position": 6,
+   "points": 629,
+   "team_id": "37675747",
+   "manager": "Javi Trauma",
+   "teamValue": 286817677
+  },
+  {
+   "position": 7,
    "points": 626,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 167587461
   },
   {
-   "position": 7,
+   "position": 8,
    "points": 623,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228388778
-  },
-  {
-   "position": 8,
-   "points": 622,
-   "team_id": "37675747",
-   "manager": "Javi Trauma",
-   "teamValue": 286817677
   },
   {
    "position": 9,
