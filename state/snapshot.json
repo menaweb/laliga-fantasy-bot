@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T22:01:09+0000",
+ "fetched_at": "2026-12-14T23:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -250,7 +250,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 18304073,
    "expirationDate": "2026-12-15T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "David Soria",
@@ -541,8 +541,8 @@
    "nickname": "Vanja Drkusic",
    "positionId": 2,
    "marketValue": 821303,
-   "points": 40,
-   "averagePoints": 2.6666666666666665,
+   "points": 42,
+   "averagePoints": 2.8,
    "playerStatus": "ok"
   },
   {
@@ -616,8 +616,8 @@
    "nickname": "Cabrera",
    "positionId": 2,
    "marketValue": 30572711,
-   "points": 72,
-   "averagePoints": 5.538461538461538,
+   "points": 73,
+   "averagePoints": 5.615384615384615,
    "playerStatus": "ok"
   },
   {
@@ -661,8 +661,8 @@
    "nickname": "Puado",
    "positionId": 3,
    "marketValue": 1124425,
-   "points": 6,
-   "averagePoints": 0.6666666666666666,
+   "points": 7,
+   "averagePoints": 0.7777777777777778,
    "playerStatus": "ok"
   },
   {
@@ -871,8 +871,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 7936429,
-   "points": 86,
-   "averagePoints": 5.375,
+   "points": 87,
+   "averagePoints": 5.4375,
    "playerStatus": "ok"
   },
   {
@@ -1234,6 +1234,21 @@
    "points": 119,
    "averagePoints": 7.4375,
    "playerStatus": "ok"
+  },
+  {
+   "id": "3130",
+   "discr": "marketPlayerTeam",
+   "salePrice": 15000000,
+   "expirationDate": "2026-12-17T23:36:55+01:00",
+   "numberOfBids": null,
+   "seller": "37675747",
+   "myBid": null,
+   "nickname": "Gulácsi",
+   "positionId": 1,
+   "marketValue": 13984246,
+   "points": 71,
+   "averagePoints": 4.4375,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -1267,7 +1282,7 @@
   },
   {
    "position": 5,
-   "points": 649,
+   "points": 650,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 105552463
