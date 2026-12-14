@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T00:01:20+0000",
+ "fetched_at": "2026-12-14T01:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,8 +11,8 @@
   "openingWeekDate": "2026-12-11T21:00:00+01:00",
   "closingWeekDate": "2026-12-15T03:00:00+01:00"
  },
- "money": 22400231,
- "investment": 0,
+ "money": 20000000,
+ "investment": 20000000,
  "team": {
   "teamValue": 153988329,
   "teamPoints": 579,
@@ -72,7 +72,7 @@
    "points": 79,
    "averagePoints": 4.9375,
    "playerStatus": "ok",
-   "buyoutClause": 36932928,
+   "buyoutClause": 41733390,
    "lockedEnd": "2026-10-16T20:08:13+0200",
    "onSale": false
   },
@@ -577,21 +577,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2703",
-   "discr": "marketPlayerTeam",
-   "salePrice": 54875784,
-   "expirationDate": "2026-12-15T20:33:56+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Redondo",
-   "positionId": 3,
-   "marketValue": 3492495,
-   "points": 61,
-   "averagePoints": 4.066666666666666,
-   "playerStatus": "suspended"
-  },
-  {
    "id": "2400",
    "discr": "marketPlayerTeam",
    "salePrice": 8813210,
@@ -892,21 +877,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2759",
-   "discr": "marketPlayerTeam",
-   "salePrice": 140754847,
-   "expirationDate": "2026-12-15T20:28:22+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Vlachodimos",
-   "positionId": 1,
-   "marketValue": 16501471,
-   "points": 96,
-   "averagePoints": 6.0,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2384",
    "discr": "marketPlayerTeam",
    "salePrice": 254512457,
@@ -1189,14 +1159,14 @@
    "points": 699,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 356548697
+   "teamValue": 336554731
   },
   {
    "position": 5,
    "points": 638,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 106916016
+   "teamValue": 105552463
   },
   {
    "position": 6,
@@ -1224,7 +1194,7 @@
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 31357491
+   "teamValue": 31056939
   }
  ]
 }
