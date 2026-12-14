@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T17:01:15+0000",
+ "fetched_at": "2026-12-14T18:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -528,7 +528,7 @@
    "marketValue": 47944579,
    "points": 82,
    "averagePoints": 5.466666666666667,
-   "playerStatus": "doubtful"
+   "playerStatus": "ok"
   },
   {
    "id": "3177",
