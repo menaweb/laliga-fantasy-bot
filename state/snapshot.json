@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T17:01:15+0000",
+ "fetched_at": "2026-12-15T18:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -562,21 +562,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3263",
-   "discr": "marketPlayerTeam",
-   "salePrice": 85484407,
-   "expirationDate": "2026-12-15T18:50:53+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Revivo",
-   "positionId": 2,
-   "marketValue": 13831088,
-   "points": 76,
-   "averagePoints": 5.846153846153846,
-   "playerStatus": "ok"
-  },
-  {
    "id": "1614",
    "discr": "marketPlayerTeam",
    "salePrice": 15147580,
@@ -664,36 +649,6 @@
    "marketValue": 1107395,
    "points": 7,
    "averagePoints": 0.7777777777777778,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2561",
-   "discr": "marketPlayerTeam",
-   "salePrice": 215480078,
-   "expirationDate": "2026-12-15T18:50:42+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Hancko",
-   "positionId": 2,
-   "marketValue": 52273238,
-   "points": 87,
-   "averagePoints": 5.117647058823529,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2453",
-   "discr": "marketPlayerTeam",
-   "salePrice": 124346577,
-   "expirationDate": "2026-12-15T18:51:11+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Agoumé",
-   "positionId": 3,
-   "marketValue": 33198416,
-   "points": 78,
-   "averagePoints": 4.875,
    "playerStatus": "ok"
   },
   {
