@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T18:01:10+0000",
+ "fetched_at": "2026-12-15T19:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,13 +11,13 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 4700000,
+ "money": 40546249,
  "investment": 0,
  "team": {
-  "teamValue": 169181225,
+  "teamValue": 144812482,
   "teamPoints": 626,
   "position": 7,
-  "playersNumber": 12
+  "playersNumber": 11
  },
  "squad": [
   {
@@ -161,20 +161,6 @@
    "onSale": false
   },
   {
-   "ptid": "118452992",
-   "id": "886",
-   "nickname": "De Frutos",
-   "positionId": 4,
-   "teamId": "14",
-   "marketValue": 24368743,
-   "points": 77,
-   "averagePoints": 5.5,
-   "playerStatus": "ok",
-   "buyoutClause": 35846249,
-   "lockedEnd": "2026-12-06T20:29:31+0100",
-   "onSale": false
-  },
-  {
    "ptid": "18792297",
    "id": "3091",
    "nickname": "Oyarzabal",
@@ -211,8 +197,7 @@
    "123894142"
   ],
   "striker": [
-   "18792297",
-   "118452992"
+   "18792297"
   ]
  },
  "market": [
@@ -1235,7 +1220,7 @@
    "points": 845,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 233231304
+   "teamValue": 257600047
   },
   {
    "position": 3,
@@ -1270,7 +1255,7 @@
    "points": 626,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 169181225
+   "teamValue": 144812482
   },
   {
    "position": 8,

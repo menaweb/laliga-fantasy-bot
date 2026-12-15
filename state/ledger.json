@@ -1,5 +1,15 @@
 {
- "bids": [],
+ "bids": [
+  {
+   "market_id": "882410889",
+   "player_id": "184",
+   "money": 18304073,
+   "kind": "bid",
+   "bid_id": "68657109",
+   "placed_at": "2026-12-15T19:02:16+0000",
+   "reason": "HUECO POR +6.6 pts al once · 6.8 pts esp (ppg 5.9×1.0+prior 7.6 · ok · vs LEV 1.19 · prob starter 95% · tend7 -10%)"
+  }
+ ],
  "listings": [],
  "handled_offers": [
   "83167330",
@@ -32,13 +42,6 @@
   "254882997"
  ],
  "runs": [
-  {
-   "ts": "2026-11-26T13:01:05.658558+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-11-26T14:01:05.826374+00:00",
    "mode": "LIVE",
@@ -3525,6 +3528,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 22
+  },
+  {
+   "ts": "2026-12-15T19:01:11.966139+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 18304073,
+   "requests": 24
   }
  ],
  "live_writes_seen": [
