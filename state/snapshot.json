@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T03:01:15+0000",
+ "fetched_at": "2026-12-15T04:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,12 +11,12 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 0,
+ "money": 4700000,
  "investment": 0,
  "team": {
   "teamValue": 169181225,
-  "teamPoints": 579,
-  "position": 8,
+  "teamPoints": 626,
+  "position": 7,
   "playersNumber": 12
  },
  "squad": [
