@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-15T01:01:10+0000",
+ "fetched_at": "2026-12-15T02:01:26+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
  "week": {
-  "isLive": true,
-  "nextWeek": 17,
-  "previousWeek": 15,
-  "weekNumber": 16,
-  "openingWeekDate": "2026-12-11T21:00:00+01:00",
-  "closingWeekDate": "2026-12-15T03:00:00+01:00"
+  "isLive": false,
+  "nextWeek": 18,
+  "previousWeek": 16,
+  "weekNumber": 17,
+  "openingWeekDate": "2026-12-19T14:00:00+01:00",
+  "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
  "money": 0,
  "investment": 0,
