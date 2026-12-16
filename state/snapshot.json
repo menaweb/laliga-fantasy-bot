@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T09:01:12+0000",
+ "fetched_at": "2026-12-16T10:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,12 +11,12 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 31248938,
+ "money": 30748938,
  "investment": 30000000,
  "team": {
   "teamValue": 155440584,
-  "teamPoints": 626,
-  "position": 7,
+  "teamPoints": 621,
+  "position": 8,
   "playersNumber": 12
  },
  "squad": [
@@ -1015,7 +1015,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 963,
+   "points": 964,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 715599918
@@ -1029,45 +1029,45 @@
   },
   {
    "position": 3,
-   "points": 816,
+   "points": 813,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 458637980
   },
   {
    "position": 4,
-   "points": 709,
+   "points": 721,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 338334721
   },
   {
    "position": 5,
-   "points": 650,
+   "points": 653,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 103112941
   },
   {
    "position": 6,
-   "points": 629,
+   "points": 628,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 279988532
   },
   {
    "position": 7,
-   "points": 626,
-   "team_id": "37682094",
-   "manager": "menaweb",
-   "teamValue": 155440584
-  },
-  {
-   "position": 8,
    "points": 623,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 230546982
+  },
+  {
+   "position": 8,
+   "points": 621,
+   "team_id": "37682094",
+   "manager": "menaweb",
+   "teamValue": 155440584
   },
   {
    "position": 9,
