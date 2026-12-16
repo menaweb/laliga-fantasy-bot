@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T14:01:22+0000",
+ "fetched_at": "2026-12-16T15:01:19+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -757,21 +757,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3130",
-   "discr": "marketPlayerTeam",
-   "salePrice": 15000000,
-   "expirationDate": "2026-12-17T23:36:55+01:00",
-   "numberOfBids": null,
-   "seller": "37675747",
-   "myBid": null,
-   "nickname": "Gulácsi",
-   "positionId": 1,
-   "marketValue": 13527920,
-   "points": 71,
-   "averagePoints": 4.4375,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3267",
    "discr": "marketPlayerTeam",
    "salePrice": 5500000,
@@ -1023,7 +1008,7 @@
    "points": 628,
    "team_id": "37675747",
    "manager": "Javi Trauma",
-   "teamValue": 279988532
+   "teamValue": 266460612
   },
   {
    "position": 7,
