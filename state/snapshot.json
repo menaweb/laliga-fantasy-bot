@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T12:01:19+0000",
+ "fetched_at": "2026-12-16T12:18:21+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -412,21 +412,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "1191",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1255575,
-   "expirationDate": "2026-12-16T13:07:05+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Hugo Duro",
-   "positionId": 4,
-   "marketValue": 1191821,
-   "points": 30,
-   "averagePoints": 1.875,
-   "playerStatus": "suspended"
-  },
-  {
    "id": "2543",
    "discr": "marketPlayerTeam",
    "salePrice": 215425114,
@@ -665,21 +650,6 @@
    "points": 83,
    "averagePoints": 5.533333333333333,
    "playerStatus": "ok"
-  },
-  {
-   "id": "988",
-   "discr": "marketPlayerTeam",
-   "salePrice": 22946900,
-   "expirationDate": "2026-12-16T13:06:09+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Sivera",
-   "positionId": 1,
-   "marketValue": 21460189,
-   "points": 104,
-   "averagePoints": 6.5,
-   "playerStatus": "suspended"
   },
   {
    "id": "1989",
