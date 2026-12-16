@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T21:40:09+0000",
+ "fetched_at": "2026-12-16T22:01:16+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,13 +11,13 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 30748938,
- "investment": 30000000,
+ "money": 748938,
+ "investment": 0,
  "team": {
-  "teamValue": 155440584,
+  "teamValue": 178887191,
   "teamPoints": 621,
   "position": 8,
-  "playersNumber": 12
+  "playersNumber": 13
  },
  "squad": [
   {
@@ -49,20 +49,6 @@
    "onSale": false
   },
   {
-   "ptid": "125748870",
-   "id": "2753",
-   "nickname": "Suazo",
-   "positionId": 2,
-   "teamId": "17",
-   "marketValue": 14057277,
-   "points": 75,
-   "averagePoints": 4.6875,
-   "playerStatus": "ok",
-   "buyoutClause": 20000000,
-   "lockedEnd": "2026-12-28T10:15:35+0100",
-   "onSale": false
-  },
-  {
    "ptid": "77354588",
    "id": "3042",
    "nickname": "Einar",
@@ -74,6 +60,20 @@
    "playerStatus": "ok",
    "buyoutClause": 10209502,
    "lockedEnd": "2026-09-29T21:01:19+0200",
+   "onSale": false
+  },
+  {
+   "ptid": "125748870",
+   "id": "2753",
+   "nickname": "Suazo",
+   "positionId": 2,
+   "teamId": "17",
+   "marketValue": 14057277,
+   "points": 75,
+   "averagePoints": 4.6875,
+   "playerStatus": "ok",
+   "buyoutClause": 20000000,
+   "lockedEnd": "2026-12-28T10:15:35+0100",
    "onSale": false
   },
   {
@@ -105,20 +105,6 @@
    "onSale": false
   },
   {
-   "ptid": "123894142",
-   "id": "3125",
-   "nickname": "Canales",
-   "positionId": 3,
-   "teamId": "49",
-   "marketValue": 16804662,
-   "points": 70,
-   "averagePoints": 4.375,
-   "playerStatus": "ok",
-   "buyoutClause": 18500000,
-   "lockedEnd": "2026-12-22T20:27:32+0100",
-   "onSale": false
-  },
-  {
    "ptid": "121907254",
    "id": "3069",
    "nickname": "Blanco",
@@ -133,20 +119,6 @@
    "onSale": false
   },
   {
-   "ptid": "95452113",
-   "id": "2939",
-   "nickname": "G. Villar",
-   "positionId": 3,
-   "teamId": "7",
-   "marketValue": 6572109,
-   "points": 60,
-   "averagePoints": 4.0,
-   "playerStatus": "ok",
-   "buyoutClause": 10291509,
-   "lockedEnd": "2026-10-19T23:11:39+0200",
-   "onSale": false
-  },
-  {
    "ptid": "119544912",
    "id": "3207",
    "nickname": "P. Martínez",
@@ -158,6 +130,48 @@
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
+   "onSale": false
+  },
+  {
+   "ptid": "126661554",
+   "id": "3161",
+   "nickname": "Javi Hernández",
+   "positionId": 3,
+   "teamId": "8",
+   "marketValue": 23446607,
+   "points": 80,
+   "averagePoints": 5.333333333333333,
+   "playerStatus": "ok",
+   "buyoutClause": 30000000,
+   "lockedEnd": "2026-12-30T22:44:30+0100",
+   "onSale": false
+  },
+  {
+   "ptid": "123894142",
+   "id": "3125",
+   "nickname": "Canales",
+   "positionId": 3,
+   "teamId": "49",
+   "marketValue": 16804662,
+   "points": 70,
+   "averagePoints": 4.375,
+   "playerStatus": "ok",
+   "buyoutClause": 18500000,
+   "lockedEnd": "2026-12-22T20:27:32+0100",
+   "onSale": false
+  },
+  {
+   "ptid": "95452113",
+   "id": "2939",
+   "nickname": "G. Villar",
+   "positionId": 3,
+   "teamId": "7",
+   "marketValue": 6572109,
+   "points": 60,
+   "averagePoints": 4.0,
+   "playerStatus": "ok",
+   "buyoutClause": 10291509,
+   "lockedEnd": "2026-10-19T23:11:39+0200",
    "onSale": false
   },
   {
@@ -907,21 +921,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3161",
-   "discr": "marketPlayerTeam",
-   "salePrice": 30000000,
-   "expirationDate": "2026-12-18T07:09:10+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Javi Hernández",
-   "positionId": 3,
-   "marketValue": 23446607,
-   "points": 80,
-   "averagePoints": 5.333333333333333,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3265",
    "discr": "marketPlayerTeam",
    "salePrice": 60000000,
@@ -987,7 +986,7 @@
    "points": 813,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 458637980
+   "teamValue": 435191373
   },
   {
    "position": 4,
@@ -1022,7 +1021,7 @@
    "points": 621,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 155440584
+   "teamValue": 178887191
   },
   {
    "position": 9,
