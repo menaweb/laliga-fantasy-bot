@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T16:01:14+0000",
+ "fetched_at": "2026-12-16T17:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -251,7 +251,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 919924,
    "expirationDate": "2026-12-16T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Requena",
