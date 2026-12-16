@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T08:01:11+0000",
+ "fetched_at": "2026-12-16T09:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -812,8 +812,8 @@
    "nickname": "Emil Audero",
    "positionId": 1,
    "marketValue": 4183921,
-   "points": 64,
-   "averagePoints": 5.333333333333333,
+   "points": 59,
+   "averagePoints": 4.916666666666667,
    "playerStatus": "ok"
   },
   {
