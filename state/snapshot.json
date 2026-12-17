@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T21:08:47+0000",
+ "fetched_at": "2026-12-17T22:01:29+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -693,21 +693,6 @@
    "marketValue": 63407953,
    "points": 92,
    "averagePoints": 6.571428571428571,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3152",
-   "discr": "marketPlayerTeam",
-   "salePrice": 91341617,
-   "expirationDate": "2026-12-17T22:17:59+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Y. Zabiri",
-   "positionId": 4,
-   "marketValue": 97320208,
-   "points": 119,
-   "averagePoints": 7.4375,
    "playerStatus": "ok"
   },
   {
