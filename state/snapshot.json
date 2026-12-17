@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T18:01:39+0000",
+ "fetched_at": "2026-12-17T19:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -683,8 +683,8 @@
   {
    "id": "2565",
    "discr": "marketPlayerTeam",
-   "salePrice": 79364290,
-   "expirationDate": "2026-12-17T19:49:45+01:00",
+   "salePrice": 80615010,
+   "expirationDate": "2026-12-20T19:58:32+01:00",
    "numberOfBids": null,
    "seller": "37664721",
    "myBid": null,
