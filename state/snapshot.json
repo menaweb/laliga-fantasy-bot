@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T14:01:17+0000",
+ "fetched_at": "2026-12-18T14:57:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -251,7 +251,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 9163302,
    "expirationDate": "2026-12-18T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "C. Romero",
