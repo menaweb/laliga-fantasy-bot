@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:50:40+0000",
+ "fetched_at": "2026-12-19T16:01:25+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -125,8 +125,8 @@
    "positionId": 3,
    "teamId": "8",
    "marketValue": 25535178,
-   "points": 80,
-   "averagePoints": 5.0,
+   "points": 81,
+   "averagePoints": 5.0625,
    "playerStatus": "ok",
    "buyoutClause": 44744225,
    "lockedEnd": "2026-12-30T22:44:30+0100",
@@ -617,8 +617,8 @@
    "nickname": "Copete",
    "positionId": 2,
    "marketValue": 1797329,
-   "points": 34,
-   "averagePoints": 5.666666666666667,
+   "points": 35,
+   "averagePoints": 5.833333333333333,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "Tárrega",
    "positionId": 2,
    "marketValue": 12863488,
-   "points": 70,
-   "averagePoints": 4.666666666666667,
+   "points": 69,
+   "averagePoints": 4.6,
    "playerStatus": "ok"
   },
   {
@@ -962,21 +962,21 @@
   },
   {
    "position": 2,
-   "points": 855,
+   "points": 854,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
   },
   {
    "position": 3,
-   "points": 824,
+   "points": 823,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 438010475
   },
   {
    "position": 4,
-   "points": 726,
+   "points": 729,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 367625858
@@ -990,7 +990,7 @@
   },
   {
    "position": 6,
-   "points": 639,
+   "points": 640,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 173762869
