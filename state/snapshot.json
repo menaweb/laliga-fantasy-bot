@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T11:01:28+0000",
+ "fetched_at": "2026-12-19T12:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -236,7 +236,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 20298461,
    "expirationDate": "2026-12-19T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Ilaix Moriba",
