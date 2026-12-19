@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T18:01:12+0000",
+ "fetched_at": "2026-12-19T19:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -227,8 +227,8 @@
    "nickname": "Arrasate",
    "positionId": 5,
    "marketValue": 778130,
-   "points": 21,
-   "averagePoints": 2.3333333333333335,
+   "points": 19,
+   "averagePoints": 2.111111111111111,
    "playerStatus": "ok"
   },
   {
@@ -356,7 +356,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 117778264,
    "expirationDate": "2026-12-19T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Diomande",
@@ -427,21 +427,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2958",
-   "discr": "marketPlayerTeam",
-   "salePrice": 12619370,
-   "expirationDate": "2026-12-19T19:54:06+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Morcillo",
-   "positionId": 3,
-   "marketValue": 1209970,
-   "points": 50,
-   "averagePoints": 3.125,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3263",
    "discr": "marketPlayerTeam",
    "salePrice": 86454213,
@@ -454,81 +439,6 @@
    "marketValue": 13619844,
    "points": 76,
    "averagePoints": 5.846153846153846,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1614",
-   "discr": "marketPlayerTeam",
-   "salePrice": 14493160,
-   "expirationDate": "2026-12-19T19:53:52+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Cardona",
-   "positionId": 2,
-   "marketValue": 1396639,
-   "points": 38,
-   "averagePoints": 2.235294117647059,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2400",
-   "discr": "marketPlayerTeam",
-   "salePrice": 8607040,
-   "expirationDate": "2026-12-19T19:54:43+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Pere Milla",
-   "positionId": 4,
-   "marketValue": 843787,
-   "points": 29,
-   "averagePoints": 1.7058823529411764,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1674",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1602146760,
-   "expirationDate": "2026-12-19T19:54:21+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Arda Güler",
-   "positionId": 3,
-   "marketValue": 162722811,
-   "points": 188,
-   "averagePoints": 11.058823529411764,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "121",
-   "discr": "marketPlayerTeam",
-   "salePrice": 453002290,
-   "expirationDate": "2026-12-19T19:53:59+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Bartra",
-   "positionId": 2,
-   "marketValue": 45755276,
-   "points": 82,
-   "averagePoints": 5.125,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2516",
-   "discr": "marketPlayerTeam",
-   "salePrice": 10907850,
-   "expirationDate": "2026-12-19T19:54:14+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Puado",
-   "positionId": 3,
-   "marketValue": 1047348,
-   "points": 7,
-   "averagePoints": 0.7,
    "playerStatus": "ok"
   },
   {
@@ -559,36 +469,6 @@
    "marketValue": 36556180,
    "points": 83,
    "averagePoints": 4.882352941176471,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2522",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1893204910,
-   "expirationDate": "2026-12-19T19:54:28+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Raphinha",
-   "positionId": 4,
-   "marketValue": 190934120,
-   "points": 214,
-   "averagePoints": 13.375,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3089",
-   "discr": "marketPlayerTeam",
-   "salePrice": 652391330,
-   "expirationDate": "2026-12-19T19:54:37+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Ez Abde",
-   "positionId": 4,
-   "marketValue": 68123927,
-   "points": 81,
-   "averagePoints": 6.230769230769231,
    "playerStatus": "ok"
   },
   {
@@ -652,21 +532,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2757",
-   "discr": "marketPlayerTeam",
-   "salePrice": 451170020,
-   "expirationDate": "2026-12-19T19:53:46+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Gerard Martín",
-   "positionId": 2,
-   "marketValue": 47886011,
-   "points": 90,
-   "averagePoints": 5.294117647058823,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2479",
    "discr": "marketPlayerTeam",
    "salePrice": 634079530,
@@ -707,9 +572,9 @@
    "nickname": "Boyomo",
    "positionId": 2,
    "marketValue": 6481978,
-   "points": 45,
-   "averagePoints": 2.6470588235294117,
-   "playerStatus": "ok"
+   "points": 40,
+   "averagePoints": 2.3529411764705883,
+   "playerStatus": "suspended"
   },
   {
    "id": "1991",
@@ -767,8 +632,8 @@
    "nickname": "Moi Gómez",
    "positionId": 3,
    "marketValue": 6963164,
-   "points": 67,
-   "averagePoints": 5.583333333333333,
+   "points": 66,
+   "averagePoints": 5.5,
    "playerStatus": "ok"
   },
   {
@@ -872,8 +737,8 @@
    "nickname": "Budimir",
    "positionId": 4,
    "marketValue": 64881340,
-   "points": 111,
-   "averagePoints": 6.529411764705882,
+   "points": 110,
+   "averagePoints": 6.470588235294118,
    "playerStatus": "ok"
   },
   {
@@ -962,14 +827,14 @@
   },
   {
    "position": 2,
-   "points": 859,
+   "points": 858,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
   },
   {
    "position": 3,
-   "points": 824,
+   "points": 818,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 438010475
@@ -983,7 +848,7 @@
   },
   {
    "position": 5,
-   "points": 656,
+   "points": 658,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 108031940
@@ -997,14 +862,14 @@
   },
   {
    "position": 7,
-   "points": 638,
+   "points": 636,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 264791284
   },
   {
    "position": 8,
-   "points": 631,
+   "points": 629,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228527991
