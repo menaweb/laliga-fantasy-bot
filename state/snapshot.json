@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T17:01:15+0000",
+ "fetched_at": "2026-12-19T18:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -125,8 +125,8 @@
    "positionId": 3,
    "teamId": "8",
    "marketValue": 25535178,
-   "points": 81,
-   "averagePoints": 5.0625,
+   "points": 88,
+   "averagePoints": 5.5,
    "playerStatus": "ok",
    "buyoutClause": 44744225,
    "lockedEnd": "2026-12-30T22:44:30+0100",
@@ -227,8 +227,8 @@
    "nickname": "Arrasate",
    "positionId": 5,
    "marketValue": 778130,
-   "points": 19,
-   "averagePoints": 2.375,
+   "points": 21,
+   "averagePoints": 2.3333333333333335,
    "playerStatus": "ok"
   },
   {
@@ -408,7 +408,7 @@
    "positionId": 3,
    "marketValue": 702233,
    "points": 1,
-   "averagePoints": 0.0625,
+   "averagePoints": 0.058823529411764705,
    "playerStatus": "ok"
   },
   {
@@ -468,7 +468,7 @@
    "positionId": 2,
    "marketValue": 1396639,
    "points": 38,
-   "averagePoints": 2.375,
+   "averagePoints": 2.235294117647059,
    "playerStatus": "ok"
   },
   {
@@ -482,8 +482,8 @@
    "nickname": "Pere Milla",
    "positionId": 4,
    "marketValue": 843787,
-   "points": 27,
-   "averagePoints": 1.588235294117647,
+   "points": 29,
+   "averagePoints": 1.7058823529411764,
    "playerStatus": "ok"
   },
   {
@@ -617,8 +617,8 @@
    "nickname": "Copete",
    "positionId": 2,
    "marketValue": 1797329,
-   "points": 31,
-   "averagePoints": 5.166666666666667,
+   "points": 34,
+   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -632,8 +632,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 8091436,
-   "points": 90,
-   "averagePoints": 5.294117647058823,
+   "points": 100,
+   "averagePoints": 5.882352941176471,
    "playerStatus": "ok"
   },
   {
@@ -707,8 +707,8 @@
    "nickname": "Boyomo",
    "positionId": 2,
    "marketValue": 6481978,
-   "points": 44,
-   "averagePoints": 2.75,
+   "points": 45,
+   "averagePoints": 2.6470588235294117,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "Tárrega",
    "positionId": 2,
    "marketValue": 12863488,
-   "points": 67,
-   "averagePoints": 4.466666666666667,
+   "points": 70,
+   "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -768,7 +768,7 @@
    "positionId": 3,
    "marketValue": 6963164,
    "points": 67,
-   "averagePoints": 6.090909090909091,
+   "averagePoints": 5.583333333333333,
    "playerStatus": "ok"
   },
   {
@@ -872,8 +872,8 @@
    "nickname": "Budimir",
    "positionId": 4,
    "marketValue": 64881340,
-   "points": 112,
-   "averagePoints": 7.0,
+   "points": 111,
+   "averagePoints": 6.529411764705882,
    "playerStatus": "ok"
   },
   {
@@ -955,56 +955,56 @@
  "standing": [
   {
    "position": 1,
-   "points": 975,
+   "points": 991,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
   },
   {
    "position": 2,
-   "points": 853,
+   "points": 859,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
   },
   {
    "position": 3,
-   "points": 821,
+   "points": 824,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 438010475
   },
   {
    "position": 4,
-   "points": 724,
+   "points": 738,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 367625858
   },
   {
    "position": 5,
-   "points": 651,
+   "points": 656,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 108031940
   },
   {
    "position": 6,
-   "points": 640,
+   "points": 647,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 173762869
   },
   {
    "position": 7,
-   "points": 635,
+   "points": 638,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 264791284
   },
   {
    "position": 8,
-   "points": 626,
+   "points": 631,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228527991
