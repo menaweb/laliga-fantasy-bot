@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T13:01:17+0000",
+ "fetched_at": "2026-12-19T14:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -97,8 +97,8 @@
    "positionId": 2,
    "teamId": "17",
    "marketValue": 32107972,
-   "points": 79,
-   "averagePoints": 4.647058823529412,
+   "points": 80,
+   "averagePoints": 4.705882352941177,
    "playerStatus": "ok",
    "buyoutClause": 57794349,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -139,8 +139,8 @@
    "positionId": 3,
    "teamId": "49",
    "marketValue": 17283216,
-   "points": 70,
-   "averagePoints": 4.117647058823529,
+   "points": 68,
+   "averagePoints": 4.0,
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
@@ -167,8 +167,8 @@
    "positionId": 3,
    "teamId": "17",
    "marketValue": 1243013,
-   "points": 34,
-   "averagePoints": 2.2666666666666666,
+   "points": 39,
+   "averagePoints": 2.6,
    "playerStatus": "ok",
    "buyoutClause": 12707271,
    "lockedEnd": "2026-09-24T20:33:22+0200",
@@ -557,8 +557,8 @@
    "nickname": "Agoumé",
    "positionId": 3,
    "marketValue": 36556180,
-   "points": 78,
-   "averagePoints": 4.588235294117647,
+   "points": 79,
+   "averagePoints": 4.647058823529412,
    "playerStatus": "ok"
   },
   {
@@ -677,8 +677,8 @@
    "nickname": "Kike Salas",
    "positionId": 2,
    "marketValue": 65661379,
-   "points": 92,
-   "averagePoints": 6.133333333333334,
+   "points": 93,
+   "averagePoints": 6.2,
    "playerStatus": "ok"
   },
   {
@@ -842,8 +842,8 @@
    "nickname": "Fofana",
    "positionId": 3,
    "marketValue": 51616664,
-   "points": 86,
-   "averagePoints": 6.142857142857143,
+   "points": 87,
+   "averagePoints": 6.214285714285714,
    "playerStatus": "ok"
   },
   {
@@ -955,35 +955,35 @@
  "standing": [
   {
    "position": 1,
-   "points": 964,
+   "points": 965,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
   },
   {
    "position": 2,
-   "points": 845,
+   "points": 842,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
   },
   {
    "position": 3,
-   "points": 813,
+   "points": 814,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 438010475
   },
   {
    "position": 4,
-   "points": 721,
+   "points": 722,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 367625858
   },
   {
    "position": 5,
-   "points": 653,
+   "points": 650,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 108031940
@@ -997,14 +997,14 @@
   },
   {
    "position": 7,
-   "points": 623,
+   "points": 622,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228527991
   },
   {
    "position": 8,
-   "points": 621,
+   "points": 620,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 173762869
