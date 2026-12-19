@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T22:01:08+0000",
+ "fetched_at": "2026-12-19T22:57:28+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -181,8 +181,8 @@
    "positionId": 4,
    "teamId": "16",
    "marketValue": 56801327,
-   "points": 92,
-   "averagePoints": 5.411764705882353,
+   "points": 95,
+   "averagePoints": 5.588235294117647,
    "playerStatus": "ok",
    "buyoutClause": 91332677,
    "lockedEnd": "2026-08-20T20:08:11+0200",
@@ -242,8 +242,8 @@
    "nickname": "Turrientes",
    "positionId": 3,
    "marketValue": 1691354,
-   "points": 39,
-   "averagePoints": 2.1666666666666665,
+   "points": 41,
+   "averagePoints": 2.2777777777777777,
    "playerStatus": "ok"
   },
   {
@@ -647,8 +647,8 @@
    "nickname": "Sucic",
    "positionId": 3,
    "marketValue": 57028850,
-   "points": 88,
-   "averagePoints": 4.888888888888889,
+   "points": 91,
+   "averagePoints": 5.055555555555555,
    "playerStatus": "ok"
   },
   {
@@ -805,7 +805,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 1005,
+   "points": 1014,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
@@ -819,7 +819,7 @@
   },
   {
    "position": 3,
-   "points": 822,
+   "points": 825,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 431528497
@@ -840,14 +840,14 @@
   },
   {
    "position": 6,
-   "points": 646,
+   "points": 649,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 173762869
   },
   {
    "position": 7,
-   "points": 636,
+   "points": 647,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 285240069
