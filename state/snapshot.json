@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:01:12+0000",
+ "fetched_at": "2026-12-19T22:01:08+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -647,8 +647,8 @@
    "nickname": "Sucic",
    "positionId": 3,
    "marketValue": 57028850,
-   "points": 86,
-   "averagePoints": 4.777777777777778,
+   "points": 88,
+   "averagePoints": 4.888888888888889,
    "playerStatus": "ok"
   },
   {
@@ -805,7 +805,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 1002,
+   "points": 1005,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
@@ -819,7 +819,7 @@
   },
   {
    "position": 3,
-   "points": 820,
+   "points": 822,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 431528497
@@ -847,7 +847,7 @@
   },
   {
    "position": 7,
-   "points": 637,
+   "points": 636,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 285240069
