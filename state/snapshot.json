@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-19T12:01:12+0000",
+ "fetched_at": "2026-12-19T13:01:17+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
  "week": {
-  "isLive": false,
+  "isLive": true,
   "nextWeek": 18,
   "previousWeek": 16,
   "weekNumber": 17,
@@ -70,7 +70,7 @@
    "teamId": "17",
    "marketValue": 14704608,
    "points": 75,
-   "averagePoints": 4.6875,
+   "averagePoints": 4.411764705882353,
    "playerStatus": "ok",
    "buyoutClause": 20000000,
    "lockedEnd": "2026-12-28T10:15:35+0100",
@@ -98,7 +98,7 @@
    "teamId": "17",
    "marketValue": 32107972,
    "points": 79,
-   "averagePoints": 4.9375,
+   "averagePoints": 4.647058823529412,
    "playerStatus": "ok",
    "buyoutClause": 57794349,
    "lockedEnd": "2026-10-16T20:08:13+0200",
@@ -140,7 +140,7 @@
    "teamId": "49",
    "marketValue": 17283216,
    "points": 70,
-   "averagePoints": 4.375,
+   "averagePoints": 4.117647058823529,
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
@@ -168,7 +168,7 @@
    "teamId": "17",
    "marketValue": 1243013,
    "points": 34,
-   "averagePoints": 2.4285714285714284,
+   "averagePoints": 2.2666666666666666,
    "playerStatus": "ok",
    "buyoutClause": 12707271,
    "lockedEnd": "2026-09-24T20:33:22+0200",
@@ -558,7 +558,7 @@
    "positionId": 3,
    "marketValue": 36556180,
    "points": 78,
-   "averagePoints": 4.875,
+   "averagePoints": 4.588235294117647,
    "playerStatus": "ok"
   },
   {
@@ -678,7 +678,7 @@
    "positionId": 2,
    "marketValue": 65661379,
    "points": 92,
-   "averagePoints": 6.571428571428571,
+   "averagePoints": 6.133333333333334,
    "playerStatus": "ok"
   },
   {
@@ -843,7 +843,7 @@
    "positionId": 3,
    "marketValue": 51616664,
    "points": 86,
-   "averagePoints": 6.615384615384615,
+   "averagePoints": 6.142857142857143,
    "playerStatus": "ok"
   },
   {
