@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T16:01:25+0000",
+ "fetched_at": "2026-12-19T17:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -617,8 +617,8 @@
    "nickname": "Copete",
    "positionId": 2,
    "marketValue": 1797329,
-   "points": 35,
-   "averagePoints": 5.833333333333333,
+   "points": 31,
+   "averagePoints": 5.166666666666667,
    "playerStatus": "ok"
   },
   {
@@ -632,8 +632,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 8091436,
-   "points": 88,
-   "averagePoints": 5.176470588235294,
+   "points": 90,
+   "averagePoints": 5.294117647058823,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "Tárrega",
    "positionId": 2,
    "marketValue": 12863488,
-   "points": 69,
-   "averagePoints": 4.6,
+   "points": 67,
+   "averagePoints": 4.466666666666667,
    "playerStatus": "ok"
   },
   {
@@ -955,35 +955,35 @@
  "standing": [
   {
    "position": 1,
-   "points": 973,
+   "points": 975,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
   },
   {
    "position": 2,
-   "points": 854,
+   "points": 853,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
   },
   {
    "position": 3,
-   "points": 823,
+   "points": 821,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 438010475
   },
   {
    "position": 4,
-   "points": 729,
+   "points": 724,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 367625858
   },
   {
    "position": 5,
-   "points": 653,
+   "points": 651,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 108031940
@@ -997,7 +997,7 @@
   },
   {
    "position": 7,
-   "points": 636,
+   "points": 635,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 264791284
