@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T23:37:17+0000",
+ "fetched_at": "2026-12-19T00:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,7 +11,7 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 8876825,
+ "money": 846345,
  "investment": 0,
  "team": {
   "teamValue": 173762869,
@@ -100,7 +100,7 @@
    "points": 79,
    "averagePoints": 4.9375,
    "playerStatus": "ok",
-   "buyoutClause": 41733390,
+   "buyoutClause": 57794349,
    "lockedEnd": "2026-10-16T20:08:13+0200",
    "onSale": false
   },
@@ -868,49 +868,49 @@
    "points": 964,
    "team_id": "37664721",
    "manager": "enriqsuar",
-   "teamValue": 661696415
+   "teamValue": 666667279
   },
   {
    "position": 2,
    "points": 845,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 257355553
+   "teamValue": 256413236
   },
   {
    "position": 3,
    "points": 813,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 438171810
+   "teamValue": 438010475
   },
   {
    "position": 4,
    "points": 721,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 366134625
+   "teamValue": 367625858
   },
   {
    "position": 5,
    "points": 653,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 108705301
+   "teamValue": 108031940
   },
   {
    "position": 6,
    "points": 628,
    "team_id": "37675747",
    "manager": "Javi Trauma",
-   "teamValue": 265057088
+   "teamValue": 264791284
   },
   {
    "position": 7,
    "points": 623,
    "team_id": "37667518",
    "manager": "Rcoba",
-   "teamValue": 227731859
+   "teamValue": 228527991
   },
   {
    "position": 8,
@@ -924,7 +924,7 @@
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 30556025
+   "teamValue": 30521657
   }
  ]
 }
