@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:01:12+0000",
+ "fetched_at": "2026-12-19T15:50:40+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -126,7 +126,7 @@
    "teamId": "8",
    "marketValue": 25535178,
    "points": 80,
-   "averagePoints": 5.333333333333333,
+   "averagePoints": 5.0,
    "playerStatus": "ok",
    "buyoutClause": 44744225,
    "lockedEnd": "2026-12-30T22:44:30+0100",
@@ -483,7 +483,7 @@
    "positionId": 4,
    "marketValue": 843787,
    "points": 27,
-   "averagePoints": 1.6875,
+   "averagePoints": 1.588235294117647,
    "playerStatus": "ok"
   },
   {
@@ -528,7 +528,7 @@
    "positionId": 3,
    "marketValue": 1047348,
    "points": 7,
-   "averagePoints": 0.7777777777777778,
+   "averagePoints": 0.7,
    "playerStatus": "ok"
   },
   {
@@ -618,7 +618,7 @@
    "positionId": 2,
    "marketValue": 1797329,
    "points": 34,
-   "averagePoints": 6.8,
+   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -632,8 +632,8 @@
    "nickname": "A. Fortuño",
    "positionId": 1,
    "marketValue": 8091436,
-   "points": 87,
-   "averagePoints": 5.4375,
+   "points": 88,
+   "averagePoints": 5.176470588235294,
    "playerStatus": "ok"
   },
   {
@@ -723,7 +723,7 @@
    "positionId": 2,
    "marketValue": 12863488,
    "points": 70,
-   "averagePoints": 5.0,
+   "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -955,14 +955,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 972,
+   "points": 973,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 666667279
   },
   {
    "position": 2,
-   "points": 854,
+   "points": 855,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 256413236
@@ -983,7 +983,7 @@
   },
   {
    "position": 5,
-   "points": 652,
+   "points": 653,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 108031940
