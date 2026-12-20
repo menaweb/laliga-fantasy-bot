@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T16:15:23+0000",
+ "fetched_at": "2026-12-20T17:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -527,8 +527,8 @@
    "nickname": "Hancko",
    "positionId": 2,
    "marketValue": 48453760,
-   "points": 86,
-   "averagePoints": 4.777777777777778,
+   "points": 92,
+   "averagePoints": 5.111111111111111,
    "playerStatus": "ok"
   },
   {
@@ -931,14 +931,14 @@
   },
   {
    "position": 4,
-   "points": 743,
+   "points": 749,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 485814490
   },
   {
    "position": 5,
-   "points": 665,
+   "points": 663,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 106933839
