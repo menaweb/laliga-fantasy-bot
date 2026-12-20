@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T13:01:14+0000",
+ "fetched_at": "2026-12-20T14:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -111,8 +111,8 @@
    "positionId": 3,
    "teamId": "12",
    "marketValue": 1832273,
-   "points": 50,
-   "averagePoints": 3.5714285714285716,
+   "points": 53,
+   "averagePoints": 3.7857142857142856,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -677,8 +677,8 @@
    "nickname": "Emil Audero",
    "positionId": 1,
    "marketValue": 4069562,
-   "points": 59,
-   "averagePoints": 4.538461538461538,
+   "points": 60,
+   "averagePoints": 4.615384615384615,
    "playerStatus": "ok"
   },
   {
@@ -954,7 +954,7 @@
   },
   {
    "position": 3,
-   "points": 825,
+   "points": 826,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 431387423
@@ -968,14 +968,14 @@
   },
   {
    "position": 5,
-   "points": 661,
+   "points": 660,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 106933839
   },
   {
    "position": 6,
-   "points": 649,
+   "points": 652,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 175730798
@@ -989,7 +989,7 @@
   },
   {
    "position": 8,
-   "points": 636,
+   "points": 641,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228656613
