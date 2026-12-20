@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T20:01:13+0000",
+ "fetched_at": "2026-12-20T21:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -266,7 +266,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 28636245,
    "expirationDate": "2026-12-21T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "El Hilali",
@@ -482,8 +482,8 @@
    "nickname": "Arda Güler",
    "positionId": 3,
    "marketValue": 163441422,
-   "points": 188,
-   "averagePoints": 10.444444444444445,
+   "points": 191,
+   "averagePoints": 10.61111111111111,
    "playerStatus": "ok"
   },
   {
@@ -677,8 +677,8 @@
    "nickname": "Quagliata",
    "positionId": 2,
    "marketValue": 3687558,
-   "points": 59,
-   "averagePoints": 3.4705882352941178,
+   "points": 60,
+   "averagePoints": 3.5294117647058822,
    "playerStatus": "ok"
   },
   {
@@ -752,8 +752,8 @@
    "nickname": "Bellingham",
    "positionId": 3,
    "marketValue": 173703550,
-   "points": 155,
-   "averagePoints": 9.117647058823529,
+   "points": 156,
+   "averagePoints": 9.176470588235293,
    "playerStatus": "ok"
   },
   {
@@ -917,15 +917,15 @@
    "nickname": "Diomande",
    "positionId": 4,
    "marketValue": 117150078,
-   "points": 110,
-   "averagePoints": 6.111111111111111,
+   "points": 112,
+   "averagePoints": 6.222222222222222,
    "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 1029,
+   "points": 1032,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 672209714
@@ -939,7 +939,7 @@
   },
   {
    "position": 3,
-   "points": 828,
+   "points": 829,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 431387423
