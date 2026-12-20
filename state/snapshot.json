@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T19:15:37+0000",
+ "fetched_at": "2026-12-20T20:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -41,8 +41,8 @@
    "positionId": 2,
    "teamId": "7",
    "marketValue": 6833686,
-   "points": 66,
-   "averagePoints": 3.8823529411764706,
+   "points": 70,
+   "averagePoints": 4.117647058823529,
    "playerStatus": "ok",
    "buyoutClause": 9400000,
    "lockedEnd": "2026-12-01T17:26:33+0100",
@@ -83,8 +83,8 @@
    "positionId": 2,
    "teamId": "9",
    "marketValue": 8941305,
-   "points": 63,
-   "averagePoints": 3.9375,
+   "points": 70,
+   "averagePoints": 4.375,
    "playerStatus": "ok",
    "buyoutClause": 9297311,
    "lockedEnd": "2026-12-29T21:01:33+0100",
@@ -302,8 +302,8 @@
    "nickname": "Marc Santos",
    "positionId": 2,
    "marketValue": 707634,
-   "points": 15,
-   "averagePoints": 1.0714285714285714,
+   "points": 18,
+   "averagePoints": 1.2857142857142858,
    "playerStatus": "ok"
   },
   {
@@ -341,7 +341,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 8754495,
    "expirationDate": "2026-12-21T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Álvaro García",
@@ -377,8 +377,8 @@
    "nickname": "Grady Diangana",
    "positionId": 4,
    "marketValue": 709182,
-   "points": 18,
-   "averagePoints": 1.2857142857142858,
+   "points": 21,
+   "averagePoints": 1.5,
    "playerStatus": "ok"
   },
   {
@@ -401,7 +401,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 20990385,
    "expirationDate": "2026-12-21T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Ratiu",
@@ -437,8 +437,8 @@
    "nickname": "Revivo",
    "positionId": 2,
    "marketValue": 13491670,
-   "points": 73,
-   "averagePoints": 5.214285714285714,
+   "points": 74,
+   "averagePoints": 5.285714285714286,
    "playerStatus": "ok"
   },
   {
@@ -483,7 +483,7 @@
    "positionId": 3,
    "marketValue": 163441422,
    "points": 188,
-   "averagePoints": 11.058823529411764,
+   "averagePoints": 10.444444444444445,
    "playerStatus": "ok"
   },
   {
@@ -678,7 +678,7 @@
    "positionId": 2,
    "marketValue": 3687558,
    "points": 59,
-   "averagePoints": 3.6875,
+   "averagePoints": 3.4705882352941178,
    "playerStatus": "ok"
   },
   {
@@ -723,7 +723,7 @@
    "positionId": 3,
    "marketValue": 2877134,
    "points": 28,
-   "averagePoints": 3.111111111111111,
+   "averagePoints": 2.8,
    "playerStatus": "ok"
   },
   {
@@ -753,7 +753,7 @@
    "positionId": 3,
    "marketValue": 173703550,
    "points": 155,
-   "averagePoints": 9.6875,
+   "averagePoints": 9.117647058823529,
    "playerStatus": "ok"
   },
   {
@@ -768,7 +768,7 @@
    "positionId": 3,
    "marketValue": 24759719,
    "points": 57,
-   "averagePoints": 3.3529411764705883,
+   "averagePoints": 3.1666666666666665,
    "playerStatus": "ok"
   },
   {
@@ -827,9 +827,9 @@
    "nickname": "Nacho Perez",
    "positionId": 2,
    "marketValue": 1491485,
-   "points": 55,
-   "averagePoints": 3.235294117647059,
-   "playerStatus": "ok"
+   "points": 57,
+   "averagePoints": 3.3529411764705883,
+   "playerStatus": "suspended"
   },
   {
    "id": "3147",
@@ -842,8 +842,8 @@
    "nickname": "Fer Niño",
    "positionId": 4,
    "marketValue": 25543798,
-   "points": 81,
-   "averagePoints": 4.764705882352941,
+   "points": 84,
+   "averagePoints": 4.9411764705882355,
    "playerStatus": "ok"
   },
   {
@@ -857,8 +857,8 @@
    "nickname": "T. Martínez",
    "positionId": 4,
    "marketValue": 8509680,
-   "points": 75,
-   "averagePoints": 4.6875,
+   "points": 81,
+   "averagePoints": 5.0625,
    "playerStatus": "ok"
   },
   {
@@ -872,8 +872,8 @@
    "nickname": "Germán V.",
    "positionId": 3,
    "marketValue": 20268412,
-   "points": 77,
-   "averagePoints": 4.529411764705882,
+   "points": 80,
+   "averagePoints": 4.705882352941177,
    "playerStatus": "ok"
   },
   {
@@ -890,19 +890,49 @@
    "points": 60,
    "averagePoints": 4.0,
    "playerStatus": "ok"
+  },
+  {
+   "id": "68",
+   "discr": "marketPlayerTeam",
+   "salePrice": 354251647,
+   "expirationDate": "2026-12-23T20:23:50+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Unai Simón",
+   "positionId": 1,
+   "marketValue": 31190340,
+   "points": 125,
+   "averagePoints": 7.8125,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3143",
+   "discr": "marketPlayerTeam",
+   "salePrice": 548754215,
+   "expirationDate": "2026-12-23T20:24:12+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Diomande",
+   "positionId": 4,
+   "marketValue": 117150078,
+   "points": 110,
+   "averagePoints": 6.111111111111111,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 1018,
+   "points": 1029,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 672209714
   },
   {
    "position": 2,
-   "points": 876,
+   "points": 883,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 254519146
@@ -916,38 +946,38 @@
   },
   {
    "position": 4,
-   "points": 760,
+   "points": 770,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 517004830
   },
   {
    "position": 5,
-   "points": 669,
+   "points": 685,
+   "team_id": "37667518",
+   "manager": "Rcoba",
+   "teamValue": 228656613
+  },
+  {
+   "position": 6,
+   "points": 683,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 106933839
   },
   {
-   "position": 6,
-   "points": 664,
+   "position": 7,
+   "points": 673,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 284573350
   },
   {
-   "position": 7,
-   "points": 655,
+   "position": 8,
+   "points": 666,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 175730798
-  },
-  {
-   "position": 8,
-   "points": 650,
-   "team_id": "37667518",
-   "manager": "Rcoba",
-   "teamValue": 228656613
   },
   {
    "position": 9,
