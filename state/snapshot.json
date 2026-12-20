@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T17:01:15+0000",
+ "fetched_at": "2026-12-20T18:01:16+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -42,7 +42,7 @@
    "teamId": "7",
    "marketValue": 6833686,
    "points": 66,
-   "averagePoints": 4.125,
+   "averagePoints": 3.8823529411764706,
    "playerStatus": "ok",
    "buyoutClause": 9400000,
    "lockedEnd": "2026-12-01T17:26:33+0100",
@@ -84,7 +84,7 @@
    "teamId": "9",
    "marketValue": 8941305,
    "points": 63,
-   "averagePoints": 4.2,
+   "averagePoints": 3.9375,
    "playerStatus": "ok",
    "buyoutClause": 9297311,
    "lockedEnd": "2026-12-29T21:01:33+0100",
@@ -154,7 +154,7 @@
    "teamId": "7",
    "marketValue": 6404337,
    "points": 60,
-   "averagePoints": 4.0,
+   "averagePoints": 3.75,
    "playerStatus": "ok",
    "buyoutClause": 10291509,
    "lockedEnd": "2026-10-19T23:11:39+0200",
@@ -333,7 +333,7 @@
    "positionId": 3,
    "marketValue": 713768,
    "points": 7,
-   "averagePoints": 0.5833333333333334,
+   "averagePoints": 0.5384615384615384,
    "playerStatus": "ok"
   },
   {
@@ -377,8 +377,8 @@
    "nickname": "Ferran Jutglà",
    "positionId": 4,
    "marketValue": 6626987,
-   "points": 55,
-   "averagePoints": 3.235294117647059,
+   "points": 57,
+   "averagePoints": 3.3529411764705883,
    "playerStatus": "ok"
   },
   {
@@ -438,7 +438,7 @@
    "positionId": 2,
    "marketValue": 13491670,
    "points": 76,
-   "averagePoints": 5.846153846153846,
+   "averagePoints": 5.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -527,8 +527,8 @@
    "nickname": "Hancko",
    "positionId": 2,
    "marketValue": 48453760,
-   "points": 92,
-   "averagePoints": 5.111111111111111,
+   "points": 102,
+   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -843,7 +843,7 @@
    "positionId": 2,
    "marketValue": 1491485,
    "points": 57,
-   "averagePoints": 3.5625,
+   "averagePoints": 3.3529411764705883,
    "playerStatus": "ok"
   },
   {
@@ -858,7 +858,7 @@
    "positionId": 4,
    "marketValue": 25543798,
    "points": 81,
-   "averagePoints": 5.0625,
+   "averagePoints": 4.764705882352941,
    "playerStatus": "ok"
   },
   {
@@ -872,8 +872,8 @@
    "nickname": "T. Martínez",
    "positionId": 4,
    "marketValue": 8509680,
-   "points": 70,
-   "averagePoints": 4.666666666666667,
+   "points": 71,
+   "averagePoints": 4.4375,
    "playerStatus": "ok"
   },
   {
@@ -888,7 +888,7 @@
    "positionId": 3,
    "marketValue": 20268412,
    "points": 78,
-   "averagePoints": 4.875,
+   "averagePoints": 4.588235294117647,
    "playerStatus": "ok"
   },
   {
@@ -917,7 +917,7 @@
   },
   {
    "position": 2,
-   "points": 874,
+   "points": 875,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 254519146
@@ -931,38 +931,38 @@
   },
   {
    "position": 4,
-   "points": 749,
+   "points": 760,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 485814490
   },
   {
    "position": 5,
-   "points": 663,
+   "points": 666,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 106933839
   },
   {
    "position": 6,
+   "points": 662,
+   "team_id": "37675747",
+   "manager": "Javi Trauma",
+   "teamValue": 284573350
+  },
+  {
+   "position": 7,
    "points": 655,
    "team_id": "37682094",
    "manager": "menaweb",
    "teamValue": 175730798
   },
   {
-   "position": 7,
-   "points": 650,
+   "position": 8,
+   "points": 651,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228656613
-  },
-  {
-   "position": 8,
-   "points": 648,
-   "team_id": "37675747",
-   "manager": "Javi Trauma",
-   "teamValue": 284573350
   },
   {
    "position": 9,
