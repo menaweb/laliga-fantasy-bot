@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:01:12+0000",
+ "fetched_at": "2026-12-20T23:01:37+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -482,8 +482,8 @@
    "nickname": "Arda Güler",
    "positionId": 3,
    "marketValue": 163441422,
-   "points": 200,
-   "averagePoints": 11.11111111111111,
+   "points": 204,
+   "averagePoints": 11.333333333333334,
    "playerStatus": "ok"
   },
   {
@@ -677,8 +677,8 @@
    "nickname": "Quagliata",
    "positionId": 2,
    "marketValue": 3687558,
-   "points": 62,
-   "averagePoints": 3.6470588235294117,
+   "points": 63,
+   "averagePoints": 3.7058823529411766,
    "playerStatus": "ok"
   },
   {
@@ -722,8 +722,8 @@
    "nickname": "M. Casadó",
    "positionId": 3,
    "marketValue": 2877134,
-   "points": 28,
-   "averagePoints": 2.8,
+   "points": 29,
+   "averagePoints": 2.9,
    "playerStatus": "ok"
   },
   {
@@ -752,8 +752,8 @@
    "nickname": "Bellingham",
    "positionId": 3,
    "marketValue": 173703550,
-   "points": 166,
-   "averagePoints": 9.764705882352942,
+   "points": 170,
+   "averagePoints": 10.0,
    "playerStatus": "ok"
   },
   {
@@ -767,8 +767,8 @@
    "nickname": "Bernardo Silva",
    "positionId": 3,
    "marketValue": 24759719,
-   "points": 59,
-   "averagePoints": 3.2777777777777777,
+   "points": 61,
+   "averagePoints": 3.388888888888889,
    "playerStatus": "ok"
   },
   {
@@ -917,29 +917,29 @@
    "nickname": "Diomande",
    "positionId": 4,
    "marketValue": 117150078,
-   "points": 116,
-   "averagePoints": 6.444444444444445,
+   "points": 119,
+   "averagePoints": 6.611111111111111,
    "playerStatus": "ok"
   }
  ],
  "standing": [
   {
    "position": 1,
-   "points": 1041,
+   "points": 1045,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 672209714
   },
   {
    "position": 2,
-   "points": 884,
+   "points": 885,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 254519146
   },
   {
    "position": 3,
-   "points": 841,
+   "points": 848,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 431387423
@@ -953,7 +953,7 @@
   },
   {
    "position": 5,
-   "points": 689,
+   "points": 691,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 228656613
