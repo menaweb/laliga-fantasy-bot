@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T12:01:12+0000",
+ "fetched_at": "2026-12-20T13:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -56,7 +56,7 @@
    "teamId": "12",
    "marketValue": 1084816,
    "points": 32,
-   "averagePoints": 2.0,
+   "averagePoints": 1.8823529411764706,
    "playerStatus": "ok",
    "buyoutClause": 10209502,
    "lockedEnd": "2026-09-29T21:01:19+0200",
@@ -112,7 +112,7 @@
    "teamId": "12",
    "marketValue": 1832273,
    "points": 50,
-   "averagePoints": 3.8461538461538463,
+   "averagePoints": 3.5714285714285716,
    "playerStatus": "ok",
    "buyoutClause": 2805634,
    "lockedEnd": "2026-12-09T20:08:27+0100",
@@ -258,7 +258,7 @@
    "positionId": 3,
    "marketValue": 849300,
    "points": 10,
-   "averagePoints": 1.25,
+   "averagePoints": 1.1111111111111112,
    "playerStatus": "ok"
   },
   {
@@ -393,7 +393,7 @@
    "positionId": 4,
    "marketValue": 730109,
    "points": 17,
-   "averagePoints": 1.0625,
+   "averagePoints": 1.0,
    "playerStatus": "doubtful"
   },
   {
@@ -442,6 +442,81 @@
    "playerStatus": "ok"
   },
   {
+   "id": "1614",
+   "discr": "marketPlayerTeam",
+   "salePrice": 13825230,
+   "expirationDate": "2026-12-23T13:32:21+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Cardona",
+   "positionId": 2,
+   "marketValue": 1382523,
+   "points": 50,
+   "averagePoints": 2.9411764705882355,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2400",
+   "discr": "marketPlayerTeam",
+   "salePrice": 8418700,
+   "expirationDate": "2026-12-23T13:33:06+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Pere Milla",
+   "positionId": 4,
+   "marketValue": 841870,
+   "points": 29,
+   "averagePoints": 1.7058823529411764,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "1674",
+   "discr": "marketPlayerTeam",
+   "salePrice": 1634414220,
+   "expirationDate": "2026-12-23T13:32:45+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Arda Güler",
+   "positionId": 3,
+   "marketValue": 163441422,
+   "points": 188,
+   "averagePoints": 11.058823529411764,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "121",
+   "discr": "marketPlayerTeam",
+   "salePrice": 460680630,
+   "expirationDate": "2026-12-23T13:32:28+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Bartra",
+   "positionId": 2,
+   "marketValue": 46068063,
+   "points": 82,
+   "averagePoints": 5.125,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2516",
+   "discr": "marketPlayerTeam",
+   "salePrice": 10372880,
+   "expirationDate": "2026-12-23T13:32:36+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Puado",
+   "positionId": 3,
+   "marketValue": 1037288,
+   "points": 7,
+   "averagePoints": 0.7,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2561",
    "discr": "marketPlayerTeam",
    "salePrice": 256311176,
@@ -469,6 +544,36 @@
    "marketValue": 37209033,
    "points": 83,
    "averagePoints": 4.882352941176471,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2522",
+   "discr": "marketPlayerTeam",
+   "salePrice": 1912982370,
+   "expirationDate": "2026-12-23T13:32:51+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Raphinha",
+   "positionId": 4,
+   "marketValue": 191298237,
+   "points": 235,
+   "averagePoints": 13.823529411764707,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3089",
+   "discr": "marketPlayerTeam",
+   "salePrice": 690633660,
+   "expirationDate": "2026-12-23T13:32:56+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Ez Abde",
+   "positionId": 4,
+   "marketValue": 69063366,
+   "points": 81,
+   "averagePoints": 6.230769230769231,
    "playerStatus": "ok"
   },
   {
@@ -528,8 +633,23 @@
    "positionId": 3,
    "marketValue": 46133994,
    "points": 83,
-   "averagePoints": 5.533333333333333,
+   "averagePoints": 5.1875,
    "playerStatus": "ok"
+  },
+  {
+   "id": "2757",
+   "discr": "marketPlayerTeam",
+   "salePrice": 50000000,
+   "expirationDate": "2026-12-23T13:32:16+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "Gerard Martín",
+   "positionId": 2,
+   "marketValue": 48732496,
+   "points": 89,
+   "averagePoints": 4.944444444444445,
+   "playerStatus": "suspended"
   },
   {
    "id": "2479",
@@ -558,7 +678,7 @@
    "positionId": 1,
    "marketValue": 4069562,
    "points": 59,
-   "averagePoints": 4.916666666666667,
+   "averagePoints": 4.538461538461538,
    "playerStatus": "ok"
   },
   {
@@ -799,6 +919,21 @@
    "marketValue": 20268412,
    "points": 78,
    "averagePoints": 4.875,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2614",
+   "discr": "marketPlayerTeam",
+   "salePrice": 98348180,
+   "expirationDate": "2026-12-23T13:32:02+01:00",
+   "numberOfBids": null,
+   "seller": "37664721",
+   "myBid": null,
+   "nickname": "C. Romero",
+   "positionId": 2,
+   "marketValue": 9834818,
+   "points": 60,
+   "averagePoints": 4.0,
    "playerStatus": "ok"
   }
  ],
