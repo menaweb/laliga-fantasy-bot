@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T20:01:13+0000",
+ "fetched_at": "2026-12-21T21:01:19+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -272,8 +272,8 @@
    "nickname": "Á. Valles",
    "positionId": 1,
    "marketValue": 38908214,
-   "points": 130,
-   "averagePoints": 7.647058823529412,
+   "points": 133,
+   "averagePoints": 7.823529411764706,
    "playerStatus": "ok"
   },
   {
@@ -422,8 +422,8 @@
    "nickname": "Natan",
    "positionId": 2,
    "marketValue": 43406760,
-   "points": 82,
-   "averagePoints": 5.125,
+   "points": 83,
+   "averagePoints": 5.1875,
    "playerStatus": "ok"
   },
   {
@@ -512,8 +512,8 @@
    "nickname": "Bartra",
    "positionId": 2,
    "marketValue": 46296703,
-   "points": 82,
-   "averagePoints": 4.823529411764706,
+   "points": 84,
+   "averagePoints": 4.9411764705882355,
    "playerStatus": "ok"
   },
   {
@@ -589,21 +589,6 @@
    "marketValue": 70051086,
    "points": 81,
    "averagePoints": 5.785714285714286,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3090",
-   "discr": "marketPlayerTeam",
-   "salePrice": 252142541,
-   "expirationDate": "2026-12-21T21:12:15+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Isco",
-   "positionId": 3,
-   "marketValue": 107442891,
-   "points": 118,
-   "averagePoints": 6.9411764705882355,
    "playerStatus": "ok"
   },
   {
@@ -727,51 +712,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3147",
-   "discr": "marketPlayerTeam",
-   "salePrice": 85088088,
-   "expirationDate": "2026-12-21T21:08:58+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Fer Niño",
-   "positionId": 4,
-   "marketValue": 25099716,
-   "points": 84,
-   "averagePoints": 4.9411764705882355,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3078",
-   "discr": "marketPlayerTeam",
-   "salePrice": 97005854,
-   "expirationDate": "2026-12-21T21:11:49+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "T. Martínez",
-   "positionId": 4,
-   "marketValue": 8825519,
-   "points": 81,
-   "averagePoints": 5.0625,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3074",
-   "discr": "marketPlayerTeam",
-   "salePrice": 68545524,
-   "expirationDate": "2026-12-21T21:12:26+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Germán V.",
-   "positionId": 3,
-   "marketValue": 20037480,
-   "points": 80,
-   "averagePoints": 4.705882352941177,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2614",
    "discr": "marketPlayerTeam",
    "salePrice": 98348180,
@@ -797,8 +737,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 30989494,
-   "points": 125,
-   "averagePoints": 7.352941176470588,
+   "points": 126,
+   "averagePoints": 7.411764705882353,
    "playerStatus": "ok"
   },
   {
@@ -835,14 +775,14 @@
  "standing": [
   {
    "position": 1,
-   "points": 1045,
+   "points": 1047,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 707185301
   },
   {
    "position": 2,
-   "points": 885,
+   "points": 886,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 252317457
