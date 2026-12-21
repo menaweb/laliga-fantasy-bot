@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T21:01:19+0000",
+ "fetched_at": "2026-12-21T22:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -272,8 +272,8 @@
    "nickname": "Á. Valles",
    "positionId": 1,
    "marketValue": 38908214,
-   "points": 133,
-   "averagePoints": 7.823529411764706,
+   "points": 131,
+   "averagePoints": 7.705882352941177,
    "playerStatus": "ok"
   },
   {
@@ -422,8 +422,8 @@
    "nickname": "Natan",
    "positionId": 2,
    "marketValue": 43406760,
-   "points": 83,
-   "averagePoints": 5.1875,
+   "points": 81,
+   "averagePoints": 5.0625,
    "playerStatus": "ok"
   },
   {
@@ -512,8 +512,8 @@
    "nickname": "Bartra",
    "positionId": 2,
    "marketValue": 46296703,
-   "points": 84,
-   "averagePoints": 4.9411764705882355,
+   "points": 82,
+   "averagePoints": 4.823529411764706,
    "playerStatus": "ok"
   },
   {
@@ -587,8 +587,8 @@
    "nickname": "Ez Abde",
    "positionId": 4,
    "marketValue": 70051086,
-   "points": 81,
-   "averagePoints": 5.785714285714286,
+   "points": 79,
+   "averagePoints": 5.642857142857143,
    "playerStatus": "ok"
   },
   {
@@ -737,8 +737,8 @@
    "nickname": "Unai Simón",
    "positionId": 1,
    "marketValue": 30989494,
-   "points": 126,
-   "averagePoints": 7.411764705882353,
+   "points": 127,
+   "averagePoints": 7.470588235294118,
    "playerStatus": "ok"
   },
   {
@@ -775,28 +775,28 @@
  "standing": [
   {
    "position": 1,
-   "points": 1047,
+   "points": 1043,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 707185301
   },
   {
    "position": 2,
-   "points": 886,
+   "points": 885,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 252317457
   },
   {
    "position": 3,
-   "points": 848,
+   "points": 846,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 416600468
   },
   {
    "position": 4,
-   "points": 770,
+   "points": 768,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 495063072
