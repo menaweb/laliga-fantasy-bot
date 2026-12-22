@@ -94,6 +94,14 @@ def can_field_without(entries: list, ptid: str, formations: list, spare: bool = 
     return False
 
 
+def rebuy_reason(gain: float, emergency: bool, cfg) -> str | None:
+    """¿Se puede recomprar a alguien que salió hace poco? Motivo, o None si sigue vetado."""
+    if emergency:
+        return "emergencia"
+    minimum = cfg.bids.get("rebuy_min_gain")
+    return "mejora" if minimum is not None and gain >= float(minimum) else None
+
+
 def weakest_in_xi(entries: list, xi: dict, valuer, position_id: int):
     """Titular más flojo de esa posición (candidato a ser desplazado por un fichaje)."""
     ids = set(xi.get(LINES[position_id], []))

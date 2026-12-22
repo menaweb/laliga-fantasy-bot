@@ -3,7 +3,7 @@ from datetime import datetime
 
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action
-from .squad import best_xi, gaps, weakest_in_xi, xi_set
+from .squad import best_xi, gaps, rebuy_reason, weakest_in_xi, xi_set
 
 RAISE_FACTOR = 2  # pagas X y la cláusula sube 2X (app oficial)
 
@@ -22,7 +22,7 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
     cands = []
     for r in snap.rival_squads():
         p = r["player"]
-        if p["positionId"] not in (1, 2, 3, 4) or valuer.availability(p) <= 0 or r["onSale"] or p["id"] in departed:
+        if p["positionId"] not in (1, 2, 3, 4) or valuer.availability(p) <= 0 or r["onSale"]:
             continue
         cl = r["buyoutClause"]
         if not cl or cl > p["marketValue"] * min(cfg.clauses.pay_cap_ratio, ABSOLUTE_CAP):
@@ -37,6 +37,9 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
         g = valuer.exp(p) - (valuer.exp(weakest["player"]) if weakest else 0.0)
         if g < cfg.clauses.pay_min_gain_points and not emergency:
             continue
+        r["rebuy"] = rebuy_reason(g, emergency, cfg) if p["id"] in departed else None
+        if p["id"] in departed and not r["rebuy"]:
+            continue
         cands.append((g / cl * 1e6, g, cl, r))
     cands.sort(key=lambda t: -t[0])
     spent, n = 0, 0
@@ -47,8 +50,8 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
             continue
         p = r["player"]
         actions.append(Action("clause_pay", p["id"], p["nickname"], cl,
-                              f"clausulazo a {r['manager']} · cláusula {cl:,} = {cl / p['marketValue']:.2f}×valor · +{g:.1f} pts al once".replace(",", "."),
-                              {"league_id": snap.league_id, "player_team_id": r["ptid"], "amount": cl}, market_value=p["marketValue"]))
+                              f"{'RECOMPRA · ' if r['rebuy'] else ''}clausulazo a {r['manager']} · cláusula {cl:,} = {cl / p['marketValue']:.2f}×valor · +{g:.1f} pts al once".replace(",", "."),
+                              {"league_id": snap.league_id, "player_team_id": r["ptid"], "amount": cl, "rebuy": r["rebuy"], "gain": g}, market_value=p["marketValue"]))
         spent += cl
         n += 1
     return actions

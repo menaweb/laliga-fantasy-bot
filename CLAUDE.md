@@ -28,6 +28,7 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
    los vende tras 2 días sin subir. No aplica calidad mínima ni permanencia, pero nunca paga más de 1.05× valor (`SPEC_MARKUP_LIMIT` en
    código) y respeta la regla del suplente. No especula con dinero que haga falta para un hueco crítico del once.
 5. Alineación: mejor once por puntos esperados (estado, rival, probables). Nunca toca jugadores cuyo partido ya empezó.
+   Recomprar a quien salió hace menos de 21 días solo si mejora el once ≥ 2 pts/jornada (`rebuy_min_gain`) o en emergencia; nunca para especular.
    Los plazos de no recomprar (21 días) y no vender (14 días) usan `state/moves.json`: el feed de la liga solo cubre unos 6 días.
 6. Todo cambio de reglas va a `config.yaml` con commit; nada de constantes mágicas en la estrategia.
 

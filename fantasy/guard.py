@@ -8,7 +8,7 @@ from datetime import datetime
 from .config import ABSOLUTE_CAP, POS_NAMES, SPEC_MARKUP_LIMIT
 from .models import Action, SPENDING_KINDS
 from .strategy.lineup import started_clubs
-from .strategy.squad import can_field_without, count_by_pos, xi_set
+from .strategy.squad import UNAVAILABLE, can_field_without, count_by_pos, xi_set
 
 
 @dataclass
@@ -80,7 +80,7 @@ class Guard:
     def _check_bid(self, a):
         if a.player_id in self.by_pid:
             return Verdict(False, "jugador propio")
-        if a.player_id in self.s.recent_departures(int(self.cfg.bids.get("rebuy_veto_days", 0) or 0), self.now):
+        if not self._rebuy_ok(a):
             return Verdict(False, "salió de mi plantilla hace poco (veto de recompra)")
         if self.ledger.bid_for(a.params.get("market_id")) or str(a.params.get("market_id")) in self.market_bids:
             return Verdict(False, "puja duplicada")
@@ -106,9 +106,25 @@ class Guard:
 
     _check_offer = _check_bid
 
+    def _rebuy_ok(self, a) -> bool:
+        """Un jugador que salió hace poco solo vuelve si mejora mucho el once o si faltan jugadores sanos en su posición."""
+        if a.player_id not in self.s.recent_departures(int(self.cfg.bids.get("rebuy_veto_days", 0) or 0), self.now):
+            return True
+        if a.params.get("spec"):
+            return False
+        reason = a.params.get("rebuy")
+        if reason == "emergencia":
+            pos = POS_NAMES.get((self.s.players.get(a.player_id) or {}).get("positionId"))
+            healthy = [e for e in self.squad if e["player"].get("playerStatus") not in UNAVAILABLE]
+            return pos is not None and count_by_pos(healthy).get(pos, 0) < self.cfg.squad.min_per_pos.get(pos, 0)
+        minimum = self.cfg.bids.get("rebuy_min_gain")
+        return reason == "mejora" and minimum is not None and float(a.params.get("gain") or 0) >= float(minimum)
+
     def _check_clause_pay(self, a):
         if a.player_id in self.by_pid:
             return Verdict(False, "jugador propio")
+        if not self._rebuy_ok(a):
+            return Verdict(False, "salió de mi plantilla hace poco (veto de recompra)")
         if len(self.squad) >= self.cfg.squad.max_size:
             return Verdict(False, "plantilla llena")
         for r in self.s.rival_squads():

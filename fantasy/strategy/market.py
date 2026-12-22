@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action, norm_player
 from ..state import parse_dt
-from .squad import LINES, best_xi, can_field_without, gaps, surplus, weakest_in_xi, xi_set
+from .squad import LINES, best_xi, can_field_without, gaps, rebuy_reason, surplus, weakest_in_xi, xi_set
 
 
 def _market_entry(it: dict) -> dict:
@@ -185,8 +185,7 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
     my_ids = {e["player"]["id"] for e in entries}
     market = [_market_entry(it) for it in snap.market]
     departed = snap.recent_departures(int(cfg.bids.get("rebuy_veto_days", 0) or 0), now)
-    market = [m for m in market if m["seller"] != snap.team_id and m["player"]["positionId"] in (1, 2, 3, 4)
-              and m["player"]["id"] not in departed]
+    market = [m for m in market if m["seller"] != snap.team_id and m["player"]["positionId"] in (1, 2, 3, 4)]
     by_market_id = {m["market_id"]: m for m in market}
 
     def gain_of(p: dict) -> float:
@@ -231,6 +230,9 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
         emergency = pos in count_gaps
         if g < cfg.bids.min_gain_points and not emergency:
             continue   # un hueco por titular flojo solo se cubre con alguien que mejore el once de verdad
+        m["rebuy"] = rebuy_reason(g, emergency, cfg) if p["id"] in departed else None
+        if p["id"] in departed and not m["rebuy"]:
+            continue
         floor = float(cfg.bids.get("min_exp_emergency", 0) or 0) if emergency else float(cfg.bids.get("min_exp_signing", 0) or 0)
         if valuer.exp(p) < floor:
             continue   # calidad mínima: no se ficha relleno
@@ -260,8 +262,8 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
         p = m["player"]
         kind = "offer" if m["discr"] == "marketPlayerTeam" else "bid"
         actions.append(Action(kind, p["id"], p["nickname"], price,
-                              f"{'HUECO ' + POS_NAMES[p['positionId']] + ' ' if is_gap else ''}+{g:.1f} pts al once · {valuer.evaluate(p)['reason']}",
-                              {"league_id": snap.league_id, "market_id": m["market_id"], "money": price},
+                              f"{'HUECO ' + POS_NAMES[p['positionId']] + ' ' if is_gap else ''}{'RECOMPRA ' if m['rebuy'] else ''}+{g:.1f} pts al once · {valuer.evaluate(p)['reason']}",
+                              {"league_id": snap.league_id, "market_id": m["market_id"], "money": price, "rebuy": m["rebuy"], "gain": g},
                               market_value=p["marketValue"]))
         spent += price
         n_new += 1
