@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T06:01:16+0000",
+ "fetched_at": "2026-12-22T07:01:18+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -412,6 +412,36 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2543",
+   "discr": "marketPlayerTeam",
+   "salePrice": 212454525,
+   "expirationDate": "2026-12-25T07:09:37+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Natan",
+   "positionId": 2,
+   "marketValue": 42764517,
+   "points": 83,
+   "averagePoints": 5.1875,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3177",
+   "discr": "marketPlayerTeam",
+   "salePrice": 63636589,
+   "expirationDate": "2026-12-25T07:11:10+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Vanja Drkusic",
+   "positionId": 2,
+   "marketValue": 936440,
+   "points": 48,
+   "averagePoints": 3.0,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2958",
    "discr": "marketPlayerTeam",
    "salePrice": 11767010,
@@ -424,6 +454,21 @@
    "marketValue": 1159535,
    "points": 53,
    "averagePoints": 3.1176470588235294,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3263",
+   "discr": "marketPlayerTeam",
+   "salePrice": 95685474,
+   "expirationDate": "2026-12-25T07:11:35+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Revivo",
+   "positionId": 2,
+   "marketValue": 13099357,
+   "points": 74,
+   "averagePoints": 5.285714285714286,
    "playerStatus": "ok"
   },
   {
@@ -502,6 +547,36 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2561",
+   "discr": "marketPlayerTeam",
+   "salePrice": 326589653,
+   "expirationDate": "2026-12-25T07:10:50+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Hancko",
+   "positionId": 2,
+   "marketValue": 48556332,
+   "points": 102,
+   "averagePoints": 5.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2453",
+   "discr": "marketPlayerTeam",
+   "salePrice": 254879856,
+   "expirationDate": "2026-12-25T07:11:46+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Agoumé",
+   "positionId": 3,
+   "marketValue": 37989400,
+   "points": 83,
+   "averagePoints": 4.882352941176471,
+   "playerStatus": "suspended"
+  },
+  {
    "id": "2522",
    "discr": "marketPlayerTeam",
    "salePrice": 1912982370,
@@ -529,6 +604,21 @@
    "marketValue": 70836431,
    "points": 81,
    "averagePoints": 5.785714285714286,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3090",
+   "discr": "marketPlayerTeam",
+   "salePrice": 424546798,
+   "expirationDate": "2026-12-25T07:12:31+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Isco",
+   "positionId": 3,
+   "marketValue": 108174337,
+   "points": 120,
+   "averagePoints": 7.0588235294117645,
    "playerStatus": "ok"
   },
   {
@@ -799,6 +889,51 @@
    "marketValue": 67359601,
    "points": 112,
    "averagePoints": 7.0,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3147",
+   "discr": "marketPlayerTeam",
+   "salePrice": 154215767,
+   "expirationDate": "2026-12-25T07:13:01+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Fer Niño",
+   "positionId": 4,
+   "marketValue": 24620650,
+   "points": 84,
+   "averagePoints": 4.9411764705882355,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3078",
+   "discr": "marketPlayerTeam",
+   "salePrice": 254245247,
+   "expirationDate": "2026-12-25T07:12:47+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "T. Martínez",
+   "positionId": 4,
+   "marketValue": 9204031,
+   "points": 81,
+   "averagePoints": 5.0625,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3074",
+   "discr": "marketPlayerTeam",
+   "salePrice": 86537245,
+   "expirationDate": "2026-12-25T07:12:08+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Germán V.",
+   "positionId": 3,
+   "marketValue": 19759320,
+   "points": 80,
+   "averagePoints": 4.705882352941177,
    "playerStatus": "ok"
   },
   {
