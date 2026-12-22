@@ -56,7 +56,7 @@ class Executor:
             return ""
         if a.kind == "sell":
             # se apunta ANTES de llamar: si la API responde y luego algo falla, el listado sigue siendo nuestro
-            self.ledger.add_listing(None, a.player_id, p["sale_price"])
+            self.ledger.add_listing(None, a.player_id, p["sale_price"], fund=p.get("fund"))
             r = self.c.sell(lid, p["player_team_id"], p["sale_price"])
             mid = (r or {}).get("id") if isinstance(r, dict) else None
             self.ledger.listings[-1]["market_id"] = str(mid) if mid else None

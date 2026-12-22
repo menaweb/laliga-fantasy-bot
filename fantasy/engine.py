@@ -15,7 +15,7 @@ from .models import Action
 from .guard import Guard
 from .probable import fetch_probables
 from .state import DecisionLog, Ledger, Snapshot, ValueHistory, load_cache, save_cache, save_snapshot
-from .strategy.clauses import plan_clause_pays, plan_clause_raises
+from .strategy.clauses import clause_targets, plan_clause_pays, plan_clause_raises
 from .strategy.lineup import plan_lineup
 from .strategy.market import plan_bids, plan_offers, plan_sales
 from .strategy.spec import plan_spec_buys, plan_spec_exits
@@ -33,6 +33,21 @@ def _bearer(cfg, state_dir: str) -> str:
             vault.save_refresh_token(state_dir, t["refresh_token"])
         return t["bearer"]
     return get_bearer(os.getenv("LALIGA_EMAIL"), os.getenv("LALIGA_PASSWORD"))
+
+
+def plan_funded_sales(snap, v, cfg, ledger, now, market_goal: dict | None, money: int) -> tuple[list, dict | None]:
+    """Ventas del run y el clausulazo para el que se guarda caja (o None).
+    Se vende para pagar una cláusula solo si alguna venta permitida la cubre; si no, manda el fichaje del mercado."""
+    for goal in clause_targets(snap, v, cfg, now, money):
+        if goal["missing"] <= 0:
+            return plan_sales(snap, v, cfg, ledger, now, fund=market_goal), goal
+        if market_goal and market_goal["gain"] >= goal["gain"]:
+            continue
+        sales = plan_sales(snap, v, cfg, ledger, now, fund=goal)
+        in_progress = any(l.get("fund") == goal["player"] for l in ledger.listings)
+        if in_progress or any(a.kind == "sell" and a.params.get("fund") == goal["player"] for a in sales):
+            return sales, goal
+    return plan_sales(snap, v, cfg, ledger, now, fund=market_goal), None
 
 
 def run_once(cfg, now: datetime | None = None) -> dict:
@@ -89,14 +104,18 @@ def run_once(cfg, now: datetime | None = None) -> dict:
         actions += plan_offers(snap, v, cfg, ledger)
         bids, info = plan_bids(snap, v, cfg, ledger, now)
         actions += bids
-        actions += plan_sales(snap, v, cfg, ledger, now, fund=info.get("unaffordable_best"))
         planned_spend = sum(x.amount for x in bids)
         budget_left = info["projected"] - planned_spend
+        sales, clause_goal = plan_funded_sales(snap, v, cfg, ledger, now, info.get("unaffordable_best"), budget_left)
+        actions += sales
         pays = plan_clause_pays(snap, v, cfg, now, budget_left)
         actions += pays
         budget_left -= sum(x.amount for x in pays)
         actions += plan_spec_exits(snap, v, cfg, ledger, now)
-        if info.get("gap_wait"):
+        if clause_goal and not any(x.player_name == clause_goal["player"] for x in pays):
+            falta = f", faltan {clause_goal['missing']:,} €" if clause_goal["missing"] > 0 else ""
+            run["notes"].append(f"no especulo: guardo caja para la cláusula de {clause_goal['player']} ({clause_goal['price']:,} €{falta})".replace(",", ".").replace(". faltan", ", faltan"))
+        elif info.get("gap_wait"):
             gw = info["gap_wait"]
             run["notes"].append(f"no especulo: guardo caja para {gw['player']} (faltan {gw['missing']:,} €)".replace(",", "."))
         elif not info.get("unaffordable_best"):
@@ -129,7 +148,7 @@ def run_once(cfg, now: datetime | None = None) -> dict:
             if bids2:
                 run["notes"].append(f"replanificación con saldo actualizado ({snap.projected_money:,} €)".replace(",", "."))
                 run["results"] += ex.run(bids2)
-            if not info2.get("unaffordable_best") and not info2.get("gap_wait"):
+            if not info2.get("unaffordable_best") and not info2.get("gap_wait") and not clause_goal:
                 left = info2["projected"] - sum(x.amount for x in bids2)
                 run["results"] += ex.run(plan_spec_buys(snap, v, cfg, ledger, now, left, exclude={x.player_id for x in bids2}))
             info["projected"] = snap.projected_money

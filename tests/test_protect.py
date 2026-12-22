@@ -25,3 +25,11 @@ def test_manual_withdraw_vetoes_player(snap, cfg, ledger, now):
     ledger.add_listing("123", pid, 5)           # listado nuestro que ya no aparece en venta
     ledger.reconcile(snap, veto_days=7)
     assert ledger.is_vetoed(pid, now) and not ledger.listings
+
+
+def test_named_player_can_be_sold_even_if_top(snap, valuer, cfg):
+    entries = [e for e in snap.squad() if e["player"]["positionId"] < 5]
+    before = protected_ids(entries, valuer, cfg)
+    pid = next(iter(before))
+    cfg["sales"]["never_protect"] = [pid]
+    assert protected_ids(entries, valuer, cfg) == before - {pid}

@@ -27,6 +27,8 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
    **Excepción, especulación** (`spec` en config, aprobada por Rafa el 22/12/2026): compra a LaLiga jugadores que suben ≥ 6% en 3 días y
    los vende tras 2 días sin subir. No aplica calidad mínima ni permanencia, pero nunca paga más de 1.05× valor (`SPEC_MARKUP_LIMIT` en
    código) y respeta la regla del suplente. No especula con dinero que haga falta para un hueco crítico del once.
+   También vende un suplente para pagar un clausulazo (abierto o que se abra en `fund_lead_hours`), con los mismos límites: ni protegidos,
+   ni sin suplente, ni con menos de 2 pts de ganancia neta. Mientras tanto guarda la caja y no especula.
 5. Alineación: mejor once por puntos esperados (estado, rival, probables). Nunca toca jugadores cuyo partido ya empezó.
    Recomprar a quien salió hace menos de 21 días solo si mejora el once ≥ 2 pts/jornada (`rebuy_min_gain`) o en emergencia; nunca para especular.
    Los plazos de no recomprar (21 días) y no vender (14 días) usan `state/moves.json`: el feed de la liga solo cubre unos 6 días.

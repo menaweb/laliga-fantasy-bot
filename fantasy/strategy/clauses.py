@@ -1,5 +1,5 @@
 """Clausulazos a rivales y subida de cláusulas propias."""
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action
@@ -12,11 +12,11 @@ def clause_open(locked_end, now: datetime) -> bool:
     return locked_end is None or locked_end <= now
 
 
-def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
-    actions = []
+def clause_candidates(snap, valuer, cfg, now: datetime, within_hours: float = 0) -> list:
+    """[(mejora por millón, mejora, cláusula, jugador rival)] que merecen la pena, sin mirar la caja.
+    within_hours incluye las cláusulas bloqueadas que se abren en ese plazo."""
     entries = [e for e in snap.squad() if e["player"]["positionId"] in (1, 2, 3, 4)]
     xi = best_xi(entries, valuer, snap.formations or ["4,4,2"]) or snap.current_xi()
-    room = cfg.squad.max_size - len(snap.squad())
     departed = snap.recent_departures(int(cfg.bids.get("rebuy_veto_days", 0) or 0), now)
     emergency_pos = set(gaps(entries, valuer, cfg))   # posiciones donde no se puede alinear a 11: se relajan calidad y mejora
     cands = []
@@ -27,7 +27,7 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
         cl = r["buyoutClause"]
         if not cl or cl > p["marketValue"] * min(cfg.clauses.pay_cap_ratio, ABSOLUTE_CAP):
             continue
-        if not clause_open(r["lockedEnd"], now):
+        if not clause_open(r["lockedEnd"], now + timedelta(hours=within_hours)):
             continue
         emergency = POS_NAMES[p["positionId"]] in emergency_pos
         if valuer.exp(p) < signing_floor(cfg, POS_NAMES[p["positionId"]], emergency):
@@ -40,9 +40,25 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
         if p["id"] in departed and not r["rebuy"]:
             continue
         cands.append((g / cl * 1e6, g, cl, r))
-    cands.sort(key=lambda t: -t[0])
+    return sorted(cands, key=lambda t: -t[0])
+
+
+def clause_targets(snap, valuer, cfg, now: datetime, money: int) -> list:
+    """Clausulazos posibles ya o en las próximas horas, en el formato `fund` de plan_sales. missing <= 0: ya cabe en caja."""
+    if len(snap.squad()) >= cfg.squad.max_size:
+        return []
+    out = []
+    for _, g, cl, r in clause_candidates(snap, valuer, cfg, now, float(cfg.sales.get("fund_lead_hours", 30))):
+        out.append({"player": r["player"]["nickname"], "price": cl, "gain": g, "missing": cl + int(cfg.money.reserve) - money,
+                    "exp": valuer.exp(r["player"])})
+    return out
+
+
+def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
+    actions = []
+    room = cfg.squad.max_size - len(snap.squad())
     spent, n = 0, 0
-    for score, g, cl, r in cands:
+    for score, g, cl, r in clause_candidates(snap, valuer, cfg, now):
         if n >= cfg.clauses.max_pays_per_run or room - n <= 0:
             break
         if budget - spent - cl < cfg.money.reserve:

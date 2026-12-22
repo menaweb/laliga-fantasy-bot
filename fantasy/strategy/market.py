@@ -78,7 +78,8 @@ def protected_ids(entries: list, valuer, cfg) -> set:
     """Jugadores intocables para ventas de financiación: los mejores por puntos esperados y los más valiosos."""
     by_exp = sorted(entries, key=lambda e: -valuer.exp(e["player"]))[: int(cfg.sales.get("protect_top_n", 3))]
     by_val = sorted(entries, key=lambda e: -e["player"]["marketValue"])[: int(cfg.sales.get("protect_top_value", 2))]
-    return {e["player"]["id"] for e in by_exp} | {e["player"]["id"] for e in by_val}
+    allowed = {str(i) for i in cfg.sales.get("never_protect") or []}
+    return ({e["player"]["id"] for e in by_exp} | {e["player"]["id"] for e in by_val}) - allowed
 
 
 def plan_sales(snap, valuer, cfg, ledger, now: datetime, fund: dict | None = None) -> list:
@@ -129,14 +130,16 @@ def plan_sales(snap, valuer, cfg, ledger, now: datetime, fund: dict | None = Non
             reasons.append(f"tend7 {trend:+.0%}")
         if squad_full:
             reasons.append("plantilla llena")
-        if need_liquidity > 0:
+        funding = bool(ledger.listings) or any(a.params.get("fund") for a in actions)   # con una venta en marcha basta
+        if 0 < need_liquidity <= e["player"]["marketValue"] and not funding:   # si no cubre lo que falta, no soluciona nada
             reasons.append("liquidez para fichar")
         if not reasons:
             continue
         price = max(int(ev["fair"] * cfg.sales.bench_list_ratio), e["player"]["marketValue"])
         actions.append(Action("sell", e["player"]["id"], e["player"]["nickname"], 0,
                               f"sobrante ({', '.join(reasons)}) · {ev['exp']:.1f} pts esp · precio {price:,}".replace(",", "."),
-                              {"league_id": snap.league_id, "player_team_id": e["ptid"], "sale_price": price},
+                              {"league_id": snap.league_id, "player_team_id": e["ptid"], "sale_price": price,
+                               "fund": fund["player"] if "liquidez para fichar" in reasons else None},
                               market_value=e["player"]["marketValue"]))
         n += 1
     # venta para financiar: hay un fichaje claro que no cabe en caja -> listar al peor valor que lo financie
@@ -151,10 +154,9 @@ def plan_sales(snap, valuer, cfg, ledger, now: datetime, fund: dict | None = Non
                 continue
             if on_hold(snap, ledger, cfg, p["id"], now):
                 continue
-            # ganancia NETA: lo que aporta el fichaje menos lo que se pierde al vender a este (su exp menos la del mejor suplente de su posición)
-            bench_same = [x for x in entries if x["player"]["positionId"] == p["positionId"] and x["ptid"] not in xi_set(xi) and x["ptid"] != e["ptid"]]
-            replacement = max((valuer.exp(x["player"]) for x in bench_same), default=0.0)
-            loss = valuer.exp(p) - replacement if e["ptid"] in xi_set(xi) else 0.0
+            # ganancia NETA: lo que aporta el fichaje menos lo que baja el mejor once posible sin este jugador
+            without = best_xi([x for x in entries if x["ptid"] != e["ptid"]], valuer, snap.formations or ["4,4,2"])
+            loss = max(0.0, xi.get("total", 0.0) - without["total"]) if without else float("inf")
             if float(fund.get("gain") or 0) - loss < float(cfg.bids.get("fund_min_net_gain", cfg.bids.min_gain_points)):
                 continue
             rest = [x for x in entries if x["ptid"] != e["ptid"]]

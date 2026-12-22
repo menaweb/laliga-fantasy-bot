@@ -35,6 +35,7 @@ sales:
   fund_lead_hours: 30             # solo se reserva caja para un fichaje si su listado dura al menos esto (vender tarda ~24h)
   protect_top_n: 5                # los 5 mejores por puntos esperados y los 3 más valiosos nunca se venden para financiar
   protect_top_value: 3
+  never_protect: ["2596"]       # ids que Rafa autoriza a vender aunque estén entre los mejores: V. Chust (22/12/2026)
   hold_days: 14                   # no vender a nadie fichado o con cláusula subida hace menos de N días (salvo lesionado/sancionado)
   manual_withdraw_veto_days: 7    # si Rafa retira un listado del bot, ese jugador no se vuelve a listar en N días
   trend_sell_threshold: -0.04     # tendencia 7 días <= -4% -> candidato a venta

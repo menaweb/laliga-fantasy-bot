@@ -426,8 +426,8 @@ class Ledger:
     def remove_bid(self, market_id):
         self.bids = [b for b in self.bids if str(b.get("market_id")) != str(market_id)]
 
-    def add_listing(self, market_id, player_id, price):
-        self.listings.append({"market_id": str(market_id), "player_id": str(player_id), "price": int(price),
+    def add_listing(self, market_id, player_id, price, fund=None):
+        self.listings.append({"market_id": str(market_id), "player_id": str(player_id), "price": int(price), "fund": fund,
                               "listed_at": datetime.now(timezone.utc).strftime(ISO)})
 
     def consecutive_failures(self) -> int:
