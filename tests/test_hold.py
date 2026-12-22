@@ -19,6 +19,7 @@ def test_recent_signing_cannot_be_sold(snap, cfg, ledger, now):
 
 
 def test_clause_raise_only_for_valuable(snap, valuer, cfg, now):
+    cfg["clauses"]["raise_enabled"] = True
     for a in plan_clause_raises(snap, valuer, cfg, now, budget=10**9):
         assert a.market_value >= cfg.clauses.raise_min_value
 

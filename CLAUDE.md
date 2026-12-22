@@ -22,12 +22,13 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
 ## Reglas de gestión (resumen de config.yaml, perfil agresivo)
 1. Puja = valor justo × 1.10; huecos críticos × 1.30. **Nunca ≥ 1.5× valor** (constante `ABSOLUTE_CAP` en código, no configurable).
 2. Reserva 0: puede gastar todo el saldo si mejora el once (≥ 0.8 pts esperados/jornada por fichaje).
-3. Clausulazo si cláusula ≤ 1.5× valor y aporta ≥ 1.5 pts al once. Subir cláusulas propias hacia 1.8× valor si están < 1.3×.
+3. Clausulazo si cláusula ≤ 1.5× valor y aporta ≥ 1.5 pts al once. No se suben cláusulas propias (`raise_enabled: false`, Rafa 22/12/2026).
 4. Vender: sobrantes con tendencia negativa, o el peor valor de la plantilla para financiar un fichaje claro. Titulares solo si los listamos nosotros.
    **Excepción, especulación** (`spec` en config, aprobada por Rafa el 22/12/2026): compra a LaLiga jugadores que suben ≥ 6% en 3 días y
    los vende tras 2 días sin subir. No aplica calidad mínima ni permanencia, pero nunca paga más de 1.05× valor (`SPEC_MARKUP_LIMIT` en
    código) y respeta la regla del suplente. No especula con dinero que haga falta para un hueco crítico del once.
 5. Alineación: mejor once por puntos esperados (estado, rival, probables). Nunca toca jugadores cuyo partido ya empezó.
+   Los plazos de no recomprar (21 días) y no vender (14 días) usan `state/moves.json`: el feed de la liga solo cubre unos 6 días.
 6. Todo cambio de reglas va a `config.yaml` con commit; nada de constantes mágicas en la estrategia.
 
 ## Reglas de seguridad (NO negociables)

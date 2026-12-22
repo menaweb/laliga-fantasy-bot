@@ -121,6 +121,8 @@ class Guard:
         return Verdict(False, "jugador no encontrado en plantillas rivales")
 
     def _check_clause_raise(self, a):
+        if not self.cfg.clauses.get("raise_enabled", True):
+            return Verdict(False, "subida de cláusulas desactivada")
         if a.player_id not in self.by_pid:
             return Verdict(False, "no es jugador propio")
         if a.amount > self.cfg.clauses.raise_max_spend_per_run:

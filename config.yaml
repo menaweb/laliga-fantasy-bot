@@ -44,6 +44,7 @@ clauses:
   pay_cap_ratio: 1.50             # pagar cláusula solo si cláusula <= valor x ratio
   pay_min_gain_points: 1.5
   max_pays_per_run: 1
+  raise_enabled: false            # Rafa, 22/12/2026: no gastar más caja en subir cláusulas
   raise_when_ratio_below: 1.30    # subir cláusula de mis mejores si cláusula/valor < esto
   raise_target_ratio: 1.80
   raise_max_spend_per_run: 10000000

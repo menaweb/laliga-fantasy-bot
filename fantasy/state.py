@@ -58,6 +58,7 @@ class Snapshot:
         self.formations = []
         self.offers = {}            # playerTeamId -> [ofertas recibidas]
         self.rivals = {}            # team_id -> team json (plantilla rival)
+        self.known_moves = ({}, {})  # (altas, bajas) guardadas en runs anteriores; las rellena Ledger.reconcile
 
     # ---------- fetch ----------
     @classmethod
@@ -182,34 +183,37 @@ class Snapshot:
                                               "player_id": str((it.get("playerMaster") or {}).get("id"))}
         return out
 
-    def recent_acquisitions(self, days: int, now=None) -> set:
-        """Ids de jugadores que ENTRARON en mi equipo hace menos de `days` días (31 fichaje LaLiga, 1 compra, 32 clausulazo; yo = user1)."""
-        now = now or datetime.now(timezone.utc)
+    def squad_moves(self) -> tuple[dict, dict]:
+        """({player_id: fecha de alta}, {player_id: fecha de baja}) de mi equipo según el feed de actividad.
+        31 fichaje a LaLiga, 1 compra entre mánagers, 32 clausulazo (user1 compra, user2 pierde), 33 venta (user1 vende)."""
         me = str(self.manager_id or "")
-        out = set()
+        came, left = {}, {}
         for a in self.activity or []:
-            dt = parse_dt(a.get("createdAt"))
-            if not dt or now - dt > timedelta(days=days):
+            dt, pid, t = parse_dt(a.get("createdAt")), a.get("playerMasterId"), a.get("activityTypeId")
+            if not dt or pid is None:
                 continue
-            if a.get("activityTypeId") in (1, 31, 32) and str(a.get("user1Id")) == me and a.get("playerMasterId") is not None:
-                out.add(str(a["playerMasterId"]))
+            buyer, seller = str(a.get("user1Id")), str(a.get("user2Id"))
+            if t in (1, 31, 32) and buyer == me:
+                came[str(pid)] = max(dt, came.get(str(pid), dt))
+            if (t == 33 and buyer == me) or (t in (1, 32) and seller == me):
+                left[str(pid)] = max(dt, left.get(str(pid), dt))
+        return came, left
+
+    def _recent(self, which: int, days: int, now) -> set:
+        # El feed solo cubre unos días: se completa con el registro propio (state/moves.json, vía Ledger).
+        now = now or datetime.now(timezone.utc)
+        out = set()
+        for source in (self.squad_moves()[which], self.known_moves[which]):
+            out |= {pid for pid, dt in source.items() if now - dt <= timedelta(days=days)}
         return out
 
+    def recent_acquisitions(self, days: int, now=None) -> set:
+        """Ids de jugadores que entraron en mi equipo en los últimos `days` días."""
+        return self._recent(0, days, now)
+
     def recent_departures(self, days: int, now=None) -> set:
-        """Ids de jugadores que salieron de mi equipo en los últimos `days` días, según el feed de actividad:
-        33 venta (yo vendo), 1 compra entre mánagers (yo soy el vendedor, user2), 32 clausulazo (me lo quitan, user2)."""
-        now = now or datetime.now(timezone.utc)
-        me = str(self.manager_id or "")
-        out = set()
-        for a in self.activity or []:
-            dt = parse_dt(a.get("createdAt"))
-            if not dt or now - dt > timedelta(days=days):
-                continue
-            t, u1, u2 = a.get("activityTypeId"), str(a.get("user1Id")), str(a.get("user2Id"))
-            if (t == 33 and u1 == me) or (t in (1, 32) and u2 == me):
-                if a.get("playerMasterId") is not None:
-                    out.add(str(a["playerMasterId"]))
-        return out
+        """Ids de jugadores que salieron de mi equipo en los últimos `days` días."""
+        return self._recent(1, days, now)
 
     def rival_squads(self) -> list:
         """[{team_id, manager, ptid, player, buyoutClause, lockedEnd, onSale}] de todos los rivales."""
@@ -327,6 +331,9 @@ class Ledger:
 
     def __init__(self, state_dir):
         self.path = os.path.join(state_dir, "ledger.json")
+        self.moves_path = os.path.join(state_dir, "moves.json")
+        mv = _read_json(self.moves_path, {})
+        self.moves = tuple({pid: parse_dt(ts) for pid, ts in mv.get(k, {}).items()} for k in ("in", "out"))
         d = _read_json(self.path, {})
         self.bids = d.get("bids", [])
         self.listings = d.get("listings", [])
@@ -341,6 +348,9 @@ class Ledger:
         _write_json(self.path, {"bids": self.bids, "listings": self.listings, "handled_offers": self.handled_offers[-200:],
                                 "runs": self.runs[-500:], "live_writes_seen": self.live_writes_seen, "vetoed": self.vetoed,
                                 "raises": self.raises, "spec": self.spec})
+        limit = datetime.now(timezone.utc) - timedelta(days=60)
+        _write_json(self.moves_path, {k: {pid: dt.isoformat() for pid, dt in m.items() if dt > limit}
+                                      for k, m in zip(("in", "out"), self.moves)})
 
     def is_spec(self, player_id) -> bool:
         return str(player_id) in self.spec
@@ -359,6 +369,10 @@ class Ledger:
     def reconcile(self, snap: Snapshot, veto_days: int = 7, listing_hours: float = 72):
         """Sincroniza las pujas con lo que dice el mercado (campo `bid`) y limpia listados vendidos.
         Detecta retiradas manuales de listados nuestros y veta al jugador durante veto_days."""
+        for known, seen in zip(self.moves, snap.squad_moves()):
+            for pid, dt in seen.items():
+                known[pid] = max(dt, known.get(pid, dt))
+        snap.known_moves = self.moves
         mine = snap.my_bids()
         market_ids = {str(it.get("id")) for it in snap.market}
         kept = []
