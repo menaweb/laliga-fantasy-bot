@@ -3,7 +3,7 @@ from datetime import datetime
 
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action
-from .squad import best_xi, gaps, rebuy_reason, weakest_in_xi, xi_set
+from .squad import best_xi, gaps, rebuy_reason, signing_floor, weakest_in_xi, xi_set
 
 RAISE_FACTOR = 2  # pagas X y la cláusula sube 2X (app oficial)
 
@@ -30,8 +30,7 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
         if not clause_open(r["lockedEnd"], now):
             continue
         emergency = POS_NAMES[p["positionId"]] in emergency_pos
-        floor = float(cfg.bids.get("min_exp_emergency", 0) or 0) if emergency else float(cfg.bids.get("min_exp_signing", 0) or 0)
-        if valuer.exp(p) < floor:
+        if valuer.exp(p) < signing_floor(cfg, POS_NAMES[p["positionId"]], emergency):
             continue
         weakest = weakest_in_xi(entries, xi, valuer, p["positionId"])
         g = valuer.exp(p) - (valuer.exp(weakest["player"]) if weakest else 0.0)

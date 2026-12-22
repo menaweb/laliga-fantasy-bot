@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action, norm_player
 from ..state import parse_dt
-from .squad import LINES, best_xi, can_field_without, gaps, rebuy_reason, surplus, weakest_in_xi, xi_set
+from .squad import LINES, best_xi, can_field_without, gaps, rebuy_reason, signing_floor, surplus, weakest_in_xi, xi_set
 
 
 def _market_entry(it: dict) -> dict:
@@ -199,7 +199,7 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
             continue   # las pujas de especulación las gestiona spec.py
         g = gain_of(m["player"])
         pos_b = POS_NAMES[m["player"]["positionId"]]
-        floor_b = float(cfg.bids.get("min_exp_emergency", 0) or 0) if pos_b in gaps(entries, valuer, cfg) else float(cfg.bids.get("min_exp_signing", 0) or 0)
+        floor_b = signing_floor(cfg, pos_b, pos_b in gaps(entries, valuer, cfg))
         if b.get("bid_id") and valuer.exp(m["player"]) < floor_b:
             actions.append(Action("cancel_offer" if b.get("kind") == "offer" else "cancel_bid", m["player"]["id"], m["player"]["nickname"], 0,
                                   f"no alcanza la calidad mínima ({valuer.exp(m['player']):.1f} < {floor_b} pts esp)",
@@ -233,8 +233,7 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
         m["rebuy"] = rebuy_reason(g, emergency, cfg) if p["id"] in departed else None
         if p["id"] in departed and not m["rebuy"]:
             continue
-        floor = float(cfg.bids.get("min_exp_emergency", 0) or 0) if emergency else float(cfg.bids.get("min_exp_signing", 0) or 0)
-        if valuer.exp(p) < floor:
+        if valuer.exp(p) < signing_floor(cfg, pos, emergency):
             continue   # calidad mínima: no se ficha relleno
         markup = cfg.bids.markup_critical if emergency else cfg.bids.markup_default
         price = bid_price(valuer.fair(p), p["marketValue"], m["salePrice"], markup, cfg)

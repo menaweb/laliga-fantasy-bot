@@ -94,6 +94,13 @@ def can_field_without(entries: list, ptid: str, formations: list, spare: bool = 
     return False
 
 
+def signing_floor(cfg, pos: str, emergency: bool) -> float:
+    """Puntos esperados mínimos para fichar en esa posición."""
+    if emergency:
+        return float(cfg.bids.get("min_exp_emergency", 0) or 0)
+    return float((cfg.bids.get("min_exp_signing_by_pos") or {}).get(pos, cfg.bids.get("min_exp_signing", 0) or 0))
+
+
 def rebuy_reason(gain: float, emergency: bool, cfg) -> str | None:
     """¿Se puede recomprar a alguien que salió hace poco? Motivo, o None si sigue vetado."""
     if emergency:
