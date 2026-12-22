@@ -18,6 +18,7 @@ from .state import DecisionLog, Ledger, Snapshot, ValueHistory, load_cache, save
 from .strategy.clauses import plan_clause_pays, plan_clause_raises
 from .strategy.lineup import plan_lineup
 from .strategy.market import plan_bids, plan_offers, plan_sales
+from .strategy.spec import plan_spec_buys, plan_spec_exits
 from .strategy.value import Valuer
 
 
@@ -59,7 +60,7 @@ def run_once(cfg, now: datetime | None = None) -> dict:
         save_snapshot(state_dir, snap)
         history = ValueHistory(state_dir)
         history.record_today(snap.players, today)
-        ledger.reconcile(snap, veto_days=int(cfg.sales.get("manual_withdraw_veto_days", 7)))
+        ledger.reconcile(snap, veto_days=int(cfg.sales.get("manual_withdraw_veto_days", 7)), listing_hours=float(cfg.sales.listing_hours))
 
         next_week = snap.week_number + 1 if snap.is_live else snap.week_number
         clubs = {str(m["localId"]) for m in snap.matches(next_week)} | {str(m["visitorId"]) for m in snap.matches(next_week)}
@@ -91,9 +92,19 @@ def run_once(cfg, now: datetime | None = None) -> dict:
         actions += plan_sales(snap, v, cfg, ledger, now, fund=info.get("unaffordable_best"))
         planned_spend = sum(x.amount for x in bids)
         budget_left = info["projected"] - planned_spend
-        actions += plan_clause_pays(snap, v, cfg, now, budget_left)
+        pays = plan_clause_pays(snap, v, cfg, now, budget_left)
+        actions += pays
+        budget_left -= sum(x.amount for x in pays)
+        actions += plan_spec_exits(snap, v, cfg, ledger, now)
+        if info.get("gap_wait"):
+            gw = info["gap_wait"]
+            run["notes"].append(f"no especulo: guardo caja para {gw['player']} (faltan {gw['missing']:,} €)".replace(",", "."))
+        elif not info.get("unaffordable_best"):
+            spec = plan_spec_buys(snap, v, cfg, ledger, now, budget_left, exclude={x.player_id for x in bids + pays})
+            actions += spec
+            budget_left -= sum(x.amount for x in spec)
         if not info.get("unaffordable_best"):
-            actions += plan_clause_raises(snap, v, cfg, now, budget_left - sum(x.amount for x in actions if x.kind == "clause_pay"))
+            actions += plan_clause_raises(snap, v, cfg, now, budget_left, skip=set(ledger.spec))
         else:
             ub = info["unaffordable_best"]
             run["notes"].append((f"caja reservada para {ub['player']} (faltan {ub['missing']:,} €, +{ub['gain']:.1f} pts"
@@ -118,6 +129,9 @@ def run_once(cfg, now: datetime | None = None) -> dict:
             if bids2:
                 run["notes"].append(f"replanificación con saldo actualizado ({snap.projected_money:,} €)".replace(",", "."))
                 run["results"] += ex.run(bids2)
+            if not info2.get("unaffordable_best") and not info2.get("gap_wait"):
+                left = info2["projected"] - sum(x.amount for x in bids2)
+                run["results"] += ex.run(plan_spec_buys(snap, v, cfg, ledger, now, left, exclude={x.player_id for x in bids2}))
             info["projected"] = snap.projected_money
             if info2.get("unaffordable_best"):
                 run["notes"].append(f"sigue sin caber {info2['unaffordable_best']['player']} (faltan {info2['unaffordable_best']['missing']:,} €)".replace(",", "."))

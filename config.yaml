@@ -50,6 +50,16 @@ clauses:
   raise_top_n: 3
   raise_min_value: 15000000       # solo se defiende con cláusula a jugadores de este valor o más (a los baratos nadie los clausula)
 
+spec:                             # especulación: comprar a LaLiga lo que sube y venderlo cuando se para
+  enabled: true
+  signal_days: 3
+  signal_min_rise: 0.06           # subida mínima en signal_days para entrar
+  exit_flat_days: 2               # vender tras N días sin subir (con 1 vendía por un simple día plano)
+  max_markup: 1.05                # sobreprecio máximo; pagando un 20% de más la simulación pierde
+  min_value: 1000000
+  max_positions: 6                # pujas + jugadores comprados para especular
+  accept_ratio: 0.97              # aceptar oferta si >= valor de mercado x ratio
+
 squad:
   min_size: 11
   max_size: 26

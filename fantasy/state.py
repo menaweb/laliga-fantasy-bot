@@ -232,6 +232,10 @@ class Snapshot:
             out[line] = [str(e.get("playerTeamId")) for e in (f.get(line) or []) if isinstance(e, dict)]
         return out
 
+    @staticmethod
+    def norm_market_player(it: dict) -> dict:
+        return norm_player(it.get("playerMaster") or {})
+
     def club_short(self, team_id) -> str:
         return (self.teams_master.get(str(team_id)) or {}).get("shortName") or str(team_id)
 
@@ -331,17 +335,28 @@ class Ledger:
         self.live_writes_seen = d.get("live_writes_seen", [])
         self.vetoed = d.get("vetoed", {})          # player_id -> ISO hasta cuándo no se puede listar
         self.raises = d.get("raises", {})          # player_id -> ISO de la última subida de cláusula
+        self.spec = d.get("spec", {})              # player_id -> {market_id, price, at}: pujas y jugadores para especular
 
     def save(self):
         _write_json(self.path, {"bids": self.bids, "listings": self.listings, "handled_offers": self.handled_offers[-200:],
                                 "runs": self.runs[-500:], "live_writes_seen": self.live_writes_seen, "vetoed": self.vetoed,
-                                "raises": self.raises})
+                                "raises": self.raises, "spec": self.spec})
+
+    def is_spec(self, player_id) -> bool:
+        return str(player_id) in self.spec
+
+    def add_spec(self, player_id, market_id, price):
+        self.spec[str(player_id)] = {"market_id": str(market_id), "price": int(price),
+                                     "at": datetime.now(timezone.utc).strftime(ISO)}
+
+    def remove_listing(self, market_id):
+        self.listings = [l for l in self.listings if str(l.get("market_id")) != str(market_id)]
 
     def is_vetoed(self, player_id, now=None) -> bool:
         until = parse_dt(self.vetoed.get(str(player_id)))
         return bool(until) and until > (now or datetime.now(timezone.utc))
 
-    def reconcile(self, snap: Snapshot, veto_days: int = 7):
+    def reconcile(self, snap: Snapshot, veto_days: int = 7, listing_hours: float = 72):
         """Sincroniza las pujas con lo que dice el mercado (campo `bid`) y limpia listados vendidos.
         Detecta retiradas manuales de listados nuestros y veta al jugador durante veto_days."""
         mine = snap.my_bids()
@@ -367,8 +382,10 @@ class Ledger:
         for l in self.listings:
             # listado nuestro que ya no está en venta pero el jugador sigue en plantilla = retirada manual de Rafa -> veto
             if l.get("market_id") and str(l["market_id"]) not in on_sale and str(l.get("player_id")) in in_squad:
+                listed = parse_dt(l.get("listed_at"))
+                expired = bool(listed) and datetime.now(timezone.utc) - listed >= timedelta(hours=listing_hours)
                 until = datetime.now(timezone.utc) + timedelta(days=int(veto_days or 0))
-                if veto_days:
+                if veto_days and not expired:   # caducado por tiempo no es una retirada manual
                     self.vetoed[str(l["player_id"])] = until.strftime(ISO)
                 continue
             if l.get("market_id") is None:   # apuntado antes de la llamada: completar con el id real si el jugador está en venta
@@ -378,6 +395,9 @@ class Ledger:
             if str(l.get("market_id")) in on_sale:
                 kept.append(l)
         self.listings = kept
+        # especulación: solo siguen vivas las pujas pendientes y los jugadores que ya son míos
+        bidding = {str(b.get("player_id")) for b in self.bids}
+        self.spec = {pid: v for pid, v in self.spec.items() if pid in in_squad or pid in bidding}
 
     def pending_bid_total(self) -> int:
         return sum(int(b.get("money") or 0) for b in self.bids)

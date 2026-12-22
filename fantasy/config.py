@@ -3,6 +3,7 @@ import os
 import yaml
 
 ABSOLUTE_CAP = 1.5  # nunca pagar >= 1.5x valor de mercado, pase lo que pase en config.yaml
+SPEC_MARKUP_LIMIT = 1.05  # sobreprecio máximo aprobado por Rafa para especular
 POS_NAMES = {1: "POR", 2: "DEF", 3: "MED", 4: "DEL", 5: "ENT"}
 WRITE_GROUPS = ("lineup", "market", "clauses", "reward")
 
@@ -50,5 +51,8 @@ def validate(cfg: Section) -> None:
         raise ValueError("money: reserve >= 0 y max_spend_per_run > 0")
     if cfg.run.max_actions_per_run < 1 or cfg.run.max_requests_per_run < 20:
         raise ValueError("run: max_actions_per_run >= 1 y max_requests_per_run >= 20")
+    sp = cfg.get("spec") or {}
+    if sp.get("enabled") and not (1.0 <= float(sp.get("max_markup", 0)) <= SPEC_MARKUP_LIMIT and float(sp.get("signal_min_rise", 0)) > 0):
+        raise ValueError(f"spec: max_markup entre 1.0 y {SPEC_MARKUP_LIMIT}, y signal_min_rise > 0")
     if not cfg.league_id:
         raise ValueError("league_id vacío (config.yaml o LALIGA_LEAGUE_ID)")

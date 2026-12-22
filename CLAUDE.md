@@ -13,7 +13,7 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
 - `fantasy/auth.py` — OAuth B2C (Google: PKCE interactivo; CI: refresh token). `fantasy/vault.py` — token cifrado en `state/auth.enc`.
 - `fantasy/client.py` — HTTP. Escritura bloqueada salvo `allow_writes=True` (solo lo activa `engine.py`).
 - `fantasy/state.py` — Snapshot, histórico de valores, ledger de pujas, log de decisiones (`state/`, commiteado por CI).
-- `fantasy/strategy/` — `value.py` (pts esperados), `squad.py`, `lineup.py`, `market.py`, `clauses.py`. Solo PROPONEN `Action`s.
+- `fantasy/strategy/` — `value.py` (pts esperados), `squad.py`, `lineup.py`, `market.py`, `clauses.py`, `spec.py` (especulación). Solo PROPONEN `Action`s.
 - `fantasy/guard.py` — ÚNICA capa de límites. `fantasy/executor.py` — dry-run / vivo. `fantasy/engine.py` — un run.
 - `fantasy/probable.py` — onces probables de futbolfantasy.com (degrada a "desconocido" si falla). `fantasy/notify.py` — Telegram.
 - `.github/workflows/run.yml` — cron horario + media hora extra vie–lun. `tests/` — pytest con fixtures anonimizadas.
@@ -24,6 +24,9 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
 2. Reserva 0: puede gastar todo el saldo si mejora el once (≥ 0.8 pts esperados/jornada por fichaje).
 3. Clausulazo si cláusula ≤ 1.5× valor y aporta ≥ 1.5 pts al once. Subir cláusulas propias hacia 1.8× valor si están < 1.3×.
 4. Vender: sobrantes con tendencia negativa, o el peor valor de la plantilla para financiar un fichaje claro. Titulares solo si los listamos nosotros.
+   **Excepción, especulación** (`spec` en config, aprobada por Rafa el 22/12/2026): compra a LaLiga jugadores que suben ≥ 6% en 3 días y
+   los vende tras 2 días sin subir. No aplica calidad mínima ni permanencia, pero nunca paga más de 1.05× valor (`SPEC_MARKUP_LIMIT` en
+   código) y respeta la regla del suplente. No especula con dinero que haga falta para un hueco crítico del once.
 5. Alineación: mejor once por puntos esperados (estado, rival, probables). Nunca toca jugadores cuyo partido ya empezó.
 6. Todo cambio de reglas va a `config.yaml` con commit; nada de constantes mágicas en la estrategia.
 

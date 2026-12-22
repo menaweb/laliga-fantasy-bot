@@ -36,10 +36,13 @@ def plan_offers(snap, valuer, cfg, ledger) -> list:
             if o.get("status") not in (None, "pending") or str(o.get("id")) in ledger.handled_offers:
                 continue
             money = int(o.get("money") or 0)
-            fair = valuer.fair(e["player"])
+            spec = ledger.is_spec(e["player"]["id"])
+            fair = e["player"]["marketValue"] if spec else valuer.fair(e["player"])
             starter = e["ptid"] in xi
             ours = any(str(l.get("player_id")) == e["player"]["id"] for l in ledger.listings)
             ratio = cfg.sales.accept_offer_ratio_starter if starter else cfg.sales.accept_offer_ratio_bench
+            if spec:
+                ratio = float((cfg.get("spec") or {}).get("accept_ratio", ratio))
             who = "LaLiga" if o.get("isFromMarket") else "mánager"
             if starter and not ours:
                 actions.append(Action("reject_offer", e["player"]["id"], e["player"]["nickname"], 0,
@@ -91,7 +94,7 @@ def plan_sales(snap, valuer, cfg, ledger, now: datetime, fund: dict | None = Non
         if not e["onSale"]:
             continue
         mid = str(e["onSale"].get("id"))
-        if e["player"]["id"] in protected and any(str(l.get("market_id")) == mid for l in ledger.listings):
+        if e["player"]["id"] in protected and not ledger.is_spec(e["player"]["id"]) and any(str(l.get("market_id")) == mid for l in ledger.listings):
             actions.append(Action("withdraw", e["player"]["id"], e["player"]["nickname"], 0,
                                   "jugador protegido (top por puntos/valor): no se vende para financiar",
                                   {"league_id": snap.league_id, "market_id": mid}, market_value=e["player"]["marketValue"]))
@@ -193,8 +196,8 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
     # 1) revisar pujas activas
     for b in list(ledger.bids):
         m = by_market_id.get(str(b["market_id"]))
-        if not m:
-            continue
+        if not m or ledger.is_spec(b.get("player_id")):
+            continue   # las pujas de especulación las gestiona spec.py
         g = gain_of(m["player"])
         pos_b = POS_NAMES[m["player"]["positionId"]]
         floor_b = float(cfg.bids.get("min_exp_emergency", 0) or 0) if pos_b in gaps(entries, valuer, cfg) else float(cfg.bids.get("min_exp_signing", 0) or 0)
@@ -262,7 +265,12 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
                               market_value=p["marketValue"]))
         spent += price
         n_new += 1
-    info = {"projected": projected, "critical": critical, "candidates": len(scored), "unaffordable_best": None}
+    info = {"projected": projected, "critical": critical, "candidates": len(scored), "unaffordable_best": None, "gap_wait": None}
+    # Refuerzo para una posición crítica que casi cabe en caja: ese dinero no se usa para especular.
+    near = [(g, price, m) for is_gap, _, g, price, m in scored if is_gap and projected - spent < price <= 1.5 * (projected - spent)]
+    if near:
+        g, price, m = max(near, key=lambda t: t[0])
+        info["gap_wait"] = {"player": m["player"]["nickname"], "price": price, "missing": price - (projected - spent)}
     # ¿Hay un upgrade claro que no cabe en caja pero que SÍ podríamos financiar vendiendo lo prescindible
     # y con tiempo para que la venta se complete? Solo entonces se reserva caja y se pide liquidez a plan_sales.
     in_xi = xi_set(xi)

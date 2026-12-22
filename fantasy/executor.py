@@ -39,6 +39,8 @@ class Executor:
             r = fn(lid, p["market_id"], p["money"])
             bid_id = (r or {}).get("id") if isinstance(r, dict) else None
             self.ledger.add_bid(p["market_id"], a.player_id, p["money"], bid_id, a.reason, kind=a.kind)
+            if p.get("spec"):
+                self.ledger.add_spec(a.player_id, p["market_id"], p["money"])
             return f"id={bid_id}"
         if a.kind == "modify_bid":
             self.c.modify_bid(lid, p["market_id"], p["bid_id"], p["money"])
@@ -50,6 +52,7 @@ class Executor:
             fn = self.c.cancel_bid if a.kind == "cancel_bid" else self.c.cancel_offer
             fn(lid, p["market_id"], p["bid_id"])
             self.ledger.remove_bid(p["market_id"])
+            self.ledger.spec.pop(str(a.player_id), None)
             return ""
         if a.kind == "sell":
             # se apunta ANTES de llamar: si la API responde y luego algo falla, el listado sigue siendo nuestro
@@ -60,6 +63,7 @@ class Executor:
             return f"market_id={mid}"
         if a.kind == "withdraw":
             self.c.withdraw(lid, p["market_id"])
+            self.ledger.remove_listing(p["market_id"])   # retirada del bot: que no se confunda con una manual
             return ""
         if a.kind == "accept_offer":
             self.c.accept_offer(lid, p["market_id"], p["offer_id"], p["offer_money"])

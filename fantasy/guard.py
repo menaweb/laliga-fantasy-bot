@@ -5,7 +5,7 @@ Reglas puras: sin red, sin estado global. Cualquier bug de estrategia se queda a
 from dataclasses import dataclass
 from datetime import datetime
 
-from .config import ABSOLUTE_CAP, POS_NAMES
+from .config import ABSOLUTE_CAP, POS_NAMES, SPEC_MARKUP_LIMIT
 from .models import Action, SPENDING_KINDS
 from .strategy.lineup import started_clubs
 from .strategy.squad import can_field_without, count_by_pos, xi_set
@@ -88,6 +88,20 @@ class Guard:
             return Verdict(False, "max_pending_bids")
         if len(self.squad) >= self.cfg.squad.max_size:
             return Verdict(False, "plantilla llena")
+        if a.params.get("spec"):
+            return self._check_spec(a)
+        return Verdict(True)
+
+    def _check_spec(self, a):
+        s = self.cfg.get("spec") or {}
+        if not s.get("enabled"):
+            return Verdict(False, "especulación desactivada")
+        if a.kind != "bid":
+            return Verdict(False, "especulación solo con jugadores de LaLiga")
+        if a.amount > a.market_value * min(float(s.get("max_markup", 1.0)), SPEC_MARKUP_LIMIT) + 1:
+            return Verdict(False, "especulación: sobreprecio por encima del máximo")
+        if len(self.ledger.spec) >= int(s.get("max_positions", 0)):
+            return Verdict(False, "especulación: máximo de posiciones")
         return Verdict(True)
 
     _check_offer = _check_bid
@@ -136,6 +150,8 @@ class Guard:
         if not can_field_without(entries, e["ptid"], self.s.formations, spare=True):
             return Verdict(False, f"sin suplente de {pos}: no quedaría formación alineable con reserva")
         from .strategy.market import on_hold
+        if self.ledger.is_spec(a.player_id):
+            return Verdict(True)    # comprado para revender: no aplica la permanencia (sí el resto de reglas)
         if on_hold(self.s, self.ledger, self.cfg, a.player_id, self.now) and e["player"].get("playerStatus") not in ("injured", "suspended"):
             return Verdict(False, f"fichado o con cláusula subida hace menos de {self.cfg.sales.hold_days} días")
         return Verdict(True)

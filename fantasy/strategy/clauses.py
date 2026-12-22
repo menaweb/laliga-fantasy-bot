@@ -54,11 +54,11 @@ def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
     return actions
 
 
-def plan_clause_raises(snap, valuer, cfg, now: datetime, budget: int) -> list:
+def plan_clause_raises(snap, valuer, cfg, now: datetime, budget: int, skip: set = frozenset()) -> list:
     """Sube la cláusula de mis mejores jugadores cuando está barata respecto a su valor."""
     actions = []
     entries = [e for e in snap.squad() if e["player"]["positionId"] in (1, 2, 3, 4)]
-    top = sorted(entries, key=lambda e: -valuer.exp(e["player"]))[: cfg.clauses.raise_top_n]
+    top = sorted((e for e in entries if e["player"]["id"] not in skip), key=lambda e: -valuer.exp(e["player"]))[: cfg.clauses.raise_top_n]
     min_value = int(cfg.clauses.get("raise_min_value", 0) or 0)
     spent = 0
     for e in top:
