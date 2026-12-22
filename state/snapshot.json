@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T00:01:19+0000",
+ "fetched_at": "2026-12-22T01:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,7 +11,7 @@
   "openingWeekDate": "2026-12-19T14:00:00+01:00",
   "closingWeekDate": "2026-12-22T03:00:00+01:00"
  },
- "money": 846345,
+ "money": 0,
  "investment": 0,
  "team": {
   "teamValue": 179367700,
@@ -72,7 +72,7 @@
    "points": 84,
    "averagePoints": 4.9411764705882355,
    "playerStatus": "ok",
-   "buyoutClause": 20000000,
+   "buyoutClause": 21692690,
    "lockedEnd": "2026-12-28T10:15:35+0100",
    "onSale": false
   },
@@ -412,21 +412,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2543",
-   "discr": "marketPlayerTeam",
-   "salePrice": 136452784,
-   "expirationDate": "2026-12-22T01:50:02+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Natan",
-   "positionId": 2,
-   "marketValue": 42764517,
-   "points": 83,
-   "averagePoints": 5.1875,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2958",
    "discr": "marketPlayerTeam",
    "salePrice": 11767010,
@@ -439,21 +424,6 @@
    "marketValue": 1159535,
    "points": 53,
    "averagePoints": 3.1176470588235294,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3263",
-   "discr": "marketPlayerTeam",
-   "salePrice": 86454213,
-   "expirationDate": "2026-12-22T01:50:34+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Revivo",
-   "positionId": 2,
-   "marketValue": 13099357,
-   "points": 74,
-   "averagePoints": 5.285714285714286,
    "playerStatus": "ok"
   },
   {
@@ -532,36 +502,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2561",
-   "discr": "marketPlayerTeam",
-   "salePrice": 256311176,
-   "expirationDate": "2026-12-22T01:50:22+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Hancko",
-   "positionId": 2,
-   "marketValue": 48556332,
-   "points": 102,
-   "averagePoints": 5.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2453",
-   "discr": "marketPlayerTeam",
-   "salePrice": 254215124,
-   "expirationDate": "2026-12-22T01:51:57+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Agoumé",
-   "positionId": 3,
-   "marketValue": 37989400,
-   "points": 83,
-   "averagePoints": 4.882352941176471,
-   "playerStatus": "suspended"
-  },
-  {
    "id": "2522",
    "discr": "marketPlayerTeam",
    "salePrice": 1912982370,
@@ -589,21 +529,6 @@
    "marketValue": 70836431,
    "points": 81,
    "averagePoints": 5.785714285714286,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2403",
-   "discr": "marketPlayerTeam",
-   "salePrice": 58454845,
-   "expirationDate": "2026-12-22T01:49:51+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Copete",
-   "positionId": 2,
-   "marketValue": 1766700,
-   "points": 34,
-   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
@@ -973,49 +898,49 @@
    "points": 1049,
    "team_id": "37664721",
    "manager": "enriqsuar",
-   "teamValue": 707185301
+   "teamValue": 712689512
   },
   {
    "position": 2,
    "points": 888,
    "team_id": "37678052",
    "manager": "olegwarrior",
-   "teamValue": 252317457
+   "teamValue": 249947956
   },
   {
    "position": 3,
    "points": 850,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 416600468
+   "teamValue": 416103846
   },
   {
    "position": 4,
    "points": 773,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 495063072
+   "teamValue": 494422654
   },
   {
    "position": 5,
    "points": 691,
    "team_id": "37667518",
    "manager": "Rcoba",
-   "teamValue": 257907230
+   "teamValue": 257226954
   },
   {
    "position": 6,
    "points": 683,
    "team_id": "37679249",
    "manager": "RamónBético",
-   "teamValue": 105597810
+   "teamValue": 104172484
   },
   {
    "position": 7,
    "points": 673,
    "team_id": "37675747",
    "manager": "Javi Trauma",
-   "teamValue": 283589492
+   "teamValue": 282410593
   },
   {
    "position": 8,
@@ -1029,7 +954,7 @@
    "points": 192,
    "team_id": "37681066",
    "manager": "Miguel Canuelo",
-   "teamValue": 30067417
+   "teamValue": 29683445
   }
  ]
 }
