@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T22:01:27+0000",
+ "fetched_at": "2026-12-23T23:01:18+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -652,6 +652,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2403",
+   "discr": "marketPlayerTeam",
+   "salePrice": 58454211,
+   "expirationDate": "2026-12-26T23:50:32+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Copete",
+   "positionId": 2,
+   "marketValue": 1746898,
+   "points": 34,
+   "averagePoints": 5.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
    "id": "2565",
    "discr": "marketPlayerTeam",
    "salePrice": 82133020,
@@ -967,18 +982,33 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2473",
+   "id": "68",
    "discr": "marketPlayerTeam",
-   "salePrice": 258445859,
-   "expirationDate": "2026-12-24T20:09:52+01:00",
+   "salePrice": 265345124,
+   "expirationDate": "2026-12-26T23:50:14+01:00",
    "numberOfBids": null,
    "seller": "37668923",
    "myBid": null,
-   "nickname": "Gueye",
-   "positionId": 3,
-   "marketValue": 25461672,
-   "points": 79,
-   "averagePoints": 4.9375,
+   "nickname": "Unai Simón",
+   "positionId": 1,
+   "marketValue": 30487820,
+   "points": 133,
+   "averagePoints": 7.823529411764706,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3143",
+   "discr": "marketPlayerTeam",
+   "salePrice": 421512498,
+   "expirationDate": "2026-12-26T23:50:46+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Diomande",
+   "positionId": 4,
+   "marketValue": 115292143,
+   "points": 119,
+   "averagePoints": 6.611111111111111,
    "playerStatus": "ok"
   },
   {
@@ -1084,7 +1114,7 @@
    "points": 773,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 509596374
+   "teamValue": 484134702
   },
   {
    "position": 5,
