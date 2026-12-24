@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:01:22+0000",
+ "fetched_at": "2026-12-24T19:01:22+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -487,21 +487,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2958",
-   "discr": "marketPlayerTeam",
-   "salePrice": 11767010,
-   "expirationDate": "2026-12-24T19:04:38+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Morcillo",
-   "positionId": 3,
-   "marketValue": 1126633,
-   "points": 53,
-   "averagePoints": 3.1176470588235294,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3263",
    "discr": "marketPlayerTeam",
    "salePrice": 95685474,
@@ -664,36 +649,6 @@
    "marketValue": 1727205,
    "points": 34,
    "averagePoints": 5.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2565",
-   "discr": "marketPlayerTeam",
-   "salePrice": 82133020,
-   "expirationDate": "2026-12-24T19:04:13+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "A. Fortuño",
-   "positionId": 1,
-   "marketValue": 8435771,
-   "points": 100,
-   "averagePoints": 5.882352941176471,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2479",
-   "discr": "marketPlayerTeam",
-   "salePrice": 68328499,
-   "expirationDate": "2026-12-24T19:04:27+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "Kike Salas",
-   "positionId": 2,
-   "marketValue": 72653002,
-   "points": 100,
-   "averagePoints": 6.666666666666667,
    "playerStatus": "ok"
   },
   {
