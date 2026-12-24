@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T05:01:16+0000",
+ "fetched_at": "2026-12-24T06:01:20+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -1084,6 +1084,21 @@
    "marketValue": 17748883,
    "points": 70,
    "averagePoints": 4.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2363",
+   "discr": "marketPlayerTeam",
+   "salePrice": 712980,
+   "expirationDate": "2026-12-27T06:58:36+01:00",
+   "numberOfBids": null,
+   "seller": "37667518",
+   "myBid": null,
+   "nickname": "Letacek",
+   "positionId": 1,
+   "marketValue": 712980,
+   "points": 0,
+   "averagePoints": 0.0,
    "playerStatus": "ok"
   }
  ],
