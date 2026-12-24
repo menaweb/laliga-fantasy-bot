@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T16:01:19+0000",
+ "fetched_at": "2026-12-24T17:01:15+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -311,7 +311,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 28104555,
    "expirationDate": "2026-12-24T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Ionut Radu",
