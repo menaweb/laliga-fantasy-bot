@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T07:01:15+0000",
+ "fetched_at": "2026-12-24T08:01:23+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -682,36 +682,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2426",
-   "discr": "marketPlayerTeam",
-   "salePrice": 6000000,
-   "expirationDate": "2026-12-24T08:10:52+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "E. Militão",
-   "positionId": 2,
-   "marketValue": 3299112,
-   "points": 4,
-   "averagePoints": 0.4,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "988",
-   "discr": "marketPlayerTeam",
-   "salePrice": 25000000,
-   "expirationDate": "2026-12-24T08:10:21+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Sivera",
-   "positionId": 1,
-   "marketValue": 18277752,
-   "points": 104,
-   "averagePoints": 6.5,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2479",
    "discr": "marketPlayerTeam",
    "salePrice": 68328499,
@@ -724,21 +694,6 @@
    "marketValue": 72653002,
    "points": 100,
    "averagePoints": 6.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3152",
-   "discr": "marketPlayerTeam",
-   "salePrice": 102405574,
-   "expirationDate": "2026-12-24T08:07:49+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Y. Zabiri",
-   "positionId": 4,
-   "marketValue": 101649254,
-   "points": 122,
-   "averagePoints": 7.176470588235294,
    "playerStatus": "ok"
   },
   {
