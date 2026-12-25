@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T19:11:49+0000",
+ "fetched_at": "2026-12-25T20:01:17+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -742,21 +742,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2355",
-   "discr": "marketPlayerTeam",
-   "salePrice": 154288704,
-   "expirationDate": "2026-12-25T20:22:56+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Kounde",
-   "positionId": 2,
-   "marketValue": 18339201,
-   "points": 70,
-   "averagePoints": 4.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2713",
    "discr": "marketPlayerTeam",
    "salePrice": 254158746,
@@ -769,6 +754,21 @@
    "marketValue": 27293950,
    "points": 123,
    "averagePoints": 7.235294117647059,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3103",
+   "discr": "marketPlayerTeam",
+   "salePrice": 548754697,
+   "expirationDate": "2026-12-28T20:24:42+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Mbappé",
+   "positionId": 4,
+   "marketValue": 180420158,
+   "points": 209,
+   "averagePoints": 11.61111111111111,
    "playerStatus": "ok"
   }
  ],
