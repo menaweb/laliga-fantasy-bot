@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T07:14:59+0000",
+ "fetched_at": "2026-12-25T08:01:20+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -427,36 +427,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3199",
-   "discr": "marketPlayerTeam",
-   "salePrice": 3900765,
-   "expirationDate": "2026-12-25T08:33:02+01:00",
-   "numberOfBids": null,
-   "seller": "37679249",
-   "myBid": null,
-   "nickname": "F. Bernal",
-   "positionId": 3,
-   "marketValue": 1769729,
-   "points": 24,
-   "averagePoints": 1.7142857142857142,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3133",
-   "discr": "marketPlayerTeam",
-   "salePrice": 4533471,
-   "expirationDate": "2026-12-25T08:32:46+01:00",
-   "numberOfBids": null,
-   "seller": "37679249",
-   "myBid": null,
-   "nickname": "Mangala",
-   "positionId": 3,
-   "marketValue": 2350452,
-   "points": 42,
-   "averagePoints": 3.5,
-   "playerStatus": "injured"
-  },
-  {
    "id": "1614",
    "discr": "marketPlayerTeam",
    "salePrice": 14456470,
@@ -575,21 +545,6 @@
    "points": 60,
    "averagePoints": 4.0,
    "playerStatus": "ok"
-  },
-  {
-   "id": "2628",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1862476,
-   "expirationDate": "2026-12-25T08:33:28+01:00",
-   "numberOfBids": null,
-   "seller": "37679249",
-   "myBid": null,
-   "nickname": "O. Rey",
-   "positionId": 3,
-   "marketValue": 850070,
-   "points": 45,
-   "averagePoints": 3.2142857142857144,
-   "playerStatus": "injured"
   },
   {
    "id": "1930",
