@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T18:01:35+0000",
+ "fetched_at": "2026-12-25T18:15:51+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -412,21 +412,6 @@
    "playerStatus": "injured"
   },
   {
-   "id": "2457",
-   "discr": "marketPlayerTeam",
-   "salePrice": 80784548,
-   "expirationDate": "2026-12-25T19:06:05+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Dimitrievski",
-   "positionId": 1,
-   "marketValue": 15378055,
-   "points": 110,
-   "averagePoints": 6.470588235294118,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2543",
    "discr": "marketPlayerTeam",
    "salePrice": 254252546,
@@ -679,21 +664,6 @@
    "marketValue": 11326008,
    "points": 60,
    "averagePoints": 4.0,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1930",
-   "discr": "marketPlayerTeam",
-   "salePrice": 296467000,
-   "expirationDate": "2026-12-25T19:12:45+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "El Hilali",
-   "positionId": 2,
-   "marketValue": 31497804,
-   "points": 82,
-   "averagePoints": 5.466666666666667,
    "playerStatus": "ok"
   },
   {
