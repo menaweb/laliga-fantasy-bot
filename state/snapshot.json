@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T06:20:02+0000",
+ "fetched_at": "2026-12-26T07:01:20+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -934,6 +934,21 @@
    "marketValue": 719067,
    "points": 22,
    "averagePoints": 1.4666666666666666,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2355",
+   "discr": "marketPlayerTeam",
+   "salePrice": 235636987,
+   "expirationDate": "2026-12-29T07:45:49+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Kounde",
+   "positionId": 2,
+   "marketValue": 18873794,
+   "points": 70,
+   "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
   },
   {
