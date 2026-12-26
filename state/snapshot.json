@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T22:11:48+0000",
+ "fetched_at": "2026-12-26T23:01:24+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -544,21 +544,6 @@
    "marketValue": 105957610,
    "points": 120,
    "averagePoints": 7.0588235294117645,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "2403",
-   "discr": "marketPlayerTeam",
-   "salePrice": 58454211,
-   "expirationDate": "2026-12-26T23:50:32+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Copete",
-   "positionId": 2,
-   "marketValue": 1693301,
-   "points": 34,
-   "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
   },
   {
