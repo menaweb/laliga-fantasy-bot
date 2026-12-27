@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T08:16:15+0000",
+ "fetched_at": "2026-12-27T09:01:19+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -831,21 +831,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2713",
-   "discr": "marketPlayerTeam",
-   "salePrice": 254158746,
-   "expirationDate": "2026-12-27T23:19:21+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Ionut Radu",
-   "positionId": 1,
-   "marketValue": 26613142,
-   "points": 123,
-   "averagePoints": 7.235294117647059,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3103",
    "discr": "marketPlayerTeam",
    "salePrice": 548754697,
@@ -963,7 +948,7 @@
    "points": 773,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 537834547
+   "teamValue": 511221405
   },
   {
    "position": 5,
