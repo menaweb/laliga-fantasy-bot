@@ -1,14 +1,16 @@
 {
- "bids": [],
- "listings": [
+ "bids": [
   {
-   "market_id": "82883569",
-   "player_id": "2596",
-   "price": 6374647,
-   "fund": "Emil Audero",
-   "listed_at": "2026-12-26T23:11:39+0000"
+   "market_id": "983401843",
+   "player_id": "2639",
+   "money": 4511173,
+   "kind": "bid",
+   "bid_id": "71432827",
+   "placed_at": "2026-12-27T19:11:52+0000",
+   "reason": "+1.5 pts al once · 4.5 pts esp (ppg 5.6×1.0+prior 4.1 · ok · vs RCD 1.15 · prob starter 50% · tend7 -6%)"
   }
  ],
+ "listings": [],
  "handled_offers": [
   "83167330",
   "85986806",
@@ -37,16 +39,10 @@
   "247350685",
   "250536985",
   "253474891",
-  "254882997"
+  "254882997",
+  "286888201"
  ],
  "runs": [
-  {
-   "ts": "2026-12-11T15:01:09.098409+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-12-11T16:01:09.393269+00:00",
    "mode": "LIVE",
@@ -3537,6 +3533,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 23
+  },
+  {
+   "ts": "2026-12-27T19:10:42.542063+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 4511173,
+   "requests": 28
   }
  ],
  "live_writes_seen": [
