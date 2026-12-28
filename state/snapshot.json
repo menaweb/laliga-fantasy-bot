@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T19:11:51+0000",
+ "fetched_at": "2026-12-28T20:01:18+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -130,7 +130,7 @@
    "playerStatus": "ok",
    "buyoutClause": 18500000,
    "lockedEnd": "2026-12-22T20:27:32+0100",
-   "onSale": false
+   "onSale": true
   },
   {
    "ptid": "126661554",
@@ -220,10 +220,10 @@
   ],
   "midfield": [
    "71117586",
-   "95452113",
    "119544912",
    "123894142",
-   "126661554"
+   "126661554",
+   "129660481"
   ],
   "striker": [
    "18792297"
@@ -546,21 +546,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3265",
-   "discr": "marketPlayerTeam",
-   "salePrice": 60000000,
-   "expirationDate": "2026-12-28T22:15:03+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Fofana",
-   "positionId": 3,
-   "marketValue": 58797190,
-   "points": 97,
-   "averagePoints": 6.928571428571429,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2217",
    "discr": "marketPlayerTeam",
    "salePrice": 26150000,
@@ -603,21 +588,6 @@
    "marketValue": 20023287,
    "points": 70,
    "averagePoints": 4.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3103",
-   "discr": "marketPlayerTeam",
-   "salePrice": 548754697,
-   "expirationDate": "2026-12-28T20:24:42+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Mbappé",
-   "positionId": 4,
-   "marketValue": 178881214,
-   "points": 209,
-   "averagePoints": 11.61111111111111,
    "playerStatus": "ok"
   },
   {
@@ -679,6 +649,21 @@
    "points": 70,
    "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
+  },
+  {
+   "id": "3125",
+   "discr": "marketPlayerTeam",
+   "salePrice": 15822838,
+   "expirationDate": "2026-12-31T20:12:14+01:00",
+   "numberOfBids": null,
+   "seller": "37682094",
+   "myBid": null,
+   "nickname": "Canales",
+   "positionId": 3,
+   "marketValue": 15822838,
+   "points": 70,
+   "averagePoints": 4.117647058823529,
+   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -687,7 +672,7 @@
    "points": 1049,
    "team_id": "37664721",
    "manager": "enriqsuar",
-   "teamValue": 675564073
+   "teamValue": 734361263
   },
   {
    "position": 2,
@@ -701,7 +686,7 @@
    "points": 850,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 508442608
+   "teamValue": 449645418
   },
   {
    "position": 4,
