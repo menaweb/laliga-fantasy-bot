@@ -1,16 +1,14 @@
 {
- "bids": [
+ "bids": [],
+ "listings": [
   {
-   "market_id": "983401843",
-   "player_id": "2639",
-   "money": 4511173,
-   "kind": "bid",
-   "bid_id": "71432827",
-   "placed_at": "2026-12-27T19:11:52+0000",
-   "reason": "+1.5 pts al once · 4.5 pts esp (ppg 5.6×1.0+prior 4.1 · ok · vs RCD 1.15 · prob starter 50% · tend7 -6%)"
+   "market_id": "83268866",
+   "player_id": "3125",
+   "price": 15822838,
+   "fund": "M. Dituro",
+   "listed_at": "2026-12-28T19:12:13+0000"
   }
  ],
- "listings": [],
  "handled_offers": [
   "83167330",
   "85986806",
@@ -43,13 +41,6 @@
   "286888201"
  ],
  "runs": [
-  {
-   "ts": "2026-12-13T12:01:06.876646+00:00",
-   "mode": "LIVE",
-   "actions": 0,
-   "spend": 0,
-   "requests": 22
-  },
   {
    "ts": "2026-12-13T13:01:15.826972+00:00",
    "mode": "LIVE",
@@ -3540,6 +3531,13 @@
    "actions": 0,
    "spend": 0,
    "requests": 22
+  },
+  {
+   "ts": "2026-12-28T19:11:50.571265+00:00",
+   "mode": "LIVE",
+   "actions": 2,
+   "spend": 0,
+   "requests": 24
   }
  ],
  "live_writes_seen": [
