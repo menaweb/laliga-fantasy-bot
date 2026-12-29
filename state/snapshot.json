@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T08:01:22+0000",
+ "fetched_at": "2026-12-29T08:17:42+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -516,6 +516,66 @@
    "playerStatus": "ok"
   },
   {
+   "id": "3267",
+   "discr": "marketPlayerTeam",
+   "salePrice": 5500000,
+   "expirationDate": "2027-01-01T09:16:39+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Emil Audero",
+   "positionId": 1,
+   "marketValue": 3581587,
+   "points": 62,
+   "averagePoints": 4.769230769230769,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2963",
+   "discr": "marketPlayerTeam",
+   "salePrice": 5400000,
+   "expirationDate": "2027-01-01T09:17:08+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Quagliata",
+   "positionId": 2,
+   "marketValue": 3443274,
+   "points": 63,
+   "averagePoints": 3.7058823529411766,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3184",
+   "discr": "marketPlayerTeam",
+   "salePrice": 3200000,
+   "expirationDate": "2027-01-01T09:17:33+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "H. Rincón",
+   "positionId": 2,
+   "marketValue": 2076814,
+   "points": 45,
+   "averagePoints": 2.6470588235294117,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "680",
+   "discr": "marketPlayerTeam",
+   "salePrice": 15000000,
+   "expirationDate": "2027-01-01T09:17:42+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Moi Gómez",
+   "positionId": 3,
+   "marketValue": 6408845,
+   "points": 68,
+   "averagePoints": 5.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3147",
    "discr": "marketPlayerTeam",
    "salePrice": 95135725,
@@ -591,36 +651,6 @@
    "playerStatus": "doubtful"
   },
   {
-   "id": "3140",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1000000,
-   "expirationDate": "2026-12-29T20:19:09+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Juan Cruz",
-   "positionId": 3,
-   "marketValue": 885860,
-   "points": 20,
-   "averagePoints": 1.6666666666666667,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "1991",
-   "discr": "marketPlayerTeam",
-   "salePrice": 17500000,
-   "expirationDate": "2026-12-29T20:19:26+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Tárrega",
-   "positionId": 2,
-   "marketValue": 12249502,
-   "points": 70,
-   "averagePoints": 4.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3125",
    "discr": "marketPlayerTeam",
    "salePrice": 15822838,
@@ -633,6 +663,36 @@
    "marketValue": 15658713,
    "points": 70,
    "averagePoints": 4.117647058823529,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "1991",
+   "discr": "marketPlayerTeam",
+   "salePrice": 13000000,
+   "expirationDate": "2027-01-01T09:16:59+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Tárrega",
+   "positionId": 2,
+   "marketValue": 12249502,
+   "points": 70,
+   "averagePoints": 4.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3162",
+   "discr": "marketPlayerTeam",
+   "salePrice": 2100000,
+   "expirationDate": "2027-01-01T09:17:19+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Hinojo",
+   "positionId": 2,
+   "marketValue": 1006056,
+   "points": 46,
+   "averagePoints": 3.2857142857142856,
    "playerStatus": "ok"
   }
  ],
@@ -656,7 +716,7 @@
    "points": 850,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 449274681
+   "teamValue": 448388821
   },
   {
    "position": 4,
