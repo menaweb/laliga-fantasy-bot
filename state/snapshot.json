@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:12:13+0000",
+ "fetched_at": "2026-12-29T20:01:24+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -739,21 +739,6 @@
    "points": 93,
    "averagePoints": 6.2,
    "playerStatus": "ok"
-  },
-  {
-   "id": "2746",
-   "discr": "marketPlayerTeam",
-   "salePrice": 7500000,
-   "expirationDate": "2026-12-29T20:18:59+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Miguel Sierra",
-   "positionId": 4,
-   "marketValue": 2945855,
-   "points": 49,
-   "averagePoints": 6.125,
-   "playerStatus": "doubtful"
   },
   {
    "id": "3125",
