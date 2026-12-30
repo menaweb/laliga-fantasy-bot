@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T07:14:30+0000",
+ "fetched_at": "2026-12-30T07:48:01+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -11,15 +11,29 @@
   "openingWeekDate": "2027-01-02T14:00:00+01:00",
   "closingWeekDate": "2027-01-05T03:00:00+01:00"
  },
- "money": 4040581,
+ "money": 4280912,
  "investment": 0,
  "team": {
-  "teamValue": 186348053,
+  "teamValue": 183284252,
   "teamPoints": 666,
   "position": 8,
   "playersNumber": 13
  },
  "squad": [
+  {
+   "ptid": "129955664",
+   "id": "2613",
+   "nickname": "M. Dituro",
+   "positionId": 1,
+   "teamId": "7",
+   "marketValue": 12428833,
+   "points": 98,
+   "averagePoints": 5.764705882352941,
+   "playerStatus": "ok",
+   "buyoutClause": 14033484,
+   "lockedEnd": "2027-01-13T08:46:14+0100",
+   "onSale": false
+  },
   {
    "ptid": "116303752",
    "id": "2435",
@@ -119,20 +133,6 @@
    "onSale": false
   },
   {
-   "ptid": "123894142",
-   "id": "3125",
-   "nickname": "Canales",
-   "positionId": 3,
-   "teamId": "49",
-   "marketValue": 15492634,
-   "points": 70,
-   "averagePoints": 4.117647058823529,
-   "playerStatus": "ok",
-   "buyoutClause": 18500000,
-   "lockedEnd": "2026-12-22T20:27:32+0100",
-   "onSale": true
-  },
-  {
    "ptid": "126661554",
    "id": "3161",
    "nickname": "Javi Hernández",
@@ -221,7 +221,6 @@
   "midfield": [
    "71117586",
    "119544912",
-   "123894142",
    "126661554",
    "129660481"
   ],
@@ -370,7 +369,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 13632348,
    "expirationDate": "2026-12-30T20:08:00+01:00",
-   "numberOfBids": 1,
+   "numberOfBids": 2,
    "seller": "",
    "myBid": null,
    "nickname": "Camavinga",
@@ -400,7 +399,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 742945,
    "expirationDate": "2026-12-30T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Kike García",
@@ -741,21 +740,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3125",
-   "discr": "marketPlayerTeam",
-   "salePrice": 15822838,
-   "expirationDate": "2026-12-31T20:12:14+01:00",
-   "numberOfBids": null,
-   "seller": "37682094",
-   "myBid": null,
-   "nickname": "Canales",
-   "positionId": 3,
-   "marketValue": 15492634,
-   "points": 70,
-   "averagePoints": 4.117647058823529,
-   "playerStatus": "ok"
-  },
-  {
    "id": "1991",
    "discr": "marketPlayerTeam",
    "salePrice": 13000000,
@@ -850,7 +834,7 @@
    "points": 691,
    "team_id": "37667518",
    "manager": "Rcoba",
-   "teamValue": 240378716
+   "teamValue": 227949883
   },
   {
    "position": 6,
@@ -871,7 +855,7 @@
    "points": 666,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 186348053
+   "teamValue": 183284252
   },
   {
    "position": 9,
