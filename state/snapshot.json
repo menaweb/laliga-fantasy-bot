@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T10:01:22+0000",
+ "fetched_at": "2026-12-30T11:01:24+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -843,6 +843,21 @@
    "marketValue": 856600,
    "points": 45,
    "averagePoints": 3.2142857142857144,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "2755",
+   "discr": "marketPlayerTeam",
+   "salePrice": 11550000,
+   "expirationDate": "2027-01-02T11:45:06+01:00",
+   "numberOfBids": null,
+   "seller": "37664261",
+   "myBid": null,
+   "nickname": "Ryan",
+   "positionId": 1,
+   "marketValue": 11318418,
+   "points": 101,
+   "averagePoints": 5.9411764705882355,
    "playerStatus": "ok"
   }
  ],
