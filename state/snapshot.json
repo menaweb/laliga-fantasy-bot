@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T08:01:29+0000",
+ "fetched_at": "2026-12-30T09:01:23+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -426,6 +426,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "1191",
+   "discr": "marketPlayerTeam",
+   "salePrice": 1011822,
+   "expirationDate": "2027-01-02T09:12:12+01:00",
+   "numberOfBids": null,
+   "seller": "37667518",
+   "myBid": null,
+   "nickname": "Hugo Duro",
+   "positionId": 4,
+   "marketValue": 1011822,
+   "points": 30,
+   "averagePoints": 1.875,
+   "playerStatus": "suspended"
+  },
+  {
    "id": "2543",
    "discr": "marketPlayerTeam",
    "salePrice": 265325636,
@@ -441,19 +456,19 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3177",
+   "id": "1484",
    "discr": "marketPlayerTeam",
-   "salePrice": 63524156,
-   "expirationDate": "2027-01-01T02:06:03+01:00",
+   "salePrice": 905460,
+   "expirationDate": "2027-01-02T09:12:06+01:00",
    "numberOfBids": null,
-   "seller": "37668923",
+   "seller": "37667518",
    "myBid": null,
-   "nickname": "Vanja Drkusic",
-   "positionId": 2,
-   "marketValue": 995680,
-   "points": 48,
-   "averagePoints": 3.0,
-   "playerStatus": "ok"
+   "nickname": "Guruzeta",
+   "positionId": 4,
+   "marketValue": 905460,
+   "points": 5,
+   "averagePoints": 0.7142857142857143,
+   "playerStatus": "injured"
   },
   {
    "id": "3263",
@@ -711,6 +726,21 @@
    "playerStatus": "ok"
   },
   {
+   "id": "2355",
+   "discr": "marketPlayerTeam",
+   "salePrice": 232356589,
+   "expirationDate": "2027-01-02T09:02:45+01:00",
+   "numberOfBids": null,
+   "seller": "37668923",
+   "myBid": null,
+   "nickname": "Kounde",
+   "positionId": 2,
+   "marketValue": 21280609,
+   "points": 70,
+   "averagePoints": 4.666666666666667,
+   "playerStatus": "ok"
+  },
+  {
    "id": "3103",
    "discr": "marketPlayerTeam",
    "salePrice": 532564125,
@@ -798,6 +828,21 @@
    "marketValue": 7145610,
    "points": 52,
    "averagePoints": 4.7272727272727275,
+   "playerStatus": "ok"
+  },
+  {
+   "id": "3228",
+   "discr": "marketPlayerTeam",
+   "salePrice": 856600,
+   "expirationDate": "2027-01-02T09:11:51+01:00",
+   "numberOfBids": null,
+   "seller": "37667518",
+   "myBid": null,
+   "nickname": "Requena",
+   "positionId": 3,
+   "marketValue": 856600,
+   "points": 45,
+   "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
   }
  ],
