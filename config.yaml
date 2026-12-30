@@ -91,6 +91,10 @@ reward:
   rewarded_ad: null
 
 run:
+  max_failures: 2                 # tras N fallos seguidos de la misma acción, se deja de intentar...
+  retry_after_hours: 6            # ...durante estas horas
+  repeat_notice_hours: 12         # el mismo bloqueo o error no se vuelve a avisar por Telegram antes de esto
+  backup_skip_minutes: 50         # el cron de respaldo de GitHub no hace nada si hubo un run hace menos de esto
   max_actions_per_run: 8
   max_requests_per_run: 90
   quiet_when_idle: true

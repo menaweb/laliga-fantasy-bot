@@ -38,6 +38,7 @@ def format_run(run: dict) -> str:
             f"{run.get('position')}º con {run.get('points')} pts\n"
             f"💰 saldo {eur(run.get('money', 0))} · proyectado {eur(run.get('projected', 0))}")
     lines = [head]
+    run = dict(run, results=[r for r in run.get("results", []) if not r.quiet])
     done = [r for r in run.get("results", []) if r.status in ("OK", "DRY")]
     blocked = [r for r in run.get("results", []) if r.status == "BLOCKED"]
     errors = [r for r in run.get("results", []) if r.status == "ERROR"]

@@ -38,6 +38,7 @@ class Result:
     action: Action
     status: str          # DRY | OK | BLOCKED | ERROR
     detail: str = ""
+    quiet: bool = False  # repetición de algo ya avisado: ni Telegram ni log
 
     def line(self) -> str:
         tail = f" -> {self.status}" + (f" ({self.detail})" if self.detail else "")

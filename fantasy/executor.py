@@ -9,10 +9,16 @@ class Executor:
 
     def run(self, actions: list) -> list:
         results = []
+        rc, now = self.g.cfg.run, self.g.now
         for a in actions:
+            key = self._key(a)
             v = self.g.check(a)
             if not v.ok:
-                results.append(Result(a, "BLOCKED", v.rule))
+                quiet = not self.dry_run and self.ledger.already_told(f"{key}|{v.rule}", now, rc.repeat_notice_hours)
+                results.append(Result(a, "BLOCKED", v.rule, quiet))
+                continue
+            if not self.dry_run and self.ledger.should_wait(key, now, rc.max_failures, rc.retry_after_hours):
+                results.append(Result(a, "WAITING", "ha fallado varias veces", True))
                 continue
             if self.dry_run:
                 self.g.commit(a)
@@ -21,13 +27,19 @@ class Executor:
             try:
                 detail = self._do(a)
                 self.g.commit(a)
+                self.ledger.attempts.pop(key, None)
                 results.append(Result(a, "OK", detail))
             except ApiError as e:
+                self.ledger.record_failure(key, now)
                 if "429" in str(e):
                     results.append(Result(a, "ERROR", "429"))
                     raise
-                results.append(Result(a, "ERROR", str(e)[:160]))
+                results.append(Result(a, "ERROR", str(e)[:160], self.ledger.already_told(f"{key}|error", now, rc.repeat_notice_hours)))
         return results
+
+    @staticmethod
+    def _key(a: Action) -> str:
+        return ":".join(str(x) for x in (a.kind, a.player_id, a.params.get("offer_id") or a.params.get("market_id") or "") if x)
 
     def _do(self, a: Action) -> str:
         p, lid = a.params, a.params.get("league_id")

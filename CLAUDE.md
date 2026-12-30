@@ -2,7 +2,7 @@
 
 ## Qué es esto
 Gestor autónomo del equipo de Rafa en LaLiga Fantasy (app oficial, temporada 26/27, liga privada "Liga Tablerillo",
-id 017900934, sin premios) usando la API no pública del juego. Corre en GitHub Actions cada hora sin el Mac de Rafa:
+id 017900934, sin premios) usando la API no pública del juego. Corre en GitHub Actions cada hora (la lanza cron-job.org) sin el Mac de Rafa:
 sincroniza la liga, decide alineación / pujas / ventas / cláusulas con reglas explicables, ejecuta dentro de límites
 duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para desarrollar, revisar decisiones
 (`/jornada`) y ajustar `config.yaml`; NO para ejecutar escrituras a mano.
@@ -16,7 +16,7 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
 - `fantasy/strategy/` — `value.py` (pts esperados), `squad.py`, `lineup.py`, `market.py`, `clauses.py`, `spec.py` (especulación). Solo PROPONEN `Action`s.
 - `fantasy/guard.py` — ÚNICA capa de límites. `fantasy/executor.py` — dry-run / vivo. `fantasy/engine.py` — un run.
 - `fantasy/probable.py` — onces probables de futbolfantasy.com (degrada a "desconocido" si falla). `fantasy/notify.py` — Telegram.
-- `.github/workflows/run.yml` — cron horario + media hora extra vie–lun. `tests/` — pytest con fixtures anonimizadas.
+- `.github/workflows/run.yml` — lo lanza cron-job.org cada hora; el cron propio es solo respaldo y no hace nada si hubo un run reciente. `tests/` — pytest con fixtures anonimizadas.
 - `docs/API.md` — endpoints y formas reales de respuesta (verificadas con `raw` el 6/9/2026).
 
 ## Reglas de gestión (resumen de config.yaml, perfil agresivo)
@@ -40,6 +40,7 @@ duros y avisa por Telegram. Objetivo: ganar la liga. Claude Code se usa para des
 - Parar todo: variable de repo `KILL_SWITCH=true`. Limitar: `ENABLED_WRITES` (grupos `lineup`, `market`, `clauses`, `reward`). `DRY_RUN=true` simula.
 - Nunca leer ni imprimir `.env`, `tokens.json` ni el contenido descifrado de `state/auth.enc`. Nunca pedir contraseñas por chat.
 - Ritmo humano: ~2 req/s, tope de peticiones por run, sin polling en bucle, sin pujas de último segundo. Ante 429: el run aborta, no reintenta.
+- Nada en bucle: una acción que falla 2 veces espera 6 h, y un bloqueo o error repetido no se vuelve a avisar en 12 h (`run.*` en config).
 - Solo en ligas privadas sin premios (las bases de ligas con premios prohíben automatizar).
 
 ## Flujo

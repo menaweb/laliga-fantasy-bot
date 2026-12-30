@@ -4,7 +4,7 @@ Orden fijo, sin bucles, sin reintentos. Cualquier ApiError aborta el run.
 """
 import os
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import notify, vault
@@ -14,7 +14,7 @@ from .executor import Executor
 from .models import Action
 from .guard import Guard
 from .probable import fetch_probables
-from .state import DecisionLog, Ledger, Snapshot, ValueHistory, load_cache, save_cache, save_snapshot
+from .state import DecisionLog, Ledger, Snapshot, ValueHistory, load_cache, parse_dt, save_cache, save_snapshot
 from .strategy.clauses import clause_targets, plan_clause_pays, plan_clause_raises
 from .strategy.lineup import plan_lineup
 from .strategy.market import plan_bids, plan_offers, plan_sales
@@ -33,6 +33,12 @@ def _bearer(cfg, state_dir: str) -> str:
             vault.save_refresh_token(state_dir, t["refresh_token"])
         return t["bearer"]
     return get_bearer(os.getenv("LALIGA_EMAIL"), os.getenv("LALIGA_PASSWORD"))
+
+
+def ran_recently(cfg, now: datetime | None = None) -> bool:
+    runs = Ledger(cfg.state_dir).runs
+    last = parse_dt(runs[-1]["ts"]) if runs else None
+    return bool(last) and (now or datetime.now(timezone.utc)) - last < timedelta(minutes=float(cfg.run.backup_skip_minutes))
 
 
 def plan_funded_sales(snap, v, cfg, ledger, now, market_goal: dict | None, money: int) -> tuple[list, dict | None]:
@@ -103,12 +109,14 @@ def run_once(cfg, now: datetime | None = None) -> dict:
             run["notes"].append(f"alineación: {why}")
         actions += plan_offers(snap, v, cfg, ledger)
         bids, info = plan_bids(snap, v, cfg, ledger, now)
+        sales, clause_goal = plan_funded_sales(snap, v, cfg, ledger, now, info.get("unaffordable_best"), info["projected"])
+        if clause_goal:
+            bids, info = plan_bids(snap, v, cfg, ledger, now, hold=clause_goal)
         actions += bids
         planned_spend = sum(x.amount for x in bids)
         budget_left = info["projected"] - planned_spend
-        sales, clause_goal = plan_funded_sales(snap, v, cfg, ledger, now, info.get("unaffordable_best"), budget_left)
         actions += sales
-        pays = plan_clause_pays(snap, v, cfg, now, budget_left)
+        pays = plan_clause_pays(snap, v, cfg, now, budget_left, exclude={x.player_id for x in bids})
         actions += pays
         budget_left -= sum(x.amount for x in pays)
         actions += plan_spec_exits(snap, v, cfg, ledger, now)
@@ -144,12 +152,17 @@ def run_once(cfg, now: datetime | None = None) -> dict:
             snap.market = c.market(snap.league_id) or snap.market
             ledger.reconcile(snap)
             guard.refresh(snap)
-            bids2, info2 = plan_bids(snap, v, cfg, ledger, now)
+            _, clause_goal = plan_funded_sales(snap, v, cfg, ledger, now, None, snap.projected_money)
+            bids2, info2 = plan_bids(snap, v, cfg, ledger, now, hold=clause_goal)
+            left = info2["projected"] - sum(x.amount for x in bids2)
+            if not any(r.status == "OK" and r.action.kind == "clause_pay" for r in run["results"]):
+                pays2 = plan_clause_pays(snap, v, cfg, now, left, exclude={x.player_id for x in bids2})
+                run["results"] += ex.run(pays2)
+                left -= sum(x.amount for x in pays2)
             if bids2:
                 run["notes"].append(f"replanificación con saldo actualizado ({snap.projected_money:,} €)".replace(",", "."))
                 run["results"] += ex.run(bids2)
             if not info2.get("unaffordable_best") and not info2.get("gap_wait") and not clause_goal:
-                left = info2["projected"] - sum(x.amount for x in bids2)
                 run["results"] += ex.run(plan_spec_buys(snap, v, cfg, ledger, now, left, exclude={x.player_id for x in bids2}))
             info["projected"] = snap.projected_money
             if info2.get("unaffordable_best"):
@@ -174,11 +187,14 @@ def run_once(cfg, now: datetime | None = None) -> dict:
         ledger.runs.append({"ts": now.isoformat(), "mode": mode, "error": f"bug: {e}"[:200]})
         traceback.print_exc()
 
+    # Lo que solo repite un bloqueo o error ya avisado no llena ni el log ni Telegram.
+    repeated = [e for e in run["errors"] if not cfg.dry_run and ledger.already_told("run|" + e[:60], now, cfg.run.repeat_notice_hours)]
+    fresh = [r for r in run["results"] if not r.quiet]
     ledger.save()
     header = f"{local.strftime('%H:%M')} {mode} J{run.get('week', '?')}"
-    log.append(today, header, [r.line() for r in run["results"]] + run["notes"] + run["errors"])
+    log.append(today, header, [r.line() for r in fresh] + run["notes"] + run["errors"])
     text = notify.format_run(run)
-    idle = not run["results"] and not run["errors"]
+    idle = not fresh and len(repeated) == len(run["errors"])
     if not (idle and cfg.run.quiet_when_idle and local.hour != cfg.run.daily_summary_hour_local):
         print("telegram enviado:", notify.send(text))
     else:

@@ -179,11 +179,14 @@ def cmd_informe():
 
 def cmd_run():
     from fantasy.config import load_config
-    from fantasy.engine import run_once
+    from fantasy.engine import ran_recently, run_once
     if "--live" not in sys.argv:
         os.environ["DRY_RUN"] = "true"
     cfg = load_config()
     print(f"Run {'LIVE' if not cfg.dry_run else 'DRY'} · escrituras habilitadas: {cfg.enabled_writes or '(ninguna)'} · kill_switch={cfg.kill_switch}")
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and ran_recently(cfg):
+        print("Respaldo: ya hubo un run hace poco, no hago nada.")
+        return
     r = run_once(cfg)
     if r.get("errors"):
         sys.exit(1)

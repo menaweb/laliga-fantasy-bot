@@ -43,20 +43,22 @@ def plan_offers(snap, valuer, cfg, ledger) -> list:
             ratio = cfg.sales.accept_offer_ratio_starter if starter else cfg.sales.accept_offer_ratio_bench
             if spec:
                 ratio = float((cfg.get("spec") or {}).get("accept_ratio", ratio))
+            # mismo suelo que aplica el guard a los titulares: si no llega, se rechaza en vez de insistir
+            minimum = max(fair * ratio, e["player"]["marketValue"] * cfg.sales.starter_min_ratio if starter else 0)
             who = "LaLiga" if o.get("isFromMarket") else "mánager"
             if starter and not ours:
                 actions.append(Action("reject_offer", e["player"]["id"], e["player"]["nickname"], 0,
                                       f"oferta {who} {money:,} por un titular que no listamos nosotros".replace(",", "."),
                                       {"league_id": snap.league_id, "market_id": market_id, "offer_id": str(o.get("id"))},
                                       market_value=e["player"]["marketValue"]))
-            elif money >= fair * ratio:
+            elif money >= minimum:
                 actions.append(Action("accept_offer", e["player"]["id"], e["player"]["nickname"], 0,
-                                      f"oferta {who} {money:,} >= {ratio:.2f}×valor justo {fair:,}".replace(",", "."),
+                                      f"oferta {who} {money:,} >= mínimo {int(minimum):,}".replace(",", "."),
                                       {"league_id": snap.league_id, "market_id": market_id, "offer_id": str(o.get("id")), "offer_money": money},
                                       market_value=e["player"]["marketValue"]))
             else:
                 actions.append(Action("reject_offer", e["player"]["id"], e["player"]["nickname"], 0,
-                                      f"oferta {who} {money:,} < {ratio:.2f}×valor justo {fair:,}".replace(",", "."),
+                                      f"oferta {who} {money:,} < mínimo {int(minimum):,}".replace(",", "."),
                                       {"league_id": snap.league_id, "market_id": market_id, "offer_id": str(o.get("id"))},
                                       market_value=e["player"]["marketValue"]))
     return actions
@@ -179,8 +181,9 @@ def plan_sales(snap, valuer, cfg, ledger, now: datetime, fund: dict | None = Non
     return actions
 
 
-def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
-    """Cancelar pujas que ya no aportan; pujar por huecos críticos y upgrades del once."""
+def plan_bids(snap, valuer, cfg, ledger, now: datetime, hold: dict | None = None) -> tuple[list, dict]:
+    """Cancelar pujas que ya no aportan; pujar por huecos críticos y upgrades del once.
+    hold = {player_id, price, gain}: clausulazo pendiente; ese dinero solo lo usa un fichaje mejor o una emergencia."""
     actions = []
     entries = [e for e in snap.squad() if e["player"]["positionId"] in (1, 2, 3, 4)]
     xi = best_xi(entries, valuer, snap.formations or ["4,4,2"]) or snap.current_xi()
@@ -258,9 +261,15 @@ def plan_bids(snap, valuer, cfg, ledger, now: datetime) -> tuple[list, dict]:
             break
         if room - n_new <= 0:
             break
-        if projected - spent - price < cfg.money.reserve:
-            continue
         p = m["player"]
+        kept = 0
+        if hold:
+            if p["id"] == hold["player_id"]:
+                continue   # a este se le paga la cláusula
+            if g <= hold["gain"] and POS_NAMES[p["positionId"]] not in count_gaps:
+                kept = hold["price"]
+        if projected - spent - price - kept < cfg.money.reserve:
+            continue
         kind = "offer" if m["discr"] == "marketPlayerTeam" else "bid"
         actions.append(Action(kind, p["id"], p["nickname"], price,
                               f"{'HUECO ' + POS_NAMES[p['positionId']] + ' ' if is_gap else ''}{'RECOMPRA ' if m['rebuy'] else ''}+{g:.1f} pts al once · {valuer.evaluate(p)['reason']}",

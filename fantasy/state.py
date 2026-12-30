@@ -326,6 +326,14 @@ class ValueHistory:
         return (cur - base) / base
 
 
+def _recent_only(d: dict, stamp, days: int = 7) -> dict:
+    """Descarta lo que tenga más de `days` respecto a la entrada más reciente."""
+    if not d:
+        return {}
+    limit = max(parse_dt(stamp(v)) for v in d.values()) - timedelta(days=days)
+    return {k: v for k, v in d.items() if parse_dt(stamp(v)) > limit}
+
+
 class Ledger:
     """state/ledger.json: pujas activas, listados propios, ofertas gestionadas, historial de runs."""
 
@@ -342,15 +350,34 @@ class Ledger:
         self.live_writes_seen = d.get("live_writes_seen", [])
         self.vetoed = d.get("vetoed", {})          # player_id -> ISO hasta cuándo no se puede listar
         self.raises = d.get("raises", {})          # player_id -> ISO de la última subida de cláusula
+        self.attempts = d.get("attempts", {})      # acción -> {fails, at}: para no repetir lo que falla
+        self.notices = d.get("notices", {})        # aviso -> ISO de la última vez que se envió
         self.spec = d.get("spec", {})              # player_id -> {market_id, price, at}: pujas y jugadores para especular
 
     def save(self):
         _write_json(self.path, {"bids": self.bids, "listings": self.listings, "handled_offers": self.handled_offers[-200:],
                                 "runs": self.runs[-500:], "live_writes_seen": self.live_writes_seen, "vetoed": self.vetoed,
-                                "raises": self.raises, "spec": self.spec})
+                                "raises": self.raises, "spec": self.spec,
+                                "attempts": _recent_only(self.attempts, lambda v: v["at"]), "notices": _recent_only(self.notices, lambda v: v)})
         limit = datetime.now(timezone.utc) - timedelta(days=60)
         _write_json(self.moves_path, {k: {pid: dt.isoformat() for pid, dt in m.items() if dt > limit}
                                       for k, m in zip(("in", "out"), self.moves)})
+
+    def should_wait(self, key: str, now, max_failures: int, hours: float) -> bool:
+        """¿Esta acción ya ha fallado demasiadas veces hace poco?"""
+        a = self.attempts.get(key)
+        return bool(a) and a["fails"] >= max_failures and now - parse_dt(a["at"]) < timedelta(hours=hours)
+
+    def record_failure(self, key: str, now):
+        self.attempts[key] = {"fails": self.attempts.get(key, {}).get("fails", 0) + 1, "at": now.isoformat()}
+
+    def already_told(self, key: str, now, hours: float) -> bool:
+        """True si este aviso ya se dio hace menos de `hours`; si no, lo apunta como dado ahora."""
+        last = parse_dt(self.notices.get(key))
+        if last and now - last < timedelta(hours=hours):
+            return True
+        self.notices[key] = now.isoformat()
+        return False
 
     def is_spec(self, player_id) -> bool:
         return str(player_id) in self.spec

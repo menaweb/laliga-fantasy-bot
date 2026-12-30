@@ -3,6 +3,7 @@ from datetime import datetime, timedelta
 
 from ..config import ABSOLUTE_CAP, POS_NAMES
 from ..models import Action
+from .market import _market_entry, bid_price
 from .squad import best_xi, gaps, rebuy_reason, signing_floor, weakest_in_xi, xi_set
 
 RAISE_FACTOR = 2  # pagas X y la cláusula sube 2X (app oficial)
@@ -19,10 +20,13 @@ def clause_candidates(snap, valuer, cfg, now: datetime, within_hours: float = 0)
     xi = best_xi(entries, valuer, snap.formations or ["4,4,2"]) or snap.current_xi()
     departed = snap.recent_departures(int(cfg.bids.get("rebuy_veto_days", 0) or 0), now)
     emergency_pos = set(gaps(entries, valuer, cfg))   # posiciones donde no se puede alinear a 11: se relajan calidad y mejora
+    mine = {e["player"]["id"] for e in entries}
+    bidding = {b["player_id"] for b in snap.my_bids().values()}
+    listed = {m["player"]["id"]: m for m in map(_market_entry, snap.market)}
     cands = []
     for r in snap.rival_squads():
         p = r["player"]
-        if p["positionId"] not in (1, 2, 3, 4) or valuer.availability(p) <= 0 or r["onSale"]:
+        if p["positionId"] not in (1, 2, 3, 4) or valuer.availability(p) <= 0 or p["id"] in mine or p["id"] in bidding:
             continue
         cl = r["buyoutClause"]
         if not cl or cl > p["marketValue"] * min(cfg.clauses.pay_cap_ratio, ABSOLUTE_CAP):
@@ -30,6 +34,12 @@ def clause_candidates(snap, valuer, cfg, now: datetime, within_hours: float = 0)
         if not clause_open(r["lockedEnd"], now + timedelta(hours=within_hours)):
             continue
         emergency = POS_NAMES[p["positionId"]] in emergency_pos
+        if r["onSale"]:
+            m = listed.get(p["id"])
+            asked = m["salePrice"] if m else int(r["onSale"].get("salePrice") or p["marketValue"])
+            offer = bid_price(valuer.fair(p), p["marketValue"], asked, cfg.bids.markup_critical if emergency else cfg.bids.markup_default, cfg)
+            if offer is not None and offer < cl:
+                continue   # sale más barato ofertar en el mercado
         if valuer.exp(p) < signing_floor(cfg, POS_NAMES[p["positionId"]], emergency):
             continue
         weakest = weakest_in_xi(entries, xi, valuer, p["positionId"])
@@ -49,19 +59,19 @@ def clause_targets(snap, valuer, cfg, now: datetime, money: int) -> list:
         return []
     out = []
     for _, g, cl, r in clause_candidates(snap, valuer, cfg, now, float(cfg.sales.get("fund_lead_hours", 30))):
-        out.append({"player": r["player"]["nickname"], "price": cl, "gain": g, "missing": cl + int(cfg.money.reserve) - money,
+        out.append({"player": r["player"]["nickname"], "player_id": r["player"]["id"], "price": cl, "gain": g, "missing": cl + int(cfg.money.reserve) - money,
                     "exp": valuer.exp(r["player"])})
     return out
 
 
-def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int) -> list:
+def plan_clause_pays(snap, valuer, cfg, now: datetime, budget: int, exclude: set = frozenset()) -> list:
     actions = []
     room = cfg.squad.max_size - len(snap.squad())
     spent, n = 0, 0
     for score, g, cl, r in clause_candidates(snap, valuer, cfg, now):
         if n >= cfg.clauses.max_pays_per_run or room - n <= 0:
             break
-        if budget - spent - cl < cfg.money.reserve:
+        if r["player"]["id"] in exclude or budget - spent - cl < cfg.money.reserve:
             continue
         p = r["player"]
         actions.append(Action("clause_pay", p["id"], p["nickname"], cl,
