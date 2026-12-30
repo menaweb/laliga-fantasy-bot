@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T23:12:37+0000",
+ "fetched_at": "2026-12-30T00:01:23+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -14,7 +14,7 @@
  "money": 4040581,
  "investment": 0,
  "team": {
-  "teamValue": 185716272,
+  "teamValue": 186348053,
   "teamPoints": 666,
   "position": 8,
   "playersNumber": 13
@@ -26,7 +26,7 @@
    "nickname": "Marrero",
    "positionId": 1,
    "teamId": "16",
-   "marketValue": 735524,
+   "marketValue": 739406,
    "points": 9,
    "averagePoints": 0.5,
    "playerStatus": "ok",
@@ -40,7 +40,7 @@
    "nickname": "Suazo",
    "positionId": 2,
    "teamId": "17",
-   "marketValue": 17107059,
+   "marketValue": 17266398,
    "points": 84,
    "averagePoints": 4.9411764705882355,
    "playerStatus": "ok",
@@ -54,7 +54,7 @@
    "nickname": "Einar",
    "positionId": 2,
    "teamId": "12",
-   "marketValue": 992776,
+   "marketValue": 986368,
    "points": 32,
    "averagePoints": 1.8823529411764706,
    "playerStatus": "ok",
@@ -68,7 +68,7 @@
    "nickname": "Andrés Garcia",
    "positionId": 2,
    "teamId": "9",
-   "marketValue": 7989426,
+   "marketValue": 7885924,
    "points": 70,
    "averagePoints": 4.375,
    "playerStatus": "ok",
@@ -82,7 +82,7 @@
    "nickname": "Juan Iglesias",
    "positionId": 2,
    "teamId": "17",
-   "marketValue": 40034857,
+   "marketValue": 40492835,
    "points": 88,
    "averagePoints": 5.176470588235294,
    "playerStatus": "ok",
@@ -96,7 +96,7 @@
    "nickname": "Copete",
    "positionId": 2,
    "teamId": "18",
-   "marketValue": 1646991,
+   "marketValue": 1634863,
    "points": 34,
    "averagePoints": 5.666666666666667,
    "playerStatus": "ok",
@@ -110,7 +110,7 @@
    "nickname": "P. Martínez",
    "positionId": 3,
    "teamId": "12",
-   "marketValue": 1675818,
+   "marketValue": 1670565,
    "points": 56,
    "averagePoints": 4.0,
    "playerStatus": "ok",
@@ -124,7 +124,7 @@
    "nickname": "Canales",
    "positionId": 3,
    "teamId": "49",
-   "marketValue": 15657657,
+   "marketValue": 15492634,
    "points": 70,
    "averagePoints": 4.117647058823529,
    "playerStatus": "ok",
@@ -138,7 +138,7 @@
    "nickname": "Javi Hernández",
    "positionId": 3,
    "teamId": "8",
-   "marketValue": 33595058,
+   "marketValue": 34194429,
    "points": 88,
    "averagePoints": 5.5,
    "playerStatus": "ok",
@@ -152,7 +152,7 @@
    "nickname": "Guridi",
    "positionId": 3,
    "teamId": "17",
-   "marketValue": 1314561,
+   "marketValue": 1320035,
    "points": 48,
    "averagePoints": 3.2,
    "playerStatus": "ok",
@@ -166,7 +166,7 @@
    "nickname": "M. Román",
    "positionId": 3,
    "teamId": "6",
-   "marketValue": 4325070,
+   "marketValue": 4303740,
    "points": 50,
    "averagePoints": 5.555555555555555,
    "playerStatus": "ok",
@@ -180,7 +180,7 @@
    "nickname": "G. Villar",
    "positionId": 3,
    "teamId": "7",
-   "marketValue": 5493963,
+   "marketValue": 5422037,
    "points": 60,
    "averagePoints": 3.75,
    "playerStatus": "ok",
@@ -194,7 +194,7 @@
    "nickname": "Oyarzabal",
    "positionId": 4,
    "teamId": "16",
-   "marketValue": 55147512,
+   "marketValue": 54938819,
    "points": 95,
    "averagePoints": 5.588235294117647,
    "playerStatus": "ok",
@@ -240,7 +240,7 @@
    "myBid": null,
    "nickname": "Sánchez Flores",
    "positionId": 5,
-   "marketValue": 731335,
+   "marketValue": 735385,
    "points": 42,
    "averagePoints": 2.4705882352941178,
    "playerStatus": "ok"
@@ -255,7 +255,7 @@
    "myBid": null,
    "nickname": "Iñaki Williams",
    "positionId": 4,
-   "marketValue": 25966679,
+   "marketValue": 25409223,
    "points": 86,
    "averagePoints": 5.0588235294117645,
    "playerStatus": "suspended"
@@ -270,7 +270,7 @@
    "myBid": null,
    "nickname": "Diego López",
    "positionId": 4,
-   "marketValue": 736387,
+   "marketValue": 740235,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "injured"
@@ -285,7 +285,7 @@
    "myBid": null,
    "nickname": "Rockson",
    "positionId": 2,
-   "marketValue": 736184,
+   "marketValue": 740040,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "ok"
@@ -295,12 +295,12 @@
    "discr": "marketPlayerLeague",
    "salePrice": 39858551,
    "expirationDate": "2026-12-30T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Cancelo",
    "positionId": 2,
-   "marketValue": 39858551,
+   "marketValue": 40637075,
    "points": 70,
    "averagePoints": 3.888888888888889,
    "playerStatus": "ok"
@@ -315,7 +315,7 @@
    "myBid": null,
    "nickname": "Otu Jr",
    "positionId": 3,
-   "marketValue": 732944,
+   "marketValue": 736929,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "ok"
@@ -330,7 +330,7 @@
    "myBid": null,
    "nickname": "Gerard",
    "positionId": 4,
-   "marketValue": 6290352,
+   "marketValue": 6195951,
    "points": 57,
    "averagePoints": 3.8,
    "playerStatus": "ok"
@@ -345,7 +345,7 @@
    "myBid": null,
    "nickname": "Gordon",
    "positionId": 4,
-   "marketValue": 84838337,
+   "marketValue": 85427571,
    "points": 100,
    "averagePoints": 5.882352941176471,
    "playerStatus": "ok"
@@ -360,7 +360,7 @@
    "myBid": null,
    "nickname": "Jaume Durà",
    "positionId": 3,
-   "marketValue": 734723,
+   "marketValue": 738637,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "ok"
@@ -370,12 +370,12 @@
    "discr": "marketPlayerLeague",
    "salePrice": 13632348,
    "expirationDate": "2026-12-30T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Camavinga",
    "positionId": 3,
-   "marketValue": 13632348,
+   "marketValue": 13905855,
    "points": 63,
    "averagePoints": 3.5,
    "playerStatus": "ok"
@@ -390,7 +390,7 @@
    "myBid": null,
    "nickname": "Marcao",
    "positionId": 2,
-   "marketValue": 730425,
+   "marketValue": 734511,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "ok"
@@ -405,7 +405,7 @@
    "myBid": null,
    "nickname": "Kike García",
    "positionId": 4,
-   "marketValue": 742945,
+   "marketValue": 746530,
    "points": 0,
    "averagePoints": 0.0,
    "playerStatus": "doubtful"
@@ -420,7 +420,7 @@
    "myBid": null,
    "nickname": "Livakovic",
    "positionId": 1,
-   "marketValue": 857161,
+   "marketValue": 856178,
    "points": 10,
    "averagePoints": 0.6666666666666666,
    "playerStatus": "ok"
@@ -435,7 +435,7 @@
    "myBid": null,
    "nickname": "Natan",
    "positionId": 2,
-   "marketValue": 38531855,
+   "marketValue": 38202206,
    "points": 83,
    "averagePoints": 5.1875,
    "playerStatus": "ok"
@@ -450,7 +450,7 @@
    "myBid": null,
    "nickname": "Vanja Drkusic",
    "positionId": 2,
-   "marketValue": 987826,
+   "marketValue": 995680,
    "points": 48,
    "averagePoints": 3.0,
    "playerStatus": "ok"
@@ -465,7 +465,7 @@
    "myBid": null,
    "nickname": "Revivo",
    "positionId": 2,
-   "marketValue": 11853209,
+   "marketValue": 11719145,
    "points": 74,
    "averagePoints": 5.285714285714286,
    "playerStatus": "ok"
@@ -480,7 +480,7 @@
    "myBid": null,
    "nickname": "Hancko",
    "positionId": 2,
-   "marketValue": 55186254,
+   "marketValue": 55868414,
    "points": 102,
    "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
@@ -495,7 +495,7 @@
    "myBid": null,
    "nickname": "Agoumé",
    "positionId": 3,
-   "marketValue": 32907183,
+   "marketValue": 32224983,
    "points": 83,
    "averagePoints": 4.882352941176471,
    "playerStatus": "suspended"
@@ -510,7 +510,7 @@
    "myBid": null,
    "nickname": "Isco",
    "positionId": 3,
-   "marketValue": 103310443,
+   "marketValue": 102425354,
    "points": 120,
    "averagePoints": 7.0588235294117645,
    "playerStatus": "ok"
@@ -525,7 +525,7 @@
    "myBid": null,
    "nickname": "Emil Audero",
    "positionId": 1,
-   "marketValue": 3581388,
+   "marketValue": 3534330,
    "points": 62,
    "averagePoints": 4.769230769230769,
    "playerStatus": "ok"
@@ -540,7 +540,7 @@
    "myBid": null,
    "nickname": "Quagliata",
    "positionId": 2,
-   "marketValue": 3443012,
+   "marketValue": 3429395,
    "points": 63,
    "averagePoints": 3.7058823529411766,
    "playerStatus": "ok"
@@ -555,7 +555,7 @@
    "myBid": null,
    "nickname": "H. Rincón",
    "positionId": 2,
-   "marketValue": 2076701,
+   "marketValue": 2043709,
    "points": 45,
    "averagePoints": 2.6470588235294117,
    "playerStatus": "ok"
@@ -570,7 +570,7 @@
    "myBid": null,
    "nickname": "Moi Gómez",
    "positionId": 3,
-   "marketValue": 6408371,
+   "marketValue": 6353812,
    "points": 68,
    "averagePoints": 5.666666666666667,
    "playerStatus": "ok"
@@ -585,7 +585,7 @@
    "myBid": null,
    "nickname": "M. Casadó",
    "positionId": 3,
-   "marketValue": 2625883,
+   "marketValue": 2609442,
    "points": 29,
    "averagePoints": 2.9,
    "playerStatus": "ok"
@@ -600,7 +600,7 @@
    "myBid": null,
    "nickname": "Sucic",
    "positionId": 3,
-   "marketValue": 49378510,
+   "marketValue": 48858368,
    "points": 91,
    "averagePoints": 5.055555555555555,
    "playerStatus": "ok"
@@ -615,7 +615,7 @@
    "myBid": null,
    "nickname": "Bellingham",
    "positionId": 3,
-   "marketValue": 183781066,
+   "marketValue": 184601610,
    "points": 170,
    "averagePoints": 10.0,
    "playerStatus": "ok"
@@ -630,7 +630,7 @@
    "myBid": null,
    "nickname": "Bernardo Silva",
    "positionId": 3,
-   "marketValue": 22007672,
+   "marketValue": 21793294,
    "points": 61,
    "averagePoints": 3.388888888888889,
    "playerStatus": "ok"
@@ -645,7 +645,7 @@
    "myBid": null,
    "nickname": "Cucho",
    "positionId": 4,
-   "marketValue": 22705145,
+   "marketValue": 22636419,
    "points": 62,
    "averagePoints": 4.428571428571429,
    "playerStatus": "ok"
@@ -660,7 +660,7 @@
    "myBid": null,
    "nickname": "Budimir",
    "positionId": 4,
-   "marketValue": 56012850,
+   "marketValue": 55313557,
    "points": 112,
    "averagePoints": 6.588235294117647,
    "playerStatus": "ok"
@@ -675,7 +675,7 @@
    "myBid": null,
    "nickname": "Fer Niño",
    "positionId": 4,
-   "marketValue": 22175961,
+   "marketValue": 22076794,
    "points": 84,
    "averagePoints": 4.9411764705882355,
    "playerStatus": "ok"
@@ -690,7 +690,7 @@
    "myBid": null,
    "nickname": "T. Martínez",
    "positionId": 4,
-   "marketValue": 11436314,
+   "marketValue": 11712235,
    "points": 81,
    "averagePoints": 5.0625,
    "playerStatus": "ok"
@@ -705,7 +705,7 @@
    "myBid": null,
    "nickname": "Germán V.",
    "positionId": 3,
-   "marketValue": 18263686,
+   "marketValue": 18187008,
    "points": 80,
    "averagePoints": 4.705882352941177,
    "playerStatus": "ok"
@@ -720,7 +720,7 @@
    "myBid": null,
    "nickname": "Mbappé",
    "positionId": 4,
-   "marketValue": 178711334,
+   "marketValue": 178155211,
    "points": 209,
    "averagePoints": 11.61111111111111,
    "playerStatus": "ok"
@@ -735,7 +735,7 @@
    "myBid": null,
    "nickname": "Olmo",
    "positionId": 3,
-   "marketValue": 72379733,
+   "marketValue": 73240085,
    "points": 93,
    "averagePoints": 6.2,
    "playerStatus": "ok"
@@ -750,7 +750,7 @@
    "myBid": null,
    "nickname": "Canales",
    "positionId": 3,
-   "marketValue": 15657657,
+   "marketValue": 15492634,
    "points": 70,
    "averagePoints": 4.117647058823529,
    "playerStatus": "ok"
@@ -765,7 +765,7 @@
    "myBid": null,
    "nickname": "Tárrega",
    "positionId": 2,
-   "marketValue": 12248590,
+   "marketValue": 12180565,
    "points": 70,
    "averagePoints": 4.666666666666667,
    "playerStatus": "ok"
@@ -780,7 +780,7 @@
    "myBid": null,
    "nickname": "Hinojo",
    "positionId": 2,
-   "marketValue": 1005977,
+   "marketValue": 1000475,
    "points": 46,
    "averagePoints": 3.2857142857142856,
    "playerStatus": "ok"
@@ -795,7 +795,7 @@
    "myBid": null,
    "nickname": "Francho",
    "positionId": 3,
-   "marketValue": 777966,
+   "marketValue": 780150,
    "points": 34,
    "averagePoints": 2.2666666666666666,
    "playerStatus": "ok"
@@ -810,7 +810,7 @@
    "myBid": null,
    "nickname": "Vargas",
    "positionId": 4,
-   "marketValue": 6972765,
+   "marketValue": 7145610,
    "points": 52,
    "averagePoints": 4.7272727272727275,
    "playerStatus": "ok"
@@ -836,14 +836,14 @@
    "points": 850,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 459783140
+   "teamValue": 459754218
   },
   {
    "position": 4,
    "points": 773,
    "team_id": "37668923",
    "manager": "Paco!!",
-   "teamValue": 508787058
+   "teamValue": 507501550
   },
   {
    "position": 5,
@@ -871,7 +871,7 @@
    "points": 666,
    "team_id": "37682094",
    "manager": "menaweb",
-   "teamValue": 185716272
+   "teamValue": 186348053
   },
   {
    "position": 9,
