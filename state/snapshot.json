@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T09:01:21+0000",
+ "fetched_at": "2026-12-31T10:01:17+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -636,21 +636,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "3116",
-   "discr": "marketPlayerTeam",
-   "salePrice": 39700000,
-   "expirationDate": "2027-01-01T09:18:26+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Bernardo Silva",
-   "positionId": 3,
-   "marketValue": 21566875,
-   "points": 61,
-   "averagePoints": 3.388888888888889,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2217",
    "discr": "marketPlayerTeam",
    "salePrice": 26100000,
@@ -829,21 +814,6 @@
    "points": 45,
    "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
-  },
-  {
-   "id": "2755",
-   "discr": "marketPlayerTeam",
-   "salePrice": 11550000,
-   "expirationDate": "2027-01-02T11:45:06+01:00",
-   "numberOfBids": null,
-   "seller": "37664261",
-   "myBid": null,
-   "nickname": "Ryan",
-   "positionId": 1,
-   "marketValue": 11203563,
-   "points": 101,
-   "averagePoints": 5.9411764705882355,
-   "playerStatus": "ok"
   }
  ],
  "standing": [
@@ -866,7 +836,7 @@
    "points": 850,
    "team_id": "37664261",
    "manager": "Javi Cepas",
-   "teamValue": 500331996
+   "teamValue": 467561558
   },
   {
    "position": 4,
