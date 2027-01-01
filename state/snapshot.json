@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T20:01:12+0000",
+ "fetched_at": "2027-01-01T21:01:13+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -385,7 +385,7 @@
    "discr": "marketPlayerLeague",
    "salePrice": 5679225,
    "expirationDate": "2027-01-02T20:08:00+01:00",
-   "numberOfBids": 0,
+   "numberOfBids": 1,
    "seller": "",
    "myBid": null,
    "nickname": "Lookman",
