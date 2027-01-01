@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T22:01:13+0000",
+ "fetched_at": "2027-01-01T23:01:18+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -831,21 +831,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "1930",
-   "discr": "marketPlayerTeam",
-   "salePrice": 322392370,
-   "expirationDate": "2027-01-04T19:05:25+01:00",
-   "numberOfBids": null,
-   "seller": "37664721",
-   "myBid": null,
-   "nickname": "El Hilali",
-   "positionId": 2,
-   "marketValue": 32239237,
-   "points": 82,
-   "averagePoints": 5.466666666666667,
-   "playerStatus": "ok"
-  },
-  {
    "id": "2355",
    "discr": "marketPlayerTeam",
    "salePrice": 232356589,
@@ -1107,7 +1092,7 @@
    "points": 1049,
    "team_id": "37664721",
    "manager": "enriqsuar",
-   "teamValue": 811559566
+   "teamValue": 779320329
   },
   {
    "position": 2,
