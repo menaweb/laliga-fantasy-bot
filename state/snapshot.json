@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T10:01:14+0000",
+ "fetched_at": "2027-01-02T11:01:11+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -303,7 +303,7 @@
    "marketValue": 7584089,
    "points": 48,
    "averagePoints": 3.4285714285714284,
-   "playerStatus": "injured"
+   "playerStatus": "ok"
   },
   {
    "id": "2736",
@@ -348,7 +348,7 @@
    "marketValue": 3057763,
    "points": 45,
    "averagePoints": 2.6470588235294117,
-   "playerStatus": "ok"
+   "playerStatus": "injured"
   },
   {
    "id": "77",
@@ -393,7 +393,7 @@
    "marketValue": 5612297,
    "points": 36,
    "averagePoints": 3.0,
-   "playerStatus": "ok"
+   "playerStatus": "doubtful"
   },
   {
    "id": "2898",
@@ -843,7 +843,7 @@
    "marketValue": 2831594,
    "points": 49,
    "averagePoints": 6.125,
-   "playerStatus": "doubtful"
+   "playerStatus": "ok"
   },
   {
    "id": "1991",
