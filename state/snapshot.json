@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T08:01:28+0000",
+ "fetched_at": "2027-01-02T09:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -426,21 +426,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "1191",
-   "discr": "marketPlayerTeam",
-   "salePrice": 1011822,
-   "expirationDate": "2027-01-02T09:12:12+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Hugo Duro",
-   "positionId": 4,
-   "marketValue": 996541,
-   "points": 30,
-   "averagePoints": 1.875,
-   "playerStatus": "suspended"
-  },
-  {
    "id": "2543",
    "discr": "marketPlayerTeam",
    "salePrice": 142478414,
@@ -454,21 +439,6 @@
    "points": 83,
    "averagePoints": 5.1875,
    "playerStatus": "ok"
-  },
-  {
-   "id": "1484",
-   "discr": "marketPlayerTeam",
-   "salePrice": 905460,
-   "expirationDate": "2027-01-02T09:12:06+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Guruzeta",
-   "positionId": 4,
-   "marketValue": 902439,
-   "points": 5,
-   "averagePoints": 0.7142857142857143,
-   "playerStatus": "injured"
   },
   {
    "id": "2958",
@@ -831,21 +801,6 @@
    "playerStatus": "ok"
   },
   {
-   "id": "2355",
-   "discr": "marketPlayerTeam",
-   "salePrice": 232356589,
-   "expirationDate": "2027-01-02T09:02:45+01:00",
-   "numberOfBids": null,
-   "seller": "37668923",
-   "myBid": null,
-   "nickname": "Kounde",
-   "positionId": 2,
-   "marketValue": 22947860,
-   "points": 70,
-   "averagePoints": 4.666666666666667,
-   "playerStatus": "ok"
-  },
-  {
    "id": "3103",
    "discr": "marketPlayerTeam",
    "salePrice": 421412141,
@@ -948,21 +903,6 @@
    "marketValue": 7720095,
    "points": 52,
    "averagePoints": 4.7272727272727275,
-   "playerStatus": "ok"
-  },
-  {
-   "id": "3228",
-   "discr": "marketPlayerTeam",
-   "salePrice": 856600,
-   "expirationDate": "2027-01-02T09:11:51+01:00",
-   "numberOfBids": null,
-   "seller": "37667518",
-   "myBid": null,
-   "nickname": "Requena",
-   "positionId": 3,
-   "marketValue": 859210,
-   "points": 45,
-   "averagePoints": 3.2142857142857144,
    "playerStatus": "ok"
   },
   {
