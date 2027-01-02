@@ -1,10 +1,10 @@
 {
- "fetched_at": "2027-01-02T12:01:12+0000",
+ "fetched_at": "2027-01-02T13:01:14+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
  "week": {
-  "isLive": false,
+  "isLive": true,
   "nextWeek": 19,
   "previousWeek": 17,
   "weekNumber": 18,
@@ -557,7 +557,7 @@
    "positionId": 2,
    "marketValue": 57191013,
    "points": 102,
-   "averagePoints": 5.666666666666667,
+   "averagePoints": 5.368421052631579,
    "playerStatus": "ok"
   },
   {
@@ -647,7 +647,7 @@
    "positionId": 1,
    "marketValue": 3433865,
    "points": 62,
-   "averagePoints": 4.769230769230769,
+   "averagePoints": 4.428571428571429,
    "playerStatus": "ok"
   },
   {
@@ -932,7 +932,7 @@
    "positionId": 2,
    "marketValue": 56141855,
    "points": 95,
-   "averagePoints": 5.277777777777778,
+   "averagePoints": 5.0,
    "playerStatus": "ok"
   },
   {
