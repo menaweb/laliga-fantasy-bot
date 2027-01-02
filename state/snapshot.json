@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T13:01:14+0000",
+ "fetched_at": "2027-01-02T14:01:12+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -646,8 +646,8 @@
    "nickname": "Emil Audero",
    "positionId": 1,
    "marketValue": 3433865,
-   "points": 62,
-   "averagePoints": 4.428571428571429,
+   "points": 63,
+   "averagePoints": 4.5,
    "playerStatus": "ok"
   },
   {
@@ -931,8 +931,8 @@
    "nickname": "Marcos Llorente",
    "positionId": 2,
    "marketValue": 56141855,
-   "points": 95,
-   "averagePoints": 5.0,
+   "points": 96,
+   "averagePoints": 5.052631578947368,
    "playerStatus": "ok"
   },
   {
@@ -1029,7 +1029,7 @@
  "standing": [
   {
    "position": 1,
-   "points": 1049,
+   "points": 1053,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 780967256
@@ -1043,7 +1043,7 @@
   },
   {
    "position": 3,
-   "points": 850,
+   "points": 851,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 468423460
@@ -1057,7 +1057,7 @@
   },
   {
    "position": 5,
-   "points": 691,
+   "points": 695,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 238370116
@@ -1071,7 +1071,7 @@
   },
   {
    "position": 7,
-   "points": 673,
+   "points": 674,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 271369271
