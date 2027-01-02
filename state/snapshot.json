@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T14:01:12+0000",
+ "fetched_at": "2027-01-02T15:01:16+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -556,8 +556,8 @@
    "nickname": "Hancko",
    "positionId": 2,
    "marketValue": 57191013,
-   "points": 102,
-   "averagePoints": 5.368421052631579,
+   "points": 104,
+   "averagePoints": 5.473684210526316,
    "playerStatus": "ok"
   },
   {
@@ -646,8 +646,8 @@
    "nickname": "Emil Audero",
    "positionId": 1,
    "marketValue": 3433865,
-   "points": 63,
-   "averagePoints": 4.5,
+   "points": 64,
+   "averagePoints": 4.571428571428571,
    "playerStatus": "ok"
   },
   {
@@ -931,8 +931,8 @@
    "nickname": "Marcos Llorente",
    "positionId": 2,
    "marketValue": 56141855,
-   "points": 96,
-   "averagePoints": 5.052631578947368,
+   "points": 99,
+   "averagePoints": 5.2105263157894735,
    "playerStatus": "ok"
   },
   {
@@ -1029,52 +1029,52 @@
  "standing": [
   {
    "position": 1,
-   "points": 1053,
+   "points": 1061,
    "team_id": "37664721",
    "manager": "enriqsuar",
    "teamValue": 780967256
   },
   {
    "position": 2,
-   "points": 888,
+   "points": 890,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 227067626
   },
   {
    "position": 3,
-   "points": 851,
+   "points": 852,
    "team_id": "37664261",
    "manager": "Javi Cepas",
    "teamValue": 468423460
   },
   {
    "position": 4,
-   "points": 773,
+   "points": 775,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 510595656
   },
   {
    "position": 5,
-   "points": 695,
+   "points": 702,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 238370116
   },
   {
    "position": 6,
+   "points": 690,
+   "team_id": "37675747",
+   "manager": "Javi Trauma",
+   "teamValue": 271369271
+  },
+  {
+   "position": 7,
    "points": 683,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 91804083
-  },
-  {
-   "position": 7,
-   "points": 674,
-   "team_id": "37675747",
-   "manager": "Javi Trauma",
-   "teamValue": 271369271
   },
   {
    "position": 8,
