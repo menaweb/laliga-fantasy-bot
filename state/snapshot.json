@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T15:01:16+0000",
+ "fetched_at": "2027-01-02T16:01:10+0000",
  "league_id": "017900934",
  "team_id": "37682094",
  "manager_id": "11824032",
@@ -112,7 +112,7 @@
    "teamId": "18",
    "marketValue": 1616176,
    "points": 34,
-   "averagePoints": 5.666666666666667,
+   "averagePoints": 4.857142857142857,
    "playerStatus": "ok",
    "buyoutClause": 2400000,
    "lockedEnd": "2027-01-10T00:01:43+0100",
@@ -857,7 +857,7 @@
    "positionId": 2,
    "marketValue": 12265256,
    "points": 70,
-   "averagePoints": 4.666666666666667,
+   "averagePoints": 4.375,
    "playerStatus": "ok"
   },
   {
@@ -1036,7 +1036,7 @@
   },
   {
    "position": 2,
-   "points": 890,
+   "points": 891,
    "team_id": "37678052",
    "manager": "olegwarrior",
    "teamValue": 227067626
@@ -1050,28 +1050,28 @@
   },
   {
    "position": 4,
-   "points": 775,
+   "points": 780,
    "team_id": "37668923",
    "manager": "Paco!!",
    "teamValue": 510595656
   },
   {
    "position": 5,
-   "points": 702,
+   "points": 699,
    "team_id": "37667518",
    "manager": "Rcoba",
    "teamValue": 238370116
   },
   {
    "position": 6,
-   "points": 690,
+   "points": 689,
    "team_id": "37675747",
    "manager": "Javi Trauma",
    "teamValue": 271369271
   },
   {
    "position": 7,
-   "points": 683,
+   "points": 682,
    "team_id": "37679249",
    "manager": "RamónBético",
    "teamValue": 91804083
